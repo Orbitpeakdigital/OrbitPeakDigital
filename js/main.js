@@ -1,0 +1,180 @@
+/* ==========================================================================
+   OrbitPeak Digital — Site scripts
+   Shared across every page. No dependencies.
+   ========================================================================== */
+(function () {
+  "use strict";
+
+  document.documentElement.classList.remove("no-js");
+
+  /* ---- Navigation: scrolled state ------------------------------------- */
+  const nav = document.querySelector(".nav");
+  const onScroll = () => nav && nav.classList.toggle("is-scrolled", window.scrollY > 20);
+  onScroll();
+  window.addEventListener("scroll", onScroll, { passive: true });
+
+  /* ---- Navigation: mobile menu ---------------------------------------- */
+  const toggle = document.querySelector(".nav__toggle");
+  if (nav && toggle) {
+    const isOpen = () => nav.classList.contains("is-open");
+    const setOpen = (open) => {
+      nav.classList.toggle("is-open", open);
+      toggle.setAttribute("aria-expanded", String(open));
+      toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      document.body.style.overflow = open ? "hidden" : "";
+    };
+    toggle.addEventListener("click", () => setOpen(!isOpen()));
+    nav.querySelectorAll(".nav__links a").forEach((a) => a.addEventListener("click", () => setOpen(false)));
+    document.addEventListener("keydown", (e) => {
+      if (!isOpen()) return;
+      if (e.key === "Escape") { setOpen(false); toggle.focus(); return; }
+      // Keep keyboard focus inside the open mobile menu
+      if (e.key === "Tab") {
+        const items = [...nav.querySelectorAll("a[href], button")].filter((el) => el.offsetParent !== null);
+        const first = items[0], last = items[items.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+    });
+    window.addEventListener("resize", () => window.innerWidth > 920 && isOpen() && setOpen(false));
+  }
+
+  /* ---- Navigation: highlight current page ----------------------------- */
+  const current = (location.pathname.split("/").pop() || "index.html").toLowerCase();
+  document.querySelectorAll(".nav__links li:not(.nav__mobile-cta) a[href]").forEach((a) => {
+    const href = a.getAttribute("href").split("#")[0].toLowerCase();
+    if (href === current) {
+      a.classList.add("is-active");
+      a.setAttribute("aria-current", "page");
+    }
+  });
+
+  /* ---- Reveal on scroll ----------------------------------------------- */
+  const reveals = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver(
+      (entries) => entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          io.unobserve(entry.target);
+        }
+      }),
+      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+    );
+    reveals.forEach((el) => io.observe(el));
+  } else {
+    reveals.forEach((el) => el.classList.add("is-visible"));
+  }
+
+  /* ---- Card spotlight following the cursor ---------------------------- */
+  document.querySelectorAll(".card").forEach((card) => {
+    card.addEventListener("pointermove", (e) => {
+      const r = card.getBoundingClientRect();
+      card.style.setProperty("--mx", `${e.clientX - r.left}px`);
+      card.style.setProperty("--my", `${e.clientY - r.top}px`);
+    });
+  });
+
+  /* ---- Category filters (templates / portfolio pages) ----------------- */
+  document.querySelectorAll(".filters").forEach((group) => {
+    const scope = document.querySelector(group.dataset.target);
+    if (!scope) return;
+    group.addEventListener("click", (e) => {
+      const chip = e.target.closest(".chip");
+      if (!chip) return;
+      group.querySelectorAll(".chip").forEach((c) => {
+        c.classList.toggle("is-active", c === chip);
+        c.setAttribute("aria-pressed", String(c === chip));
+      });
+      const f = chip.dataset.filter;
+      scope.querySelectorAll("[data-category]").forEach((item) => {
+        item.classList.toggle("is-hidden", f !== "all" && item.dataset.category !== f);
+      });
+    });
+  });
+
+  /* ---- Contact form (Formspree) --------------------------------------- */
+  // The form posts to the Formspree endpoint in its action attribute. Until the
+  // YOUR_FORM_ID placeholder is replaced, nothing is sent and the visitor is told so.
+  const form = document.querySelector("#contact-form");
+  if (form) {
+    const PLACEHOLDER = "YOUR_FORM_ID";
+    const endpoint = form.getAttribute("action") || "";
+    const isConfigured = endpoint.startsWith("https://formspree.io/f/") && !endpoint.includes(PLACEHOLDER);
+    const status = form.querySelector(".form__status");
+    const submitBtn = form.querySelector('button[type="submit"]');
+    const setupNote = form.querySelector("[data-form-setup-note]");
+    if (isConfigured && setupNote) setupNote.remove();
+
+    // Pre-fill from links such as contact.html?service=template&package=Template%20Starter%20(%2439)
+    const params = new URLSearchParams(location.search);
+    const select = form.querySelector("#service");
+    const wanted = params.get("service");
+    if (wanted && select && [...select.options].some((o) => o.value === wanted)) select.value = wanted;
+    const pkg = params.get("package");
+    const message = form.querySelector("#message");
+    if (pkg && message && !message.value) message.value = `I'm interested in the ${pkg.slice(0, 80)} package.\n\n`;
+
+    const setStatus = (text, type) => {
+      status.textContent = text;
+      status.classList.toggle("is-success", type === "success");
+      status.classList.toggle("is-error", type === "error");
+    };
+
+    const fields = [...form.querySelectorAll("[required]")];
+    const showError = (field) => {
+      const error = document.getElementById(field.getAttribute("aria-describedby"));
+      const valid = field.checkValidity();
+      field.setAttribute("aria-invalid", String(!valid));
+      if (error) error.textContent = valid ? "" : field.dataset.error || field.validationMessage;
+      return valid;
+    };
+    fields.forEach((field) => {
+      // Validate after the visitor leaves a field, then live while they fix it
+      field.addEventListener("blur", () => { if (field.value) showError(field); });
+      field.addEventListener("input", () => { if (field.getAttribute("aria-invalid") === "true") showError(field); });
+      field.addEventListener("change", () => { if (field.getAttribute("aria-invalid") === "true") showError(field); });
+    });
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const invalid = fields.filter((field) => !showError(field));
+      if (invalid.length) {
+        setStatus(`Please fix ${invalid.length === 1 ? "the highlighted field" : `the ${invalid.length} highlighted fields`} and try again.`, "error");
+        invalid[0].focus();
+        return;
+      }
+      if (!isConfigured) {
+        // Keep what the visitor typed; nothing has been sent.
+        setStatus("This form is not connected yet, so your message was not sent. Please check back soon.", "error");
+        return;
+      }
+      if (form.querySelector('[name="_gotcha"]').value) return; // spam bot filled the honeypot
+
+      submitBtn.disabled = true;
+      const label = submitBtn.textContent;
+      submitBtn.textContent = "Sending…";
+      setStatus("", null);
+      try {
+        const res = await fetch(endpoint, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } });
+        if (res.ok) {
+          form.reset();
+          fields.forEach((field) => field.removeAttribute("aria-invalid"));
+          setStatus("Thanks! Your message has been sent. We'll reply by email.", "success");
+        } else {
+          const data = await res.json().catch(() => ({}));
+          const detail = Array.isArray(data.errors) ? data.errors.map((err) => err.message).join(" ") : "";
+          setStatus(`Sorry, your message could not be sent. ${detail} Please try again in a moment.`.replace(/\s+/g, " "), "error");
+        }
+      } catch {
+        setStatus("Sorry, your message could not be sent. Please check your internet connection and try again.", "error");
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = label;
+      }
+    });
+  }
+
+  /* ---- Footer year ---------------------------------------------------- */
+  document.querySelectorAll("[data-year]").forEach((el) => (el.textContent = new Date().getFullYear()));
+})();
