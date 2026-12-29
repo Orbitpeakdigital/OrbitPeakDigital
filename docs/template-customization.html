@@ -178,14 +178,44 @@
         </div>
         <div class="grid grid--4">
           <div class="step reveal"><span class="step__num">01 / Choose</span><h3>Pick a template</h3><p>Try the demos, then tell us your favorite and the package you want.</p></div>
-          <div class="step reveal" style="--delay:.08s"><span class="step__num">02 / Send</span><h3>Share your content</h3><p>Send your logo, colors, text and photos.</p></div>
+          <div class="step reveal" style="--delay:.08s"><span class="step__num">02 / Send</span><h3>Share your details</h3><p>Send your logo, colors, photos, services, prices, hours and contact info. <a href="#what-to-send" class="text-link">See the checklist</a></p></div>
           <div class="step reveal" style="--delay:.16s"><span class="step__num">03 / Review</span><h3>Check your version</h3><p>We set it up, you review it, and we make the small changes your package includes.</p></div>
           <div class="step reveal" style="--delay:.24s"><span class="step__num">04 / Receive</span><h3>Get your files</h3><p>We deliver website files ready to upload to your host.</p></div>
         </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="faq-title">
+    <section class="section" id="what-to-send" aria-labelledby="send-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="reveal" id="send-title">What we'll need from you.</h2>
+          <p class="reveal">Your website is built from these details, so the more you send, the sooner we can start. Missing something? Send what you have and we'll help you work out the rest.</p>
+        </div>
+        <div class="send reveal">
+          <div>
+            <h3>About your business</h3>
+            <dl>
+              <div><dt>Contact info</dt><dd>Business name, and the phone, email and address you want shown</dd></div>
+              <div><dt>Services</dt><dd>Everything you offer, with a sentence about each one</dd></div>
+              <div><dt>Prices</dt><dd>Exact prices, "from" prices, or "call for a quote"</dd></div>
+              <div><dt>Hours</dt><dd>When you're open, and any days you're closed</dd></div>
+              <div><dt>Service area</dt><dd>The towns you cover, or where customers can find you</dd></div>
+            </dl>
+          </div>
+          <div>
+            <h3>How it should look</h3>
+            <dl>
+              <div><dt>Logo</dt><dd>The largest file you have. No logo? We can write your business name in the template's lettering.</dd></div>
+              <div><dt>Colors</dt><dd>One or two is enough. Names like "dark green" are fine.</dd></div>
+              <div><dt>Photos</dt><dd>5 to 10 of your real work, your team or your shop. Clear phone photos are fine. Only send photos you're allowed to use.</dd></div>
+            </dl>
+            <a href="#contact" class="btn btn--primary">Send Your Details</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="faq-title">
       <div class="container">
         <div class="faq reveal" style="max-width:820px;margin:0 auto">
           <h2 id="faq-title">Template questions</h2>
@@ -197,7 +227,7 @@
       </div>
     </section>
 
-    <section class="section" style="padding-top:0" aria-labelledby="related-title">
+    <section class="section" aria-labelledby="related-title">
       <div class="container">
         <div class="section-head" style="margin-bottom:32px"><span class="eyebrow reveal">Related services</span><h2 class="reveal" id="related-title">Often paired with this.</h2></div>
         <div class="grid grid--2">
@@ -264,6 +294,26 @@
               <textarea id="message" name="message" required minlength="10" maxlength="5000" aria-describedby="message-error" data-error="Please tell us a little about your project (at least 10 characters)."></textarea>
               <p class="field__error" id="message-error"></p>
             </div>
+            <fieldset class="details" id="template-details" hidden disabled>
+              <legend>Details for your website</legend>
+              <p class="form__note">All optional for now. Send what you have, and we'll ask for the rest by email.</p>
+              <div class="field">
+                <label for="site-services">Your services and prices</label>
+                <textarea id="site-services" name="services_and_prices" maxlength="3000" aria-describedby="site-services-hint"></textarea>
+                <p class="field__hint" id="site-services-hint">For example: Lawn mowing, from $45. Leave out any price you don't want shown.</p>
+              </div>
+              <div class="form__row">
+                <div class="field"><label for="site-hours">Opening hours</label><input id="site-hours" name="opening_hours" type="text" maxlength="200" aria-describedby="site-hours-hint" /><p class="field__hint" id="site-hours-hint">For example: Mon–Fri, 8am–5pm</p></div>
+                <div class="field"><label for="site-area">Service area or address</label><input id="site-area" name="service_area" type="text" maxlength="300" aria-describedby="site-area-hint" /><p class="field__hint" id="site-area-hint">Towns you cover, or where to find you</p></div>
+              </div>
+              <div class="field"><label for="site-contact">Phone and email to show on your website</label><input id="site-contact" name="website_contact_info" type="text" maxlength="250" /></div>
+              <div class="form__row">
+                <div class="field"><label for="site-colors">Your colors</label><input id="site-colors" name="brand_colors" type="text" maxlength="200" aria-describedby="site-colors-hint" /><p class="field__hint" id="site-colors-hint">For example: dark green and cream</p></div>
+                <div class="field"><label for="site-files">Logo and photos</label>
+                  <select id="site-files" name="logo_and_photos"><option value="">Choose one…</option><option>I have a logo and photos</option><option>I have a logo only</option><option>I have photos only</option><option>I don't have either yet</option></select></div>
+              </div>
+              <p class="form__note">Files can't be attached here. We'll reply by email, and you can send your logo and photos back to us then.</p>
+            </fieldset>
             <input type="hidden" name="_subject" value="New inquiry from the OrbitPeak Digital website" />
             <input type="hidden" name="page" value="" />
             <div class="hp" aria-hidden="true"><label for="gotcha">Leave this field empty</label><input id="gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></div>

@@ -152,6 +152,14 @@
     const message = form.querySelector("#message");
     if (pkg && message && !message.value) message.value = `I'm interested in: ${pkg.slice(0, 80)}\n\n`;
 
+    // Website details are only asked for (and only sent) with a template inquiry
+    const details = form.querySelector("#template-details");
+    const syncDetails = () => {
+      if (details && select) details.hidden = details.disabled = select.value !== "template";
+    };
+    if (select) select.addEventListener("change", syncDetails);
+    syncDetails();
+
     const setStatus = (text, type) => {
       status.textContent = text;
       status.classList.toggle("is-success", type === "success");
@@ -205,6 +213,7 @@
         if (res.ok) {
           form.reset();
           if (wanted) select.value = wanted;
+          syncDetails();
           fields.forEach((field) => field.removeAttribute("aria-invalid"));
           setStatus("Thanks! Your message has been sent. We'll reply by email.", "success");
         } else {
