@@ -1,0 +1,112 @@
+{
+  "demo": true,
+  "packageQuery": "Construction%20Template",
+  "title": "Keystone Build Co. | Homes, Extensions & Commercial Construction",
+  "description": "New homes, extensions, renovations and commercial construction. See sample projects and request a written quote.",
+  "url": "https://www.example.com/",
+  "business": {
+    "name": "Keystone Build Co.",
+    "phone": "(555) 555-0117",
+    "phoneLink": "+15555550117",
+    "email": "quotes@example.com",
+    "street": "123 Example Street",
+    "city": "Your City, ST 00000",
+    "hours": "Monday to Friday, 7am – 5pm"
+  },
+  "logo": { "image": "", "first": "Keystone ", "second": "Build Co." },
+  "theme": {
+    "browserColor": "#1b1d1f",
+    "fontUrl": "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;600&display=swap",
+    "variables": {
+      "font-display": "\"Barlow Condensed\"",
+      "font-body": "\"Barlow\"",
+      "bg": "#f1f1ee",
+      "ink": "#1b1d1f",
+      "muted": "#54585c",
+      "line": "#c9cac5",
+      "brand": "#c23f08",
+      "brand-dark": "#1b1d1f",
+      "on-brand": "#ffffff",
+      "dark": "#1b1d1f",
+      "field-bg": "#ffffff",
+      "field-ink": "#1b1d1f",
+      "field-line": "#85898c",
+      "error": "#ffb199",
+      "button-radius": "0px",
+      "field-radius": "0px"
+    }
+  },
+  "nav": [
+    { "label": "Services", "href": "#services" },
+    { "label": "Projects", "href": "#projects" },
+    { "label": "Company", "href": "#about" },
+    { "label": "Working with us", "href": "#trust" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "cta": { "label": "Request a quote", "href": "#quote" },
+  "hero": {
+    "image": "images/hero.jpg",
+    "alt": "Two builders in orange safety gear working among steel reinforcement",
+    "heading": "Built to plan. Built to last.",
+    "text": "We manage new homes, extensions and commercial projects from first drawings to final inspection.",
+    "secondLabel": "See projects"
+  },
+  "servicesHeading": "What we build",
+  "services": [
+    { "name": "New homes", "text": "Full builds from groundwork to handover, with one point of contact throughout." },
+    { "name": "Extensions & additions", "text": "Extra space that ties in properly with the structure and style you already have." },
+    { "name": "Renovations", "text": "Kitchens, bathrooms and whole-house refits, planned around how you use your home." },
+    { "name": "Commercial fit-outs", "text": "Offices, shops and light industrial units, scheduled around your opening date." },
+    { "name": "Concrete & groundwork", "text": "Excavation, foundations, slabs and drainage." }
+  ],
+  "projectsHeading": "Previous projects",
+  "projectsNote": "Sample projects shown for demonstration. Replace these with photos of your own completed work.",
+  "projects": [
+    { "image": "images/hillside-house.jpg", "alt": "Modern two-story house with glass walls lit at dusk", "caption": "Hillside house", "detail": "New home" },
+    { "image": "images/courtyard-home.jpg", "alt": "White single-story home with a paved courtyard and pool", "caption": "Courtyard home", "detail": "Renovation" },
+    { "image": "images/white-villa.jpg", "alt": "White villa with a roof terrace beside a pool", "caption": "Terrace villa", "detail": "New home" },
+    { "image": "images/foundation.jpg", "alt": "Crew standing on a large concrete foundation with reinforcement", "caption": "Foundation works", "detail": "Groundwork" },
+    { "image": "images/office-towers.jpg", "alt": "Looking up at glass office towers", "caption": "Office fit-out", "detail": "Commercial" }
+  ],
+  "about": {
+    "image": "images/plans.jpg",
+    "alt": "Person drawing on building plans at a desk",
+    "heading": "Careful on paper, careful on site",
+    "paragraphs": [
+      "Most building problems start before anyone picks up a tool. We spend time on drawings, budgets and schedules first, so the work on site runs in the right order.",
+      "You deal with the same project lead from the first visit to the final walkthrough, and you always know what is happening next."
+    ]
+  },
+  "trust": {
+    "heading": "What you can hold us to",
+    "text": "Clear commitments you can check, in writing, before work begins.",
+    "credentialsHeading": "Credentials",
+    "credentialsNote": "Demo placeholders. Add your real details here, and only what you can prove."
+  },
+  "commitments": [
+    { "name": "Itemized quotes", "text": "Labor, materials and allowances listed line by line." },
+    { "name": "Agreed changes only", "text": "Extra work is priced and signed off before it starts." },
+    { "name": "Weekly updates", "text": "A short written summary with photos every week." },
+    { "name": "Final walkthrough", "text": "We check the finished work with you and list anything left to fix." }
+  ],
+  "credentials": [
+    { "name": "License number", "value": "[Add your license]" },
+    { "name": "Insurance", "value": "[Add your provider and coverage]" },
+    { "name": "Workmanship warranty", "value": "[Add your terms]" }
+  ],
+  "quote": { "heading": "Request a quote", "text": "Tell us what you want to build. We'll call to ask a few questions and arrange a site visit." },
+  "form": {
+    "endpoint": "",
+    "button": "Request my quote",
+    "success": "Thank you. We have your request and will be in touch to arrange a site visit.",
+    "fields": [
+      { "name": "name", "label": "Name", "type": "text", "autocomplete": "name", "required": true, "error": "Please enter your name." },
+      { "name": "phone", "label": "Phone", "type": "tel", "autocomplete": "tel", "required": true, "error": "Please enter a phone number with at least 7 digits." },
+      { "name": "email", "label": "Email", "type": "email", "autocomplete": "email", "required": true, "error": "Please enter an email like name@example.com." },
+      { "name": "postcode", "label": "Project ZIP code", "type": "text", "autocomplete": "postal-code", "required": true, "error": "Please enter the project's ZIP code." },
+      { "name": "project", "label": "Type of project", "select": true, "choices": ["New home", "Extension or addition", "Renovation", "Commercial fit-out", "Concrete or groundwork", "Something else"], "required": true, "error": "Please choose a type of project." },
+      { "name": "start", "label": "Ideal start", "select": true, "choices": ["As soon as possible", "In 1 to 3 months", "In 3 to 6 months", "Just planning"], "error": "" },
+      { "name": "details", "label": "Project details", "textarea": true, "required": true, "error": "Please tell us a little about the project.", "wide": true }
+    ]
+  }
+}

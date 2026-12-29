@@ -1,5 +1,5 @@
 /* ==========================================================================
-   OrbitPeak Digital — Site scripts
+   NextWave Web — Site scripts
    Shared across every page. No dependencies.
    ========================================================================== */
 (function () {
@@ -36,14 +36,16 @@
         else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
       }
     });
-    window.addEventListener("resize", () => window.innerWidth > 920 && isOpen() && setOpen(false));
+    window.addEventListener("resize", () => window.innerWidth > 1080 && isOpen() && setOpen(false));
   }
 
   /* ---- Navigation: highlight current page ----------------------------- */
-  const current = (location.pathname.split("/").pop() || "index.html").toLowerCase();
+  // Works for /contact.html and for hosts that shorten it to /contact
+  const pageName = (path) => (path.split("/").pop() || "index").toLowerCase().replace(/\.html$/, "");
+  const current = pageName(location.pathname);
   document.querySelectorAll(".nav__links li:not(.nav__mobile-cta) a[href]").forEach((a) => {
-    const href = a.getAttribute("href").split("#")[0].toLowerCase();
-    if (href === current) {
+    const [path, hash] = a.getAttribute("href").split("#");
+    if (!hash && pageName(path) === current) { // links to a section, such as About, are not pages
       a.classList.add("is-active");
       a.setAttribute("aria-current", "page");
     }
@@ -69,6 +71,7 @@
   /* ---- Card spotlight following the cursor ---------------------------- */
   document.querySelectorAll(".card").forEach((card) => {
     card.addEventListener("pointermove", (e) => {
+      if (e.pointerType === "touch") return;
       const r = card.getBoundingClientRect();
       card.style.setProperty("--mx", `${e.clientX - r.left}px`);
       card.style.setProperty("--my", `${e.clientY - r.top}px`);
@@ -98,6 +101,7 @@
   // YOUR_FORM_ID placeholder is replaced, nothing is sent and the visitor is told so.
   const form = document.querySelector("#contact-form");
   if (form) {
+    form.noValidate = true; // our own messages replace the browser's
     const PLACEHOLDER = "YOUR_FORM_ID";
     const endpoint = form.getAttribute("action") || "";
     const isConfigured = endpoint.startsWith("https://formspree.io/f/") && !endpoint.includes(PLACEHOLDER);
@@ -124,7 +128,9 @@
     const fields = [...form.querySelectorAll("[required]")];
     const showError = (field) => {
       const error = document.getElementById(field.getAttribute("aria-describedby"));
-      const valid = field.checkValidity();
+      const value = field.value.trim();
+      const valid = field.checkValidity() && value.length >= Math.max(1, field.minLength || 0) &&
+        (field.type !== "email" || /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(value));
       field.setAttribute("aria-invalid", String(!valid));
       if (error) error.textContent = valid ? "" : field.dataset.error || field.validationMessage;
       return valid;
@@ -138,6 +144,7 @@
 
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
+      if (submitBtn.disabled) return; // already sending
       const invalid = fields.filter((field) => !showError(field));
       if (invalid.length) {
         setStatus(`Please fix ${invalid.length === 1 ? "the highlighted field" : `the ${invalid.length} highlighted fields`} and try again.`, "error");

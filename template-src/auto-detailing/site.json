@@ -1,0 +1,111 @@
+{
+  "demo": true,
+  "packageQuery": "Auto%20Detailing%20Template",
+  "title": "Gloss Theory | Car Detailing & Paint Protection",
+  "description": "Hand washing, interior cleaning, paint correction and protection. Compare detailing packages and request a booking.",
+  "url": "https://www.example.com/",
+  "business": {
+    "name": "Gloss Theory",
+    "phone": "(555) 555-0188",
+    "phoneLink": "+15555550188",
+    "email": "bookings@example.com",
+    "street": "123 Example Street, Unit 4",
+    "city": "Your City, ST 00000",
+    "hours": "Tuesday to Saturday, 8am – 6pm"
+  },
+  "logo": { "image": "", "first": "Gloss ", "second": "Theory" },
+  "theme": {
+    "browserColor": "#0c0c0e",
+    "fontUrl": "https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;800&family=Saira:wght@400;600&display=swap",
+    "variables": {
+      "font-display": "\"Saira Condensed\"",
+      "font-body": "\"Saira\"",
+      "bg": "#0c0c0e",
+      "ink": "#f3f3f5",
+      "muted": "#b3b3bb",
+      "line": "#34343a",
+      "brand": "#d3201b",
+      "brand-dark": "#f3f3f5",
+      "on-brand": "#ffffff",
+      "on-brand-dark": "#0c0c0e",
+      "focus": "#ff8a80",
+      "panel": "#18181c",
+      "silver": "#dcdde1",
+      "field-bg": "#222228",
+      "field-line": "#80808a",
+      "error": "#ff9d96",
+      "button-radius": "0px",
+      "field-radius": "0px"
+    }
+  },
+  "nav": [
+    { "label": "Packages", "href": "#packages" },
+    { "label": "Services", "href": "#services" },
+    { "label": "Results", "href": "#results" },
+    { "label": "About", "href": "#about" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "cta": { "label": "Book a detail", "href": "#book" },
+  "hero": {
+    "image": "images/hero.jpg",
+    "alt": "Silver sports car with its lights on in a dark garage",
+    "heading": "Better than the day you bought it",
+    "text": "Hand detailing, paint correction and protection, done one car at a time.",
+    "secondLabel": "Compare packages"
+  },
+  "packagesHeading": "Detailing packages",
+  "packagesNote": "Example prices for a standard car. Larger or heavily soiled vehicles may cost more, and we confirm the price before we start.",
+  "packages": [
+    { "name": "Wash & Protect", "price": "$89", "time": "About 2 hours", "includes": ["Two-stage hand wash", "Wheels and tires cleaned", "Interior vacuum", "Spray sealant"] },
+    { "name": "Full Detail", "price": "$249", "time": "About 5 hours", "includes": ["Everything in Wash & Protect", "Clay bar treatment", "Seats and carpets deep cleaned", "Trim and glass finished by hand"] },
+    { "name": "Correction", "price": "$549", "time": "1 to 2 days", "includes": ["Everything in Full Detail", "Machine polish to reduce swirls", "Paint inspection under lights", "Long-lasting paint coating"] }
+  ],
+  "servicesHeading": "What each step does",
+  "servicesImage": "images/foam-wash.jpg",
+  "servicesAlt": "Water and foam being rinsed off the back of a dark sports car",
+  "services": [
+    { "name": "Hand wash", "text": "Separate wash and rinse buckets keep grit away from your paint." },
+    { "name": "Interior deep clean", "text": "Vacuum, steam and fabric or leather care for every surface you touch." },
+    { "name": "Paint correction", "text": "Machine polishing that reduces swirl marks, haze and light scratches." },
+    { "name": "Paint coating", "text": "A protective layer that helps water and dirt slide off between washes." },
+    { "name": "Headlight restoration", "text": "Clears yellowed lenses and brings back a clean, bright look." }
+  ],
+  "resultsHeading": "Before and after",
+  "resultsNote": "Drag across a photo to compare. In this demo the \"before\" side is the same photo with a dull effect added, not a real result. Replace both sides with photos of your own work.",
+  "results": [
+    { "name": "Mustang exterior", "before": "images/mustang.jpg", "after": "images/mustang.jpg", "alt": "Front of a dark gray Mustang", "simulated": true },
+    { "name": "Sedan paintwork", "before": "images/blue-sedan.jpg", "after": "images/blue-sedan.jpg", "alt": "Front corner of a dark blue sedan", "simulated": true }
+  ],
+  "galleryHeading": "Recently in the bay",
+  "galleryNote": "Demo photos",
+  "gallery": [
+    { "image": "images/red-supercar.jpg", "alt": "Red supercar in a white showroom", "caption": "Red supercar" },
+    { "image": "images/white-coupe.jpg", "alt": "White sports coupe parked near timber houses", "caption": "White coupe" },
+    { "image": "images/blue-coupe.jpg", "alt": "Blue muscle car on a desert road", "caption": "Blue coupe" },
+    { "image": "images/black-sedan.jpg", "alt": "Black sedan driving on a highway", "caption": "Black sedan" }
+  ],
+  "about": {
+    "image": "images/hand-wash.jpg",
+    "alt": "Person hand-washing a black car with two wash buckets nearby",
+    "heading": "One car, full attention",
+    "paragraphs": [
+      "We book one vehicle at a time, so nobody is rushing to finish yours. You get a clear start time, an honest estimate and a walk around the car when it is done.",
+      "If something won't come out, or a cheaper package will do the job, we'll tell you before you spend the money."
+    ]
+  },
+  "book": { "heading": "Book a detail", "text": "Pick a package and a preferred day. We'll reply to confirm a time, so your booking isn't final until you hear from us." },
+  "form": {
+    "endpoint": "",
+    "button": "Send booking request",
+    "success": "Thank you. We have your request and will reply to confirm a time.",
+    "fields": [
+      { "name": "name", "label": "Name", "type": "text", "autocomplete": "name", "required": true, "error": "Please enter your name." },
+      { "name": "phone", "label": "Phone", "type": "tel", "autocomplete": "tel", "required": true, "error": "Please enter a phone number with at least 7 digits." },
+      { "name": "email", "label": "Email", "type": "email", "autocomplete": "email", "required": true, "error": "Please enter an email like name@example.com.", "wide": true },
+      { "name": "vehicle", "label": "Vehicle make and model", "type": "text", "required": true, "error": "Please enter your vehicle's make and model." },
+      { "name": "date", "label": "Preferred day", "type": "date", "required": true, "error": "Please choose today or a later date." },
+      { "name": "package", "label": "Package", "select": true, "choices": ["Wash & Protect", "Full Detail", "Correction", "Not sure yet"], "required": true, "error": "Please choose a package.", "wide": true },
+      { "name": "notes", "label": "Anything we should know?", "textarea": true, "error": "", "wide": true }
+    ]
+  }
+}

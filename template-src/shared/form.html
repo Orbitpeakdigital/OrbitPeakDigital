@@ -1,0 +1,21 @@
+<!-- FORM: set form.endpoint in site.json (for example a Formspree URL) to make this form send. While it is empty, nothing is sent and visitors are told so. -->
+        <form class="form" data-form action="{{form.endpoint}}" method="POST">
+          {{^form.endpoint}}<p class="form__demo">{{#demo}}Demo form: you can try it, but nothing is sent.{{/demo}}{{^demo}}This form is not connected yet, so messages cannot be sent.{{/demo}}</p>{{/form.endpoint}}
+          <p class="form__hint">Fields marked * are required.</p>
+          <div class="form__grid">
+            {{#form.fields}}<div class="field{{#wide}} field--wide{{/wide}}">
+              <label for="f-{{name}}">{{label}}{{#required}} *{{/required}}</label>
+              {{#select}}<select id="f-{{name}}" name="{{name}}"{{#required}} required{{/required}} aria-describedby="e-{{name}}" data-error="{{error}}">
+                <option value="">Please choose</option>
+                {{#choices}}<option>{{.}}</option>
+                {{/choices}}
+              </select>{{/select}}{{#textarea}}<textarea id="f-{{name}}" name="{{name}}" rows="4" maxlength="3000"{{#required}} required{{/required}} aria-describedby="e-{{name}}" data-error="{{error}}"></textarea>{{/textarea}}{{#type}}<input id="f-{{name}}" name="{{name}}" type="{{type}}" maxlength="200"{{#autocomplete}} autocomplete="{{autocomplete}}"{{/autocomplete}}{{#required}} required{{/required}} aria-describedby="e-{{name}}" data-error="{{error}}" />{{/type}}
+              <p class="field__error" id="e-{{name}}"></p>
+            </div>
+            {{/form.fields}}
+          </div>
+          <div class="trap" aria-hidden="true"><label for="f-gotcha">Leave this empty</label><input id="f-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off" /></div>
+          <button type="submit" class="button">{{form.button}}</button>
+          <p class="form__status" role="status" tabindex="-1" data-success="{{form.success}}"></p>
+          {{^form.endpoint}}<noscript><p class="form__hint">This form needs JavaScript. Please call or email us instead.</p></noscript>{{/form.endpoint}}
+        </form>

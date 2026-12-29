@@ -1,5 +1,5 @@
 <#
-  OrbitPeak Digital - shared component sync
+  NextWave Web - shared component sync
   ------------------------------------
   The site's shared head tags, header (navigation) and footer live in /partials.
   Each page contains marker comments like:
@@ -39,6 +39,8 @@ Get-ChildItem -Path $Root -Filter *.html | ForEach-Object {
     $body = $partials[$name]
     $html = [regex]::Replace($html, $pattern, [System.Text.RegularExpressions.MatchEvaluator] { param($m) "$open`n$body`n  $close" })
   }
+  # Hosts show 404.html at any address, so its links must start from the site root
+  if ($page.Name -eq '404.html') { $html = [regex]::Replace($html, '(href|src)="(?![a-z]+:|#|/)', '$1="/') }
   if ($html -ne $before) { [IO.File]::WriteAllText($page.FullName, $html, $utf8); $changed++; Write-Output "updated  $($page.Name)" }
   else { Write-Output "current  $($page.Name)" }
 }

@@ -1,0 +1,109 @@
+/* NextWave Web templates: shared foundation.
+   Structure and behaviour only. Each template's look lives in its own theme.css,
+   and colors/fonts come from "theme" in template-src/<name>/site.json. */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { font: 400 1.0625rem/1.65 var(--font-body), system-ui, sans-serif; color: var(--ink); background: var(--bg); overflow-x: clip; }
+img { display: block; max-width: 100%; height: auto; }
+ul, ol { list-style: none; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--font-display), system-ui, sans-serif; line-height: 1.1; text-wrap: balance; overflow-wrap: break-word; }
+p { text-wrap: pretty; }
+button, input, select, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--focus, var(--brand)); outline-offset: 3px; }
+[id] { scroll-margin-top: 96px; }
+main:focus { outline: none; }
+.wrap { width: 100%; max-width: 1220px; margin-inline: auto; padding-inline: clamp(20px, 4vw, 40px); }
+.band { padding-block: clamp(72px, 9vw, 128px); }
+.cover { width: 100%; height: 100%; object-fit: cover; }
+.skip { position: absolute; left: 12px; top: -80px; z-index: 60; padding: 10px 16px; background: var(--ink); color: var(--bg); }
+.skip:focus { top: 12px; }
+
+/* Demo notice (only present while "demo" is true) */
+.demo-bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; padding: 8px clamp(20px, 4vw, 40px); background: #0b0d12; color: #d5dae3; font: 400 .875rem/1.5 system-ui, sans-serif; }
+.demo-bar p { display: flex; flex-wrap: wrap; gap: 0 20px; align-items: center; }
+.demo-bar p:first-child { gap: 0 6px; }
+.demo-bar a { color: #8cc2ff; padding-block: 2px; }
+
+/* Buttons */
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 12px 26px; border: 2px solid var(--brand); border-radius: var(--button-radius, 6px); background: var(--brand); color: var(--on-brand); font-weight: 600; line-height: 1.2; text-decoration: none; cursor: pointer; transition: background-color .2s, color .2s, border-color .2s, transform .2s; }
+.button:hover { background: var(--brand-dark); border-color: var(--brand-dark); color: var(--on-brand-dark, var(--on-brand)); }
+.button:active { transform: translateY(1px); }
+.button--line { background: transparent; color: inherit; border-color: currentColor; }
+.button:disabled { opacity: .6; cursor: progress; }
+.actions { display: flex; flex-wrap: wrap; gap: 14px; }
+
+/* Header and menu */
+.site-header { position: sticky; top: 0; z-index: 50; background: var(--header-bg, var(--bg)); color: var(--header-ink, var(--ink)); }
+.site-header__in { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 76px; }
+.logo { font-family: var(--font-display), system-ui, sans-serif; font-size: 1.45rem; line-height: 1.1; text-decoration: none; }
+.logo img { max-height: 48px; width: auto; }
+.menu, .menu ul { display: flex; align-items: center; gap: clamp(16px, 2.2vw, 30px); }
+.menu li a { display: block; padding-block: 8px; text-decoration: none; font-size: 1rem; background: linear-gradient(currentColor, currentColor) 0 calc(100% - 4px) / 0 2px no-repeat; transition: background-size .25s; }
+.menu li a:hover, .menu li a[aria-current] { background-size: 100% 2px; }
+.menu .button { min-height: 44px; padding: 8px 20px; }
+.menu-btn { display: none; align-items: center; gap: 10px; min-height: 44px; padding: 8px 14px; border: 1px solid currentColor; border-radius: var(--button-radius, 6px); background: none; cursor: pointer; }
+.menu-btn i { width: 18px; height: 8px; border-block: 2px solid currentColor; transition: height .2s; }
+.menu-btn[aria-expanded="true"] i { height: 2px; border-bottom-width: 0; }
+@media (max-width: 940px) {
+  .site-header__in { min-height: 68px; }
+  .menu { display: flex; flex-direction: column; align-items: stretch; gap: 20px; position: absolute; inset: 100% 0 auto; padding: 12px clamp(20px, 4vw, 40px) 28px; max-height: calc(100vh - 68px); overflow-y: auto; background: var(--header-bg, var(--bg)); border-bottom: 1px solid var(--line); }
+  .menu ul { flex-direction: column; align-items: stretch; gap: 0; }
+  .menu li + li { border-top: 1px solid var(--line); }
+  .menu li a { padding-block: 14px; font-size: 1.15rem; }
+  .js .menu-btn { display: inline-flex; }
+  .js .menu:not(.is-open) { display: none; }
+  html:not(.js) .menu { position: static; }
+  html:not(.js) .site-header { position: static; }
+  html:not(.js) .site-header__in { flex-wrap: wrap; }
+}
+
+/* Forms */
+.form__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 22px; }
+.field { display: grid; align-content: start; gap: 6px; min-width: 0; }
+.field--wide { grid-column: 1 / -1; }
+.field label { font-weight: 600; font-size: .95rem; }
+.field input, .field select, .field textarea { width: 100%; min-height: 50px; padding: 11px 14px; border: 1px solid var(--field-line); border-radius: var(--field-radius, 6px); background: var(--field-bg); color: var(--field-ink, var(--ink)); }
+.field textarea { resize: vertical; }
+.field [aria-invalid="true"] { border-color: var(--error); box-shadow: 0 0 0 1px var(--error); }
+.field__error, .form__status.is-error { color: var(--error); font-size: .92rem; }
+.field__error:empty { display: none; }
+.form__demo { padding: 10px 14px; margin-bottom: 14px; border: 1px dashed currentColor; border-radius: var(--field-radius, 6px); font-size: .95rem; }
+.form__hint { font-size: .9rem; margin-bottom: 16px; }
+.form__status { margin-top: 16px; font-weight: 600; }
+.form__status:empty { display: none; }
+.form__status:focus { outline: none; }
+.trap { position: absolute; left: -9999px; }
+@media (max-width: 560px) { .form__grid { grid-template-columns: 1fr; } .form .button { width: 100%; } }
+
+/* Photos that open in the viewer */
+.shot { display: block; position: relative; overflow: hidden; color: inherit; text-decoration: none; }
+.shot img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s cubic-bezier(.2, .8, .2, 1); }
+.shot:hover img { transform: scale(1.04); }
+.lightbox { width: 100vw; height: 100vh; max-width: none; max-height: none; border: 0; background: rgba(8, 9, 11, .95); color: #fff; }
+.lightbox[open] { display: grid; grid-template: auto 1fr auto / 1fr 1fr; gap: 14px; padding: 18px; align-items: center; }
+.lightbox figure { grid-area: 2 / 1 / 3 / 3; display: grid; justify-items: center; gap: 12px; min-height: 0; }
+.lightbox img { max-height: calc(100vh - 200px); width: auto; object-fit: contain; }
+.lightbox__btn { min-height: 44px; padding: 8px 18px; border: 1px solid #fff; border-radius: 6px; background: transparent; color: #fff; cursor: pointer; }
+.lightbox__btn:hover { background: #fff; color: #000; }
+.lightbox__close { grid-area: 1 / 2; justify-self: end; }
+.lightbox__prev { grid-area: 3 / 1; justify-self: end; }
+.lightbox__next { grid-area: 3 / 2; justify-self: start; }
+
+/* Before-and-after slider */
+.compare { position: relative; overflow: hidden; aspect-ratio: 3 / 2; --pos: 50%; }
+.compare img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.compare__before { clip-path: inset(0 calc(100% - var(--pos)) 0 0); }
+.compare__before--simulated { filter: saturate(.3) contrast(.72) brightness(.72) sepia(.4) blur(.6px); }
+.compare::after { content: ""; position: absolute; inset: 0 auto 0 var(--pos); width: 3px; margin-left: -1.5px; background: #fff; pointer-events: none; }
+.compare__tag { position: absolute; bottom: 14px; padding: 4px 12px; background: rgba(0, 0, 0, .78); color: #fff; font-size: .9rem; pointer-events: none; }
+.compare__tag--b { left: 14px; } .compare__tag--a { right: 14px; }
+.compare input { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; touch-action: pan-y; }
+.compare:focus-within { outline: 3px solid var(--focus, var(--brand)); outline-offset: 3px; }
+
+/* Gentle entrance, only with JavaScript and when motion is welcome */
+@media (prefers-reduced-motion: no-preference) {
+  .js .rise { opacity: 0; transform: translateY(22px); transition: opacity .7s, transform .7s cubic-bezier(.2, .8, .2, 1); }
+  .js .rise.is-in { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }

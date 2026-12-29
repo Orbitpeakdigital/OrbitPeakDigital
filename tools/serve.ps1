@@ -1,5 +1,5 @@
 <#
-  Minimal local preview server for OrbitPeak Digital (no installs needed).
+  Minimal local preview server for NextWave Web (no installs needed).
   Run from the project folder:
       powershell -ExecutionPolicy Bypass -File tools\serve.ps1
   Then open http://localhost:8000 in your browser. Press Ctrl+C to stop.

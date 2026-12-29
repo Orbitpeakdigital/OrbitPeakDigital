@@ -1,0 +1,118 @@
+{
+  "demo": true,
+  "packageQuery": "Restaurant%20Template",
+  "title": "Ember & Oak | Wood-Fired Restaurant",
+  "description": "Seasonal plates cooked over a wood fire. See the menu, opening hours and location, or request a table.",
+  "url": "https://www.example.com/",
+  "business": {
+    "name": "Ember & Oak",
+    "phone": "(555) 555-0142",
+    "phoneLink": "+15555550142",
+    "email": "hello@example.com",
+    "street": "123 Example Street",
+    "city": "Your City, ST 00000",
+    "mapLink": "https://www.google.com/maps/search/?api=1&query=Your+City"
+  },
+  "logo": { "image": "", "first": "Ember ", "second": "& Oak" },
+  "theme": {
+    "browserColor": "#12211c",
+    "fontUrl": "https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Gloock&display=swap",
+    "variables": {
+      "font-display": "\"Gloock\"",
+      "font-body": "\"Figtree\"",
+      "bg": "#12211c",
+      "ink": "#eef2e4",
+      "muted": "#b9c5b6",
+      "line": "#33463e",
+      "brand": "#eda63a",
+      "brand-dark": "#ffc163",
+      "on-brand": "#1b1406",
+      "paper": "#e7ecdb",
+      "paper-ink": "#17261f",
+      "field-bg": "#1b2e27",
+      "field-line": "#6d8377",
+      "error": "#ffb09c",
+      "button-radius": "2px",
+      "field-radius": "2px"
+    }
+  },
+  "nav": [
+    { "label": "Menu", "href": "#menu-list" },
+    { "label": "Our kitchen", "href": "#about" },
+    { "label": "Gallery", "href": "#gallery" },
+    { "label": "Hours & location", "href": "#visit" }
+  ],
+  "cta": { "label": "Request a table", "href": "#reserve" },
+  "hero": {
+    "image": "images/hero.jpg",
+    "alt": "Dining room with wooden chairs, warm wall panels and tall windows",
+    "heading": "Dinner, cooked over the fire",
+    "text": "Seasonal plates, a short wine list and a room made for long evenings.",
+    "secondLabel": "See the menu"
+  },
+  "menuIntro": { "heading": "The menu", "text": "Our menu follows the season. Tell us about allergies when you book and we'll guide you through it." },
+  "menuFeatures": [
+    { "image": "images/shared-plates.jpg", "alt": "Three plates of roast meat, salad and toast on a wooden table", "caption": "Plates for the table" },
+    { "image": "images/pasta.jpg", "alt": "Bow-tie pasta with tomatoes and salad leaves", "caption": "Garden pasta" },
+    { "image": "images/dessert.jpg", "alt": "Caramel being poured over ice cream and a brownie", "caption": "Burnt caramel brownie" }
+  ],
+  "menu": [
+    { "category": "To start", "items": [
+      { "name": "Fire-roasted beets", "text": "Whipped feta, walnut, dill", "price": "$12" },
+      { "name": "Grilled sourdough", "text": "Smoked butter, sea salt", "price": "$8" },
+      { "name": "Charred corn soup", "text": "Lime, chili oil", "price": "$11" }
+    ] },
+    { "category": "From the fire", "items": [
+      { "name": "Half chicken", "text": "Lemon, thyme, pan juices", "price": "$26" },
+      { "name": "Sliced flank steak", "text": "Herb sauce, shaved radish", "price": "$32" },
+      { "name": "Whole trout", "text": "Fennel, brown butter", "price": "$29" }
+    ] },
+    { "category": "Pasta & greens", "items": [
+      { "name": "Garden pasta", "text": "Basil pesto, blistered tomato", "price": "$19" },
+      { "name": "Mushroom rigatoni", "text": "Rosemary cream, parmesan", "price": "$21" },
+      { "name": "Little gem salad", "text": "Buttermilk, toasted seeds", "price": "$13" }
+    ] },
+    { "category": "To finish", "items": [
+      { "name": "Burnt caramel brownie", "text": "Vanilla ice cream", "price": "$11" },
+      { "name": "Olive oil cake", "text": "Roast plum, crème fraîche", "price": "$10" },
+      { "name": "Cheese plate", "text": "Three cheeses, honey", "price": "$16" }
+    ] }
+  ],
+  "about": {
+    "image": "images/chef.jpg",
+    "alt": "Chef finishing a dish under copper heat lamps",
+    "heading": "One fire, one small kitchen",
+    "paragraphs": [
+      "Everything on our menu passes through the wood oven or over the grill at some point in the day. It is slower than a gas burner, and it is the reason the food tastes the way it does.",
+      "We buy in small amounts, change dishes when produce changes and keep the menu short enough to cook every plate with care."
+    ]
+  },
+  "galleryHeading": "In the room",
+  "gallery": [
+    { "image": "images/dining-room.jpg", "alt": "Bright double-height dining room with an open bar", "caption": "The main room" },
+    { "image": "images/dinner-service.jpg", "alt": "Plated starter and wine glasses on a dark table", "caption": "Evening service" },
+    { "image": "images/terrace.jpg", "alt": "Covered terrace with tables overlooking the water", "caption": "The terrace" }
+  ],
+  "visit": { "heading": "Hours & location", "note": "Walk-ins are welcome when we have space." },
+  "hours": [
+    { "days": "Monday", "time": "Closed" },
+    { "days": "Tuesday to Thursday", "time": "5pm – 10pm" },
+    { "days": "Friday & Saturday", "time": "5pm – 11pm" },
+    { "days": "Sunday", "time": "12pm – 8pm" }
+  ],
+  "reserve": { "heading": "Request a table", "text": "Send us your details and we'll reply to confirm. Your table is not booked until you hear from us. For groups of nine or more, please call." },
+  "form": {
+    "endpoint": "",
+    "button": "Send request",
+    "success": "Thank you. We have your request and will reply to confirm your table.",
+    "fields": [
+      { "name": "name", "label": "Name", "type": "text", "autocomplete": "name", "required": true, "error": "Please enter your name." },
+      { "name": "phone", "label": "Phone", "type": "tel", "autocomplete": "tel", "required": true, "error": "Please enter a phone number with at least 7 digits." },
+      { "name": "email", "label": "Email", "type": "email", "autocomplete": "email", "required": true, "error": "Please enter an email like name@example.com.", "wide": true },
+      { "name": "date", "label": "Date", "type": "date", "required": true, "error": "Please choose today or a later date." },
+      { "name": "time", "label": "Time", "select": true, "choices": ["12:00pm (Sunday only)", "2:00pm (Sunday only)", "5:00pm", "6:00pm", "7:00pm", "8:00pm", "9:00pm"], "required": true, "error": "Please choose a time." },
+      { "name": "guests", "label": "Guests", "select": true, "choices": ["1", "2", "3", "4", "5", "6", "7", "8"], "required": true, "error": "Please choose the number of guests.", "wide": true },
+      { "name": "notes", "label": "Allergies or requests", "textarea": true, "error": "", "wide": true }
+    ]
+  }
+}

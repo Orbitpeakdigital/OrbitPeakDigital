@@ -1,11 +1,15 @@
-# OrbitPeak Digital: Agency Website
+# NextWave Web: Agency Website
 
 Static site: plain HTML, CSS and JavaScript. No frameworks, no build step required to view it.
 
 ## Structure
 ```
 index.html            Home
-templates.html        Website template gallery (with filters)
+templates.html        Our Website Templates (five live demos) + layout concepts with filters
+404.html              "Page not found" page (most hosts use it automatically)
+demos/                The five working template websites
+template-src/         Content and layouts for the demos (no need to upload)
+TEMPLATES.md          How to customize a template for a client
 services.html         Services
 pricing.html          Pricing: templates, custom websites, maintenance + FAQ
 portfolio.html        Sample projects (demonstrations, not client work)
@@ -19,6 +23,7 @@ css/styles.css        All styles (design tokens at the top in :root)
 js/main.js            Nav, mobile menu, reveals, filters, contact form
 partials/             Shared head tags, header (nav) and footer: edit these
 tools/sync-partials.ps1  Copies the partials into every page
+tools/build-templates.ps1  Builds the template websites from template-src
 tools/serve.ps1       Local preview server (no installs needed)
 ```
 
@@ -52,14 +57,14 @@ and never claims a message was delivered. After it's connected, the success mess
 Formspree confirms receipt; failures show an error and keep what the visitor typed.
 Formspree's free plan has a monthly submission limit; check their current plans.
 
-### 2. Business email: lindberg@orbitpeakdigital.com
+### 2. Business email: lindberg@nextwaveweb.com
 Shown on the contact page, footer, Privacy Policy and Terms, with clickable `mailto:` links, plus
 "Mailbox not active yet" badges. Once the mailbox works, search the project for
 `pending-note` and `EMAIL PLACEHOLDER` and remove those badges (footer: edit `partials/footer.html`, then sync).
 
-### 3. Domain: orbitpeakdigital.com
+### 3. Domain: nextwaveweb.com
 All canonical URLs, Open Graph URLs, `sitemap.xml`, `robots.txt` and the homepage structured data use
-`https://orbitpeakdigital.com`. Register the domain and connect it to your host before publishing; until then
+`https://nextwaveweb.com`. Register the domain and connect it to your host before publishing; until then
 those URLs (including the social sharing image) will not load. If the address changes, for example to `www.`,
 find-and-replace it across the whole project (HTML, partials, sitemap.xml, robots.txt), then run the sync.
 
@@ -69,6 +74,8 @@ yellow `[PLACEHOLDER]` (legal name, address, effective date, payment, refund and
 then delete the "Draft for review" box at the top of each page.
 
 ### 5. Other placeholders
+- `[YOUR NAME]` appears twice in the About Me section of `index.html`.
+- `[APPROVED BUSINESS PHONE NUMBER]` is on `contact.html`; a comment beside it shows how to add the real link.
 - Business hours on the contact page are marked "(placeholder)".
 - Social icons in the footer are non-clickable placeholders: swap each `<span class="socials__item">` for
   `<a href="https://..." aria-label="...">` in `partials/footer.html`.

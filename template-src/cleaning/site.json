@@ -1,0 +1,112 @@
+{
+  "demo": true,
+  "packageQuery": "Cleaning%20Company%20Template",
+  "title": "Brightnest Cleaning | Home & Office Cleaning",
+  "description": "Regular home cleaning, deep cleans and office cleaning. See example packages and request a quote.",
+  "url": "https://www.example.com/",
+  "business": {
+    "name": "Brightnest Cleaning",
+    "phone": "(555) 555-0125",
+    "phoneLink": "+15555550125",
+    "email": "hello@example.com",
+    "street": "123 Example Street",
+    "city": "Your City, ST 00000",
+    "hours": "Monday to Saturday, 8am – 6pm"
+  },
+  "logo": { "image": "", "first": "Bright", "second": "nest" },
+  "theme": {
+    "browserColor": "#a9e5d6",
+    "fontUrl": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Instrument+Sans:wght@400;600&display=swap",
+    "variables": {
+      "font-display": "\"Bricolage Grotesque\"",
+      "font-body": "\"Instrument Sans\"",
+      "bg": "#ffffff",
+      "ink": "#2a1b3d",
+      "muted": "#5d5070",
+      "line": "#ded8e6",
+      "brand": "#a8127a",
+      "brand-dark": "#2a1b3d",
+      "on-brand": "#ffffff",
+      "mint": "#a9e5d6",
+      "sun": "#ffd84d",
+      "field-bg": "#ffffff",
+      "field-line": "#85779a",
+      "error": "#a51616",
+      "button-radius": "14px",
+      "field-radius": "12px"
+    }
+  },
+  "nav": [
+    { "label": "Homes", "href": "#homes" },
+    { "label": "Workplaces", "href": "#workplaces" },
+    { "label": "Prices", "href": "#prices" },
+    { "label": "Reviews", "href": "#reviews" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "cta": { "label": "Get a quote", "href": "#quote" },
+  "hero": {
+    "image": "images/hero.jpg",
+    "alt": "Hand in a pink rubber glove holding a yellow spray bottle against a mint wall",
+    "heading": "Come home to clean",
+    "text": "Friendly, thorough cleaning for homes and workplaces, on a schedule that fits around you.",
+    "secondLabel": "See example prices"
+  },
+  "homes": {
+    "heading": "For your home",
+    "text": "The same checklist every visit, plus the extras you ask for.",
+    "image": "images/living-room.jpg",
+    "alt": "Tidy living room with a yellow armchair and wooden floor",
+    "services": [
+      { "name": "Regular cleaning", "text": "Weekly or every two weeks: kitchen, bathrooms, dusting and floors." },
+      { "name": "Deep clean", "text": "Inside the oven, behind furniture, baseboards and grout." },
+      { "name": "Moving in or out", "text": "An empty-home clean, ready for keys to change hands." }
+    ]
+  },
+  "workplaces": {
+    "heading": "For your workplace",
+    "text": "Before opening, after closing or during quiet hours.",
+    "image": "images/office.jpg",
+    "alt": "Spotless open-plan office corridor with polished floors",
+    "services": [
+      { "name": "Offices", "text": "Desks, meeting rooms, kitchens and washrooms." },
+      { "name": "Shops & studios", "text": "Floors, glass and customer areas ready for opening time." },
+      { "name": "Shared buildings", "text": "Entrances, stairs, elevators and corridors." }
+    ]
+  },
+  "photos": [
+    { "image": "images/kitchen.jpg", "alt": "Bright white kitchen with clear countertops", "caption": "Kitchens" },
+    { "image": "images/window-cleaning.jpg", "alt": "Cleaner in yellow gloves wiping a window frame", "caption": "Windows and frames" },
+    { "image": "images/lounge.jpg", "alt": "Light-filled lounge with cream sofas", "caption": "Living spaces" },
+    { "image": "images/bathroom.jpg", "alt": "White bathroom with plants and a checkered floor", "caption": "Bathrooms" }
+  ],
+  "photosHeading": "Every room, properly done",
+  "pricesHeading": "Example prices",
+  "pricesNote": "Example packages for this demo. Final prices depend on size and condition, and are agreed before the first visit.",
+  "prices": [
+    { "name": "Apartment refresh", "price": "$95", "unit": "per visit", "text": "Up to 2 bedrooms. Kitchen, bathroom, dusting and floors.", "choice": "Regular home cleaning" },
+    { "name": "Family home", "price": "$145", "unit": "per visit", "text": "Up to 4 bedrooms. Everything in the refresh, plus beds made.", "choice": "Regular home cleaning" },
+    { "name": "Deep clean", "price": "$290", "unit": "one visit", "text": "Up to 4 bedrooms. A top-to-bottom clean, including the oven.", "choice": "Deep clean" },
+    { "name": "Workplace", "price": "Custom", "unit": "quoted after a visit", "text": "Priced on floor area, schedule and access.", "choice": "Workplace cleaning" }
+  ],
+  "reviewsHeading": "Customer reviews",
+  "reviewsNote": "These are demo reviews written to show the layout. They are not from real customers. Replace them with genuine reviews, used with permission.",
+  "reviews": [
+    { "text": "This is where a customer might say how the clean went and what they noticed first.", "name": "Demo customer A", "detail": "Regular cleaning" },
+    { "text": "A short review about reliability works well here, such as arriving on time or good communication.", "name": "Demo customer B", "detail": "Office cleaning" },
+    { "text": "Use this space for a review about a one-off job, like a deep clean or a move.", "name": "Demo customer C", "detail": "Deep clean" }
+  ],
+  "quote": { "heading": "Get your quote", "text": "Tell us about the space. We'll reply with a price and the next available days." },
+  "form": {
+    "endpoint": "",
+    "button": "Request a quote",
+    "success": "Thank you. We have your details and will reply with a quote.",
+    "fields": [
+      { "name": "name", "label": "Name", "type": "text", "autocomplete": "name", "required": true, "error": "Please enter your name." },
+      { "name": "phone", "label": "Phone (optional)", "type": "tel", "autocomplete": "tel", "error": "Please enter a phone number with at least 7 digits." },
+      { "name": "email", "label": "Email", "type": "email", "autocomplete": "email", "required": true, "error": "Please enter an email like name@example.com.", "wide": true },
+      { "name": "package", "label": "Type of cleaning", "select": true, "choices": ["Regular home cleaning", "Deep clean", "Moving in or out", "Workplace cleaning"], "required": true, "error": "Please choose a type of cleaning." },
+      { "name": "often", "label": "How often?", "select": true, "choices": ["One time", "Every week", "Every two weeks", "Every month", "Not sure yet"], "required": true, "error": "Please choose how often." },
+      { "name": "details", "label": "About the space", "textarea": true, "required": true, "error": "Please tell us a little about the space, such as the number of rooms.", "wide": true }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  {{> head}}
+</head>
+<body id="top">
+  {{> header}}
+  <main id="main" tabindex="-1">
+    <section class="hero">
+      <div class="hero__text">
+        <h1>{{hero.heading}}</h1>
+        <p>{{hero.text}}</p>
+        <div class="actions"><a class="button" href="{{cta.href}}">{{cta.label}}</a><a class="button button--line" href="#projects">{{hero.secondLabel}}</a></div>
+      </div>
+      <img class="cover" src="{{hero.image}}" alt="{{hero.alt}}" width="1600" height="1060" fetchpriority="high" />
+    </section>
+
+    <section class="band" id="services">
+      <div class="wrap services">
+        <h2>{{servicesHeading}}</h2>
+        <ul>{{#services}}<li class="rise"><h3>{{name}}</h3><p>{{text}}</p></li>{{/services}}</ul>
+      </div>
+    </section>
+
+    <section class="band projects" id="projects">
+      <div class="wrap">
+        <div class="projects__head"><h2>{{projectsHeading}}</h2><p>{{projectsNote}}</p></div>
+        <div class="projects__grid">
+          {{#projects}}<a class="shot" href="{{image}}" data-photo="{{caption}}: {{detail}}{{#demo}} (sample project){{/demo}}"><img src="{{image}}" alt="{{alt}}" loading="lazy" /><span><strong>{{caption}}</strong>{{detail}}</span></a>
+          {{/projects}}
+        </div>
+      </div>
+    </section>
+
+    <section class="company" id="about">
+      <img class="cover" src="{{about.image}}" alt="{{about.alt}}" loading="lazy" />
+      <div class="company__text">
+        <h2>{{about.heading}}</h2>
+        {{#about.paragraphs}}<p>{{.}}</p>
+        {{/about.paragraphs}}
+      </div>
+    </section>
+
+    <section class="band" id="trust">
+      <div class="wrap">
+        <div class="projects__head"><h2>{{trust.heading}}</h2><p>{{trust.text}}</p></div>
+        <ul class="promises">{{#commitments}}<li><h3>{{name}}</h3><p>{{text}}</p></li>{{/commitments}}</ul>
+        <div class="credentials">
+          <h3>{{trust.credentialsHeading}}</h3>
+          <dl>{{#credentials}}<div><dt>{{name}}</dt><dd>{{value}}</dd></div>{{/credentials}}</dl>
+          {{#demo}}<p>{{trust.credentialsNote}}</p>{{/demo}}
+        </div>
+      </div>
+    </section>
+
+    <section class="band quote" id="quote">
+      <div class="wrap quote__in">
+        <div><h2>{{quote.heading}}</h2><p>{{quote.text}}</p>
+          <address id="contact">
+            <p><a class="big" href="tel:{{business.phoneLink}}">{{business.phone}}</a></p>
+            <p><a href="mailto:{{business.email}}">{{business.email}}</a></p>
+            <p>{{business.street}}<br />{{business.city}}</p>
+            <p>{{business.hours}}</p>
+          </address>
+        </div>
+        {{> form}}
+      </div>
+    </section>
+  </main>
+  <footer class="wrap foot"><p>&copy; <span data-year>2026</span> {{business.name}}</p><p><a href="#top">Back to top</a></p></footer>
+  {{> end}}
+</body>
+</html>

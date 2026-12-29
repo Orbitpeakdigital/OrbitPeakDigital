@@ -1,0 +1,18 @@
+<a class="skip" href="#main">Skip to content</a>
+  {{#demo}}<aside class="demo-bar" aria-label="About this demo">
+    <p><strong>Demo template.</strong> {{business.name}} is a fictional business.</p>
+    <p><a href="../../templates.html#our-templates">All templates</a><a href="../../contact.html?service=template&amp;package={{packageQuery}}">Get this template</a></p>
+  </aside>{{/demo}}
+  <header class="site-header">
+    <div class="wrap site-header__in">
+      <a class="logo" href="#top" aria-label="{{business.name}}, back to top">{{#logo.image}}<img src="{{logo.image}}" alt="" />{{/logo.image}}{{^logo.image}}{{logo.first}}<span>{{logo.second}}</span>{{/logo.image}}</a>
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu"><span class="menu-btn__label">Menu</span><i aria-hidden="true"></i></button>
+      <nav id="menu" class="menu" aria-label="Main">
+        <ul>
+          {{#nav}}<li><a href="{{href}}">{{label}}</a></li>
+          {{/nav}}
+        </ul>
+        <a class="button" href="{{cta.href}}">{{cta.label}}</a>
+      </nav>
+    </div>
+  </header>

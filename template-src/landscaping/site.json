@@ -1,0 +1,97 @@
+{
+  "demo": true,
+  "packageQuery": "Landscaping%20Template",
+  "title": "Fern & Field Landscapes | Garden Design, Planting & Lawn Care",
+  "description": "Garden design, planting, patios and regular lawn care. See sample gardens, check our service areas and request a quote.",
+  "url": "https://www.example.com/",
+  "business": {
+    "name": "Fern & Field Landscapes",
+    "phone": "(555) 555-0163",
+    "phoneLink": "+15555550163",
+    "email": "garden@example.com",
+    "street": "123 Example Street",
+    "city": "Your City, ST 00000",
+    "hours": "Monday to Saturday, 8am – 5pm"
+  },
+  "logo": { "image": "", "first": "Fern & ", "second": "Field" },
+  "theme": {
+    "browserColor": "#1f4d2b",
+    "fontUrl": "https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&family=Young+Serif&display=swap",
+    "variables": {
+      "font-display": "\"Young Serif\"",
+      "font-body": "\"Nunito Sans\"",
+      "bg": "#fbfdf6",
+      "ink": "#1c3323",
+      "muted": "#4c6151",
+      "line": "#cbdabd",
+      "brand": "#b52f58",
+      "brand-dark": "#8f1f42",
+      "on-brand": "#ffffff",
+      "leaf": "#1f4d2b",
+      "pale": "#e2efcf",
+      "field-bg": "#ffffff",
+      "field-line": "#7f9580",
+      "error": "#a3201d",
+      "button-radius": "999px",
+      "field-radius": "14px"
+    }
+  },
+  "nav": [
+    { "label": "Services", "href": "#services" },
+    { "label": "Gardens", "href": "#gallery" },
+    { "label": "About", "href": "#about" },
+    { "label": "Service areas", "href": "#areas" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "cta": { "label": "Get a quote", "href": "#quote" },
+  "hero": {
+    "image": "images/hero.jpg",
+    "alt": "Gravel path between clipped hedges and pink climbing roses",
+    "heading": "A garden you'll want to walk through",
+    "text": "Design, planting and year-round care for gardens of every size.",
+    "secondLabel": "Browse gardens"
+  },
+  "servicesHeading": "How we can help",
+  "servicesText": "Book a single visit, a full redesign or regular care through the year.",
+  "services": [
+    { "name": "Garden design", "text": "A planting plan and layout drawn for your light, soil and budget.", "image": "images/cottage-garden.jpg", "alt": "Cottage surrounded by colorful flower beds and lawn" },
+    { "name": "Lawn care", "text": "Mowing, edging, feeding and reseeding on a schedule that suits you.", "image": "images/lawn.jpg", "alt": "Freshly cut green lawn in front of a modern building" },
+    { "name": "Planting", "text": "Beds, borders, hedges and trees, planted at the right time of year.", "image": "images/seedlings.jpg", "alt": "Young seedlings in rows of small pots" }
+  ],
+  "moreHeading": "We also do",
+  "moreServices": ["Patios & paths", "Hedge trimming", "Irrigation", "Raised beds", "Seasonal clear-ups", "Mulching"],
+  "galleryHeading": "Gardens to wander",
+  "galleryNote": "Sample photos for demonstration. Replace these with your own projects.",
+  "gallery": [
+    { "image": "images/woodland-garden.jpg", "alt": "Shady garden with a pond, moss and tall trees", "caption": "Woodland garden with a pond" },
+    { "image": "images/poolside.jpg", "alt": "Palms and lawn beside a swimming pool", "caption": "Poolside planting" },
+    { "image": "images/cottage-garden.jpg", "alt": "Cottage surrounded by colorful flower beds", "caption": "Cottage borders" },
+    { "image": "images/hero.jpg", "alt": "Rose-lined gravel path", "caption": "Rose walk" },
+    { "image": "images/lawn.jpg", "alt": "Close view of a dense green lawn", "caption": "Lawn renewal" }
+  ],
+  "about": {
+    "image": "images/soil.jpg",
+    "alt": "Metal scoop filled with dark potting soil",
+    "heading": "We start with the soil",
+    "paragraphs": [
+      "Good gardens come from understanding what is already there: where the light falls, how the ground drains and which plants are happy. We look at all of it before we suggest anything.",
+      "Then we plant for the long run, with choices that suit your garden and the time you want to spend looking after it."
+    ]
+  },
+  "areas": { "heading": "Where we work", "text": "Example areas are shown here. Not sure if we reach you? Send us your ZIP code and we'll let you know." },
+  "areaList": ["Northside", "Riverside", "Old Town", "Westfield", "Lakeview", "Hillcrest", "Eastgate", "Southbrook"],
+  "quote": { "heading": "Tell us about your garden", "text": "A few details are enough to start. We'll reply to arrange a visit before giving you a price." },
+  "form": {
+    "endpoint": "",
+    "button": "Request a quote",
+    "success": "Thank you. We have your details and will reply to arrange a visit.",
+    "fields": [
+      { "name": "name", "label": "Name", "type": "text", "autocomplete": "name", "required": true, "error": "Please enter your name." },
+      { "name": "phone", "label": "Phone (optional)", "type": "tel", "autocomplete": "tel", "error": "Please enter a phone number with at least 7 digits." },
+      { "name": "email", "label": "Email", "type": "email", "autocomplete": "email", "required": true, "error": "Please enter an email like name@example.com." },
+      { "name": "zip", "label": "ZIP code", "type": "text", "autocomplete": "postal-code", "required": true, "error": "Please enter your ZIP code." },
+      { "name": "service", "label": "What do you need?", "select": true, "choices": ["Garden design", "Lawn care", "Planting", "Patio or path", "Regular maintenance", "Something else"], "required": true, "error": "Please choose a service.", "wide": true },
+      { "name": "details", "label": "About your garden", "textarea": true, "required": true, "error": "Please tell us a little about your garden.", "wide": true }
+    ]
+  }
+}

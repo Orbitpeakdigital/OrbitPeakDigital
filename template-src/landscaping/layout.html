@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  {{> head}}
+</head>
+<body id="top">
+  {{> header}}
+  <main id="main" tabindex="-1">
+    <section class="hero wrap">
+      <h1>{{hero.heading}}</h1>
+      <div class="hero__side"><p>{{hero.text}}</p><div class="actions"><a class="button" href="{{cta.href}}">{{cta.label}}</a><a class="button button--line" href="#gallery">{{hero.secondLabel}}</a></div></div>
+      <img src="{{hero.image}}" alt="{{hero.alt}}" width="1600" height="900" fetchpriority="high" />
+    </section>
+
+    <section class="band wrap" id="services">
+      <div class="lead"><h2>{{servicesHeading}}</h2><p>{{servicesText}}</p></div>
+      <ul class="services">{{#services}}<li class="rise"><img src="{{image}}" alt="{{alt}}" loading="lazy" /><h3>{{name}}</h3><p>{{text}}</p></li>{{/services}}</ul>
+      <div class="more"><h3>{{moreHeading}}</h3><ul>{{#moreServices}}<li>{{.}}</li>{{/moreServices}}</ul></div>
+    </section>
+
+    <section class="band gardens" id="gallery">
+      <div class="wrap">
+        <div class="lead"><h2>{{galleryHeading}}</h2><p>{{galleryNote}}</p></div>
+        <div class="gardens__grid">
+          {{#gallery}}<a class="shot" href="{{image}}" data-photo="{{caption}}{{#demo}} (sample photo){{/demo}}"><img src="{{image}}" alt="{{alt}}" loading="lazy" /><span>{{caption}}</span></a>
+          {{/gallery}}
+        </div>
+      </div>
+    </section>
+
+    <section class="band wrap about" id="about">
+      <div><h2>{{about.heading}}</h2>
+        {{#about.paragraphs}}<p>{{.}}</p>
+        {{/about.paragraphs}}
+      </div>
+      <img class="rise" src="{{about.image}}" alt="{{about.alt}}" loading="lazy" width="1100" height="734" />
+    </section>
+
+    <section class="areas" id="areas">
+      <div class="wrap areas__in">
+        <div><h2>{{areas.heading}}</h2><p>{{areas.text}}</p></div>
+        <ul>{{#areaList}}<li>{{.}}</li>{{/areaList}}</ul>
+      </div>
+    </section>
+
+    <section class="band wrap quote" id="quote">
+      <div><h2>{{quote.heading}}</h2><p>{{quote.text}}</p>
+        <address id="contact">
+          <h3>Contact us directly</h3>
+          <p><a href="tel:{{business.phoneLink}}">{{business.phone}}</a></p>
+          <p><a href="mailto:{{business.email}}">{{business.email}}</a></p>
+          <p>{{business.street}}<br />{{business.city}}</p>
+          <p>{{business.hours}}</p>
+        </address>
+      </div>
+      {{> form}}
+    </section>
+  </main>
+  <footer class="foot"><div class="wrap"><p>&copy; <span data-year>2026</span> {{business.name}}</p><p><a href="#top">Back to top</a></p></div></footer>
+  {{> end}}
+</body>
+</html>

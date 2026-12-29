@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  {{> head}}
+</head>
+<body id="top">
+  {{> header}}
+  <main id="main" tabindex="-1">
+    <section class="hero">
+      <img src="{{hero.image}}" alt="{{hero.alt}}" width="1600" height="945" fetchpriority="high" />
+      <div class="wrap hero__text">
+        <h1>{{hero.heading}}</h1>
+        <div><p>{{hero.text}}</p><div class="actions"><a class="button" href="{{cta.href}}">{{cta.label}}</a><a class="button button--line" href="#packages">{{hero.secondLabel}}</a></div></div>
+      </div>
+    </section>
+
+    <section class="band" id="packages">
+      <div class="wrap">
+        <h2>{{packagesHeading}}</h2>
+        <div class="packages">
+          {{#packages}}<article>
+            <h3>{{name}}</h3>
+            <p class="price">{{price}}</p>
+            <p class="time">{{time}}</p>
+            <ul>{{#includes}}<li>{{.}}</li>{{/includes}}</ul>
+            <a class="button button--line" href="#book" data-package="{{name}}">Choose<span class="vh"> {{name}}</span></a>
+          </article>
+          {{/packages}}
+        </div>
+        <p class="note">{{packagesNote}}</p>
+      </div>
+    </section>
+
+    <section class="steps" id="services">
+      <img class="cover" src="{{servicesImage}}" alt="{{servicesAlt}}" loading="lazy" />
+      <div class="steps__text">
+        <h2>{{servicesHeading}}</h2>
+        <dl>{{#services}}<div><dt>{{name}}</dt><dd>{{text}}</dd></div>{{/services}}</dl>
+      </div>
+    </section>
+
+    <section class="band" id="results">
+      <div class="wrap">
+        <h2>{{resultsHeading}}</h2>
+        <p class="note">{{resultsNote}}</p>
+        <div class="results">
+          {{#results}}<figure>
+            <div class="compare">
+              <img src="{{after}}" alt="{{alt}}, after detailing" loading="lazy" />
+              <img class="compare__before{{#simulated}} compare__before--simulated{{/simulated}}" src="{{before}}" alt="{{alt}}, before detailing" loading="lazy" />
+              <span class="compare__tag compare__tag--b">Before{{#simulated}} (simulated){{/simulated}}</span><span class="compare__tag compare__tag--a">After</span>
+              <input type="range" min="0" max="100" value="50" aria-label="{{name}}: show more or less of the before photo" />
+            </div>
+            <figcaption>{{name}}</figcaption>
+          </figure>
+          {{/results}}
+        </div>
+        <div class="bay__head"><h3>{{galleryHeading}}</h3>{{#demo}}<p>{{galleryNote}}</p>{{/demo}}</div>
+        <div class="bay">
+          {{#gallery}}<a class="shot" href="{{image}}" data-photo="{{caption}}"><img src="{{image}}" alt="{{alt}}" loading="lazy" /></a>
+          {{/gallery}}
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="wrap about__in">
+        <div><h2>{{about.heading}}</h2>
+          {{#about.paragraphs}}<p>{{.}}</p>
+          {{/about.paragraphs}}
+        </div>
+        <img src="{{about.image}}" alt="{{about.alt}}" loading="lazy" width="1100" height="734" />
+      </div>
+    </section>
+
+    <section class="band" id="book">
+      <div class="wrap book">
+        {{> form}}
+        <div><h2>{{book.heading}}</h2><p>{{book.text}}</p>
+          <address id="contact">
+            <p><a class="big" href="tel:{{business.phoneLink}}">{{business.phone}}</a></p>
+            <p><a href="mailto:{{business.email}}">{{business.email}}</a></p>
+            <p>{{business.street}}<br />{{business.city}}</p>
+            <p>{{business.hours}}</p>
+          </address>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap foot"><p>&copy; <span data-year>2026</span> {{business.name}}</p><p><a href="#top">Back to top</a></p></footer>
+  {{> end}}
+</body>
+</html>

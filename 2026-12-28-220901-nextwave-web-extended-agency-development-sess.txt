@@ -1,0 +1,1401 @@
+ ▐▛███▛█   Claude Code v2.1.358
+▝▜██████▀  Opus 5.6 with medium effort · Claude Pro
+ ▝▝   ▝▝   ~\NextWaveWeb
+
+  ✉ You've got mail · a letter from the Claude Code team · /letter to open
+
+∷ SessionStart:startup hook failed
+  Failed to run: Hook ""${CLAUDE_PLUGIN_ROOT}/hooks/run-hook.cmd" session-start"
+  requires bash but Git Bash was not found. Install Git for Windows 
+  (https://git-scm.com/downloads/win), or put the program…
+
+> # NEXTWAVE WEB — EXTENDED AGENCY DEVELOPMENT SESSION                          
+                                                                                
+  I want you to perform an extensive development and improvement session on my  
+  existing NextWave Web website.                                                
+                                                                                
+  ## IMPORTANT WORKING INSTRUCTIONS                                             
+                                                                                
+  - Work autonomously through the tasks below.                                  
+  - Aim for up to 4 hours of productive development work, but do not claim to   
+  run for four hours if you cannot.                                             
+  - Do not stop after making a few small changes.                               
+  - Continue working through the checklist until all achievable tasks are       
+  completed.                                                                    
+  - Use all 3 available subagents and assign them separate responsibilities.    
+  - Coordinate their work and avoid conflicting edits.                          
+  - Do not ask me for approval for ordinary, reversible improvements.           
+  - Never overwrite important files, remove existing functionality, or make     
+  destructive changes without checking first.                                   
+  - Preserve the existing website design and business identity.                 
+                                                                                
+  ## 1. EXISTING WEBSITE DESIGN                                                 
+                                                                                
+  Keep the existing NextWave Web identity.                                      
+                                                                                
+  Maintain:                                                                     
+  - Dark modern appearance.                                                     
+  - Premium professional aesthetic.                                             
+  - Electric blue accents.                                                      
+  - Existing layout and branding.                                               
+  - Smooth animations.                                                          
+  - Professional typography.                                                    
+                                                                                
+  Do not redesign the entire website.                                           
+                                                                                
+  Improve the existing website rather than replacing it.                        
+                                                                                
+  ## 2. ABOUT ME SECTION                                                        
+                                                                                
+  Add a professional About Me section to the website.                           
+                                                                                
+  Include:                                                                      
+  - A professional introduction.                                                
+  - Who I am and why I started NextWave Web.                                    
+  - My interest in website development and technology.                          
+  - My goal of helping businesses improve their online presence.                
+  - My commitment to creating modern, professional websites.                    
+  - A short personal message to potential clients.                              
+                                                                                
+  Keep the writing professional, authentic, and approachable.                   
+                                                                                
+  Do not invent qualifications, experience, client testimonials, awards, or     
+  business achievements.                                                        
+                                                                                
+  Make the section visually match the existing website.                         
+                                                                                
+  ## 3. CONTACT INFORMATION                                                     
+                                                                                
+  Add a professional contact section.                                           
+                                                                                
+  Use a placeholder for my approved public business phone number:               
+                                                                                
+  [APPROVED BUSINESS PHONE NUMBER]                                              
+                                                                                
+  Do not publish my personal phone number.                                      
+                                                                                
+  Include:                                                                      
+  - Contact email.                                                              
+  - Business inquiry form.                                                      
+  - Phone contact placeholder.                                                  
+  - Clear call-to-action buttons.                                               
+                                                                                
+  Make sure the contact form has appropriate validation.                        
+                                                                                
+  ## 4. USE THREE SUBAGENTS                                                     
+                                                                                
+  Assign the three subagents these responsibilities:                            
+                                                                                
+  ### SUBAGENT 1 — WEBSITE DESIGN SPECIALIST                                    
+                                                                                
+  Review:                                                                       
+  - Homepage layout.                                                            
+  - Typography.                                                                 
+  - Spacing.                                                                    
+  - Colors.                                                                     
+  - Navigation.                                                                 
+  - About Me section.                                                           
+  - Contact section.                                                            
+                                                                                
+  Improve visual consistency while preserving the current design.               
+                                                                                
+  ### SUBAGENT 2 — DEVELOPMENT SPECIALIST                                       
+                                                                                
+  Review:                                                                       
+  - Website code.                                                               
+  - JavaScript functionality.                                                   
+  - Components.                                                                 
+  - Navigation links.                                                           
+  - Contact form.                                                               
+  - Mobile responsiveness.                                                      
+  - Performance.                                                                
+                                                                                
+  Fix bugs and improve code quality.                                            
+                                                                                
+  ### SUBAGENT 3 — SEO AND QUALITY SPECIALIST                                   
+                                                                                
+  Review:                                                                       
+  - SEO titles.                                                                 
+  - Meta descriptions.                                                          
+  - Heading structure.                                                          
+  - Accessibility.                                                              
+  - Image optimization.                                                         
+  - Page loading performance.                                                   
+  - Search engine indexing basics.                                              
+                                                                                
+  Identify problems and implement appropriate improvements.                     
+                                                                                
+  ## 5. WEBSITE QUALITY IMPROVEMENTS                                            
+                                                                                
+  Review the entire website.                                                    
+                                                                                
+  Look for:                                                                     
+  - Broken links.                                                               
+  - Buttons that do not work.                                                   
+  - Inconsistent spacing.                                                       
+  - Poor mobile layouts.                                                        
+  - Missing information.                                                        
+  - Unnecessary code.                                                           
+  - Accessibility problems.                                                     
+  - Slow-loading assets.                                                        
+                                                                                
+  Fix issues where safe.                                                        
+                                                                                
+  ## 6. TESTING                                                                 
+                                                                                
+  After development:                                                            
+                                                                                
+  - Test the homepage.                                                          
+  - Test navigation.                                                            
+  - Test the About Me section.                                                  
+  - Test contact functionality.                                                 
+  - Check desktop layouts.                                                      
+  - Check mobile layouts.                                                       
+  - Check for console errors.                                                   
+  - Run available build and validation commands.                                
+                                                                                
+  Do not claim something works unless you have tested it.                       
+                                                                                
+  ## 7. FINAL REPORT                                                            
+                                                                                
+  When finished, provide:                                                       
+                                                                                
+  1. Everything you changed.                                                    
+  2. Files you modified.                                                        
+  3. Work completed by each subagent.                                           
+  4. Bugs discovered and fixed.                                                 
+  5. Tests performed and their results.                                         
+  6. Remaining issues.                                                          
+  7. Recommendations for the next development session.                          
+                                                                                
+  ## FINAL INSTRUCTION                                                          
+                                                                                
+  Take ownership of this development session.                                   
+                                                                                
+  Work methodically, use the three subagents effectively, and prioritize        
+  quality over making unnecessary changes.                                      
+                                                                                
+  Do not stop after writing a plan. Actually implement the improvements, test   
+  them, and report the results.                                                 
+                                                                                
+  Preserve the existing website and its functionality throughout the process.   
+  ## 8. TOKEN, TIME AND RESOURCE MANAGEMENT                                     
+                                                                                
+  This instruction is extremely important.                                      
+                                                                                
+  - Never intentionally exceed available token, usage, or time limits.          
+  - Respect all account usage limits and session restrictions.                  
+  - Do not attempt to bypass Anthropic usage limits.                            
+  - Monitor context-window usage throughout the session.                        
+  - Avoid wasting tokens on repetitive explanations or unnecessary analysis.    
+  - Keep subagent tasks focused and prevent duplicated work.                    
+  - Prioritize the most important website improvements first.                   
+  - If approaching a usage or context limit, finish the current safe task and   
+  prepare a detailed progress report.                                           
+  - Save completed work regularly.                                              
+  - Never sacrifice code quality or break existing functionality just to        
+  complete more tasks.                                                          
+  - Do not claim to have worked for four hours if the session ends earlier.     
+                                                                                
+  **Four-hour target:** Work for up to four hours only if the available         
+  session, usage allowance, and context capacity permit it. Never exceed those  
+  limits.                                                                       
+                                                                                
+  If the session must end, leave a clear summary of completed work, remaining   
+  tasks, modified files, and instructions for safely continuing in a new        
+  session.                                                                      
+
+● I'll look at the existing site first, then split the work between the
+  subagents.
+
+  Searched for 1 pattern, read 5 files, ran 3 shell commands (ctrl+o to expand)
+
+● The site on disk is branded OrbitPeak Digital, not NextWave Web. I'll check
+  whether there's another copy, or a record of a rename, before I write any
+  copy.
+
+  Searched for 2 patterns, read 2 files, ran 1 shell command (ctrl+o to expand)
+
+● There's no other copy of "NextWave" in the code; everything says OrbitPeak
+  Digital, so I'll keep that name and flag it in the report. I'm taking a backup
+  next, then building a real-browser test harness since Playwright is down but
+  Edge is installed. · summary
+
+  Made 2 scratchpad edits +131, ran 4 shell commands (ctrl+o to expand)
+
+> the file should be under nextwave web but its still orbitpeak digital         
+
+● I'll rebrand the site from OrbitPeak Digital to NextWave Web, but the domain
+  is unclear: the site uses orbitpeakdigital.com for email and social links, so
+  I need you to tell me the new one. · summary
+
+● Answered Claude's questions:
+  ⎿  · The site currently uses orbitpeakdigital.com for its contact email 
+     (lindberg@orbitpeakdigital.com) and all its web addresses. What should the 
+     NextWave Web version use? → nextwaveweb.com
+
+● Background command "Take baseline screenshots" completed (exit code 0)
+
+● You've chosen nextwaveweb.com, so I'll use that. First I'm checking the
+  baseline results.
+
+  Searched for 1 pattern, read 3 files (ctrl+o to expand)
+
+● Baseline results: no console errors or broken links. The real problems are low
+  button contrast (1.81:1), skipped heading levels on three pages and small tap
+  targets. Now for the rebrand.
+
+  Made 1 scratchpad edit +6, read 1 file, ran 2 shell commands (ctrl+o to expand)
+
+● Background command "Run baseline audit on all pages at desktop and mobile
+  widths" completed (exit code 0)
+
+● The rebrand is done: no "OrbitPeak" left in any site file, and the social
+  image is regenerated. I'm now starting the three subagents, each with its own
+  files so their edits can't collide.
+
+● 0 of 2 builder agents finished (ctrl+o to expand)
+   ├ Website design specialist
+   │ ⎿  Interrupted
+   └ Development specialist
+     ⎿  Interrupted
+
+> 9. BUILD ACTUAL BUSINESS WEBSITE TEMPLATES                                    
+                                                                                
+  I want you to create a collection of fully functional, professional business  
+  website templates that NextWave Web can use as products and customize for     
+  clients.                                                                      
+                                                                                
+  Do not just create mockups, screenshots, descriptions, or placeholder pages.  
+                                                                                
+  Actually build the website templates with working code.                       
+                                                                                
+  TEMPLATE 1 — RESTAURANT WEBSITE                                               
+                                                                                
+  Include:                                                                      
+  - Professional homepage                                                       
+  - Food and menu sections                                                      
+  - About the restaurant                                                        
+  - Opening hours                                                               
+  - Location and contact information                                            
+  - Reservation inquiry section                                                 
+  - Mobile-friendly navigation                                                  
+                                                                                
+  TEMPLATE 2 — CONSTRUCTION WEBSITE                                             
+                                                                                
+  Include:                                                                      
+  - Professional homepage                                                       
+  - Services                                                                    
+  - Previous projects gallery                                                   
+  - About the company                                                           
+  - Quote request form                                                          
+  - Contact information                                                         
+  - Customer trust section                                                      
+                                                                                
+  TEMPLATE 3 — LANDSCAPING WEBSITE                                              
+                                                                                
+  Include:                                                                      
+  - Professional homepage                                                       
+  - Landscaping services                                                        
+  - Project gallery                                                             
+  - About the company                                                           
+  - Service areas                                                               
+  - Quote request form                                                          
+  - Contact section                                                             
+                                                                                
+  TEMPLATE 4 — AUTO DETAILING WEBSITE                                           
+                                                                                
+  Include:                                                                      
+  - Professional homepage                                                       
+  - Detailing packages                                                          
+  - Service descriptions                                                        
+  - Before-and-after gallery                                                    
+  - Booking inquiry form                                                        
+  - About section                                                               
+  - Contact information                                                         
+                                                                                
+  TEMPLATE 5 — CLEANING COMPANY WEBSITE                                         
+                                                                                
+  Include:                                                                      
+  - Professional homepage                                                       
+  - Residential cleaning services                                               
+  - Commercial cleaning services                                                
+  - Pricing or package examples                                                 
+  - Quote request form                                                          
+  - Customer reviews section with clearly labeled demo content                  
+  - Contact information                                                         
+                                                                                
+  DESIGN REQUIREMENTS                                                           
+                                                                                
+  Every template must have:                                                     
+  - Modern premium design                                                       
+  - Responsive desktop and mobile layouts                                       
+  - Professional typography                                                     
+  - Consistent spacing                                                          
+  - Smooth animations where appropriate                                         
+  - Clear calls to action                                                       
+  - Professional navigation                                                     
+  - High-quality imagery                                                        
+  - Consistent branding                                                         
+                                                                                
+  Each template should have its own visual identity. Do not make all five look  
+  identical.                                                                    
+                                                                                
+  FUNCTIONALITY REQUIREMENTS                                                    
+                                                                                
+  - Working navigation                                                          
+  - Functional buttons                                                          
+  - Validated forms                                                             
+  - Clear contact options                                                       
+  - Responsive image galleries                                                  
+  - Accessible layouts                                                          
+  - No broken links                                                             
+  - No fake customer testimonials presented as real                             
+                                                                                
+  Do not claim that a form sends messages or that a booking system works unless 
+  the necessary backend integration exists and has been tested.                 
+                                                                                
+  TEMPLATE PRODUCT SYSTEM                                                       
+                                                                                
+  Create a dedicated section in the existing NextWave Web website called:       
+                                                                                
+  OUR WEBSITE TEMPLATES                                                         
+                                                                                
+  Display all five templates with:                                              
+  - Template preview                                                            
+  - Business category                                                           
+  - Short description                                                           
+  - Features                                                                    
+  - Pricing                                                                     
+  - View Demo button                                                            
+  - Purchase or inquiry button                                                  
+                                                                                
+  Make each template available as an individual demo website.                   
+                                                                                
+  TEMPLATE CUSTOMIZATION                                                        
+                                                                                
+  Structure the code so that each template can easily be customized for a real  
+  client.                                                                       
+                                                                                
+  Make it easy to change:                                                       
+  - Business name                                                               
+  - Logo                                                                        
+  - Colors                                                                      
+  - Fonts                                                                       
+  - Images                                                                      
+  - Services                                                                    
+  - Contact details                                                             
+  - Location                                                                    
+  - Pricing                                                                     
+                                                                                
+  Use reusable components where appropriate.                                    
+                                                                                
+  FINAL REQUIREMENT                                                             
+                                                                                
+  Actually build all five templates, test them, and integrate them into the     
+  existing NextWave Web website.                                                
+                                                                                
+  Do not stop after creating the template catalog. Build the actual individual  
+  websites and make sure their demo links work.                                 
+                                                                                
+  Preserve the existing NextWave Web design and existing functionality.         
+
+● Five real templates are in scope, and since you stopped the subagent launch
+  I'll handle them myself, starting with the catalog page and a search for
+  clearly licensed photos. · summary
+
+  Searched for 1 pattern, read 1 file, ran 1 shell command (ctrl+o to expand)
+
+> do everything i told you until 4 hours is up and dont go over the usage       
+
+● I'll keep working through the full list, saving finished pieces as I go so
+  nothing is left half-built if a limit ends the session. Next I'm checking the
+  photo search, which returned a 403 on its first query. · summary
+
+  Read 1 file (ctrl+o to expand)
+
+● Openverse blocks automated requests, so I won't push it. Wikimedia Commons has
+  a public API and hosts older Unsplash photos under CC0, so I'll use that.
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● Background command "Search Openverse for CC0 stock photos" completed (exit
+  code 0)
+
+● Wikimedia rate-limited me, so I'm switching to Unsplash, whose free license
+  allows commercial use and whose CDN serves individual photos directly. I'll
+  download specific photos and check each one before using it. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● All 45 photos downloaded. Only the label drawing failed, and the rows and
+  columns are in a known order anyway.
+
+  Read 1 file (ctrl+o to expand)
+
+● The five templates will each keep their content in one site.json, with a small
+  build script producing plain static HTML and shared nav, form, gallery and
+  slider components. I'm building the shared system first. · summary
+
+● Write(tools\build-templates.ps1)
+  ⎿  Wrote 105 lines to tools\build-templates.ps1
+       1 <#
+       2   NextWave Web - website template builder (no installs needed)
+       3   ------------------------------------------------------------
+       4   Turns  template-src\<name>\site.json + layout.html  into  demo
+         s\<name>\index.html
+       5 
+       6     Build every template:       powershell -ExecutionPolicy Bypa
+         ss -File tools\build-templates.ps1
+       7     Start a client's website:   powershell -ExecutionPolicy Bypa
+         ss -File tools\build-templates.ps1 -New client-name -From restau
+     … +99 lines (~5 KB) (ctrl+o to expand)
+
+● Write(template-src\shared\head.html)
+  ⎿  Wrote 18 lines to template-src\shared\head.html
+       1 <meta charset="UTF-8" />
+       2   <meta name="viewport" content="width=device-width, initial-sca
+         le=1.0" />
+       3   <title>{{title}}</title>
+       4   <meta name="description" content="{{description}}" />
+       5   {{#demo}}<meta name="robots" content="noindex, follow" />{{/de
+         mo}}
+       6   {{^demo}}<link rel="canonical" href="{{url}}" />
+       7   <meta property="og:title" content="{{title}}" />
+       8   <meta property="og:description" content="{{description}}" />
+     … +10 lines (ctrl+o to expand)
+● Write(template-src\shared\header.html)
+  ⎿  Wrote 18 lines to template-src\shared\header.html
+      1 <a class="skip" href="#main">Skip to content</a>
+      2   {{#demo}}<aside class="demo-bar" aria-label="About this demo">
+      3     <p><strong>Demo template.</strong> {{business.name}} is a fic
+        tional business.</p>
+      4     <p><a href="../../templates.html#our-templates">All templates
+        </a><a href="../../contact.html?service=template&amp;package={{pa
+        ckageQuery}}">Get this template</a></p>
+      5   </aside>{{/demo}}
+      6   <header class="site-header">
+      7     <div class="wrap site-header__in">
+     … +11 lines (ctrl+o to expand)
+
+● Write(template-src\shared\form.html)
+  ⎿  Wrote 21 lines to template-src\shared\form.html
+      1 <!-- FORM: set form.endpoint in site.json (for example a Formspre
+        e URL) to make this form send. While it is empty, nothing is sent
+         and visitors are told so. -->
+      2         <form class="form" data-form action="{{form.endpoint}}" m
+        ethod="POST" novalidate>
+      3           {{^form.endpoint}}<p class="form__demo">{{#demo}}Demo f
+        orm: you can try it, but nothing is sent.{{/demo}}{{^demo}}This f
+        orm is not connected yet, so messages cannot be sent.{{/demo}}</p
+        >{{/form.endpoint}}
+      4           <p class="form__hint">Fields marked * are required.</p>
+     … +17 lines (ctrl+o to expand)
+
+● Write(template-src\shared\end.html)
+  ⎿  Wrote 7 lines to template-src\shared\end.html
+      1 <dialog class="lightbox" aria-label="Photo viewer">
+      2     <button type="button" class="lightbox__btn lightbox__close" d
+        ata-close>Close</button>
+      3     <figure><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw="
+         alt="" /><figcaption></figcaption></figure>
+      4     <button type="button" class="lightbox__btn lightbox__prev" da
+        ta-prev>Previous</button>
+      5     <button type="button" class="lightbox__btn lightbox__next" da
+        ta-next>Next</button>
+      6   </dialog>
+     … +1 line (ctrl+o to expand)
+
+● Write(demos\shared\base.css)
+  ⎿  Wrote 109 lines to demos\shared\base.css
+       1 /* NextWave Web templates: shared foundation.
+       2    Structure and behaviour only. Each template's look lives in i
+         ts own theme.css,
+       3    and colors/fonts come from "theme" in template-src/<name>/sit
+         e.json. */
+       4 *, *::before, *::after { box-sizing: border-box; margin: 0; padd
+         ing: 0; }
+       5 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%;
+         }
+       6 body { font: 400 1.0625rem/1.65 var(--font-body), system-ui, san
+     … +104 lines (~8 KB) (ctrl+o to expand)
+
+● Write(demos\shared\template.js)
+  ⎿  Wrote 93 lines to demos\shared\template.js
+       1 /* NextWave Web templates: shared behaviour. No dependencies. */
+       2 (function () {
+       3   "use strict";
+       4   const $ = (s, r = document) => r.querySelector(s);
+       5   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+       6 
+       7   /* Mobile menu */
+       8   const btn = $(".menu-btn"), menu = $(".menu");
+       9   if (btn && menu) {
+      10     const set = (open) => { menu.classList.toggle("is-open", ope
+     … +84 lines (~5 KB) (ctrl+o to expand)
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● Photos are ready, 55–310 KB each. Next, the five sites. Each gets its own
+  layout, typeface and palette, starting with the restaurant and construction
+  templates.
+
+● Write(template-src\restaurant\site.json)
+  ⎿  Wrote 118 lines to template-src\restaurant\site.json
+       1 {
+       2   "demo": true,
+       3   "packageQuery": "Restaurant%20Template",
+       4   "title": "Ember & Oak | Wood-Fired Restaurant",
+       5   "description": "Seasonal plates cooked over a wood fire. See t
+         he menu, opening hours and location, or request a table.",
+       6   "url": "https://www.example.com/",
+       7   "business": {
+       8     "name": "Ember & Oak",
+       9     "phone": "(555) 555-0142",
+     … +109 lines (ctrl+o to expand)
+
+● Write(template-src\restaurant\layout.html)
+  ⎿  Wrote 80 lines to template-src\restaurant\layout.html
+       1 <!DOCTYPE html>
+       2 <html lang="en">
+       3 <head>
+       4   {{> head}}
+       5 </head>
+       6 <body id="top">
+       7   {{> header}}
+       8   <main id="main" tabindex="-1">
+       9     <section class="hero">
+      10       <img class="cover" src="{{hero.image}}" alt="{{hero.alt}}"
+     … +71 lines (~3 KB) (ctrl+o to expand)
+
+● Write(demos\restaurant\theme.css)
+  ⎿  Wrote 59 lines to demos\restaurant\theme.css
+       1 /* Restaurant: bottle green, saffron, a printed-menu feel */
+       2 h1, h2 { font-weight: 400; }
+       3 h2 { font-size: clamp(2.3rem, 5vw, 4rem); }
+       4 .site-header { border-bottom: 1px solid var(--line); }
+       5 .logo { font-size: 1.65rem; }
+       6 .logo span { color: var(--brand); }
+       7 
+       8 .hero { position: relative; display: grid; align-items: end; min
+         -height: min(86vh, 860px); isolation: isolate; }
+       9 .hero .cover { position: absolute; inset: 0; z-index: -2; object
+     … +51 lines (~3 KB) (ctrl+o to expand)
+
+● Write(template-src\construction\site.json)
+  ⎿  Wrote 112 lines to template-src\construction\site.json
+       1 {
+       2   "demo": true,
+       3   "packageQuery": "Construction%20Template",
+       4   "title": "Keystone Build Co. | Homes, Extensions & Commercial 
+         Construction",
+       5   "description": "New homes, extensions, renovations and commerc
+         ial construction. See sample projects and request a written quot
+         e.",
+       6   "url": "https://www.example.com/",
+       7   "business": {
+     … +105 lines (ctrl+o to expand)
+
+● Write(template-src\construction\layout.html)
+  ⎿  Wrote 73 lines to template-src\construction\layout.html
+       1 <!DOCTYPE html>
+       2 <html lang="en">
+       3 <head>
+       4   {{> head}}
+       5 </head>
+       6 <body id="top">
+       7   {{> header}}
+       8   <main id="main" tabindex="-1">
+       9     <section class="hero">
+      10       <div class="hero__text">
+     … +63 lines (ctrl+o to expand)
+
+● Write(demos\construction\theme.css)
+  ⎿  Wrote 60 lines to demos\construction\theme.css
+       1 /* Construction: concrete grey, safety orange, condensed capital
+         s, square edges */
+       2 h1, h2, .logo { text-transform: uppercase; font-weight: 700; }
+       3 h2 { font-size: clamp(2.5rem, 5.4vw, 4.4rem); line-height: .95;
+         }
+       4 h3 { font-size: 1.7rem; font-weight: 600; }
+       5 .site-header { border-bottom: 4px solid var(--ink); }
+       6 .logo { font-size: 1.75rem; letter-spacing: .01em; }
+       7 .logo span { color: var(--brand); }
+       8 .menu .button, .button { font-weight: 600; }
+     … +52 lines (ctrl+o to expand)
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● Both the build and the run are clean, with no console errors. The "no name"
+  flags are false positives, since the image alt text names those links, and the
+  missing anchor belongs to the catalog section. I'm checking how they look
+  next. · summary
+
+  Read 3 files (ctrl+o to expand)
+
+● Both look distinct and professional. The blank image areas are lazy-loaded
+  photos not yet requested in a no-scroll capture, so I'll have the test tool
+  load them, then check the other three. · summary
+
+● Write(template-src\landscaping\site.json)
+  ⎿  Wrote 97 lines to template-src\landscaping\site.json
+       1 {
+       2   "demo": true,
+       3   "packageQuery": "Landscaping%20Template",
+       4   "title": "Fern & Field Landscapes | Garden Design, Planting & 
+         Lawn Care",
+       5   "description": "Garden design, planting, patios and regular la
+         wn care. See sample gardens, check our service areas and request
+          a quote.",
+       6   "url": "https://www.example.com/",
+       7   "business": {
+     … +90 lines (ctrl+o to expand)
+
+● Write(template-src\landscaping\layout.html)
+  ⎿  Wrote 62 lines to template-src\landscaping\layout.html
+       1 <!DOCTYPE html>
+       2 <html lang="en">
+       3 <head>
+       4   {{> head}}
+       5 </head>
+       6 <body id="top">
+       7   {{> header}}
+       8   <main id="main" tabindex="-1">
+       9     <section class="hero wrap">
+      10       <h1>{{hero.heading}}</h1>
+     … +52 lines (ctrl+o to expand)
+
+● Write(demos\landscaping\theme.css)
+  ⎿  Wrote 55 lines to demos\landscaping\theme.css
+       1 /* Landscaping: leaf greens, rose accent, soft rounded shapes */
+       2 h1, h2, h3 { font-weight: 400; color: var(--leaf); }
+       3 h2 { font-size: clamp(2.1rem, 4.4vw, 3.5rem); }
+       4 h3 { font-size: 1.5rem; }
+       5 .logo { color: var(--leaf); font-size: 1.6rem; }
+       6 .site-header__in { min-height: 88px; }
+       7 
+       8 .hero { display: grid; grid-template-columns: 1.5fr 1fr; gap: 32
+         px 64px; align-items: end; padding-top: clamp(36px, 5vw, 72px);
+         }
+     … +47 lines (ctrl+o to expand)
+
+● Write(template-src\auto-detailing\site.json)
+  ⎿  Wrote 111 lines to template-src\auto-detailing\site.json
+       1 {
+       2   "demo": true,
+       3   "packageQuery": "Auto%20Detailing%20Template",
+       4   "title": "Gloss Theory | Car Detailing & Paint Protection",
+       5   "description": "Hand washing, interior cleaning, paint correct
+         ion and protection. Compare detailing packages and request a boo
+         king.",
+       6   "url": "https://www.example.com/",
+       7   "business": {
+       8     "name": "Gloss Theory",
+     … +103 lines (ctrl+o to expand)
+
+● Write(template-src\auto-detailing\layout.html)
+  ⎿  Wrote 93 lines to template-src\auto-detailing\layout.html
+       1 <!DOCTYPE html>
+       2 <html lang="en">
+       3 <head>
+       4   {{> head}}
+       5 </head>
+       6 <body id="top">
+       7   {{> header}}
+       8   <main id="main" tabindex="-1">
+       9     <section class="hero">
+      10       <img src="{{hero.image}}" alt="{{hero.alt}}" width="1600"
+     … +84 lines (~4 KB) (ctrl+o to expand)
+
+● Write(demos\auto-detailing\theme.css)
+  ⎿  Wrote 59 lines to demos\auto-detailing\theme.css
+       1 /* Auto detailing: showroom black, racing red, silver panels, sl
+         anted edges */
+       2 h1, h2, .logo { font-weight: 800; font-style: italic; text-trans
+         form: uppercase; }
+       3 h2 { font-size: clamp(2.5rem, 5.6vw, 4.6rem); line-height: .92;
+         }
+       4 h3 { font-size: 1.8rem; font-weight: 600; }
+       5 .vh { position: absolute; width: 1px; height: 1px; overflow: hid
+         den; clip-path: inset(50%); }
+       6 .logo { font-size: 1.8rem; }
+     … +53 lines (ctrl+o to expand)
+● Write(template-src\cleaning\site.json)
+  ⎿  Wrote 112 lines to template-src\cleaning\site.json
+       1 {
+       2   "demo": true,
+       3   "packageQuery": "Cleaning%20Company%20Template",
+       4   "title": "Brightnest Cleaning | Home & Office Cleaning",
+       5   "description": "Regular home cleaning, deep cleans and office 
+         cleaning. See example packages and request a quote.",
+       6   "url": "https://www.example.com/",
+       7   "business": {
+       8     "name": "Brightnest Cleaning",
+       9     "phone": "(555) 555-0125",
+     … +103 lines (ctrl+o to expand)
+
+● Write(template-src\cleaning\layout.html)
+  ⎿  Wrote 72 lines to template-src\cleaning\layout.html
+       1 <!DOCTYPE html>
+       2 <html lang="en">
+       3 <head>
+       4   {{> head}}
+       5 </head>
+       6 <body id="top">
+       7   {{> header}}
+       8   <main id="main" tabindex="-1">
+       9     <section class="hero">
+      10       <img src="{{hero.image}}" alt="{{hero.alt}}" width="1600"
+     … +63 lines (~3 KB) (ctrl+o to expand)
+
+● Write(demos\cleaning\theme.css)
+  ⎿  Wrote 62 lines to demos\cleaning\theme.css
+       1 /* Cleaning: mint, magenta and sunshine yellow, big friendly typ
+         e */
+       2 h1, h2, h3, .logo { font-weight: 800; letter-spacing: -.025em; }
+       3 h2 { font-size: clamp(2.2rem, 4.8vw, 3.8rem); line-height: 1; }
+       4 h3 { font-size: 1.45rem; font-weight: 700; }
+       5 .vh { position: absolute; width: 1px; height: 1px; overflow: hid
+         den; clip-path: inset(50%); }
+       6 .logo { font-size: 1.7rem; }
+       7 .logo span { color: var(--brand); }
+       8 
+     … +54 lines (ctrl+o to expand)
+
+● Update(demos\shared\template.js)
+  ⎿  Added 6 lines
+      52      box.addEventListener("keydown", (e) => { if (e.key === "Arr
+          owLeft") show(i - 1); if (e.key === "ArrowRight") show(i + 1);
+          });
+      53    }
+      54 
+      55 +  /* "Choose" buttons pre-select the matching option in the for
+         +m */                                                           
+      56 +  $$("[data-package]").forEach((a) => a.addEventListener("click
+         +", () => {                                                     
+      57 +    const sel = $("select[name=package]");                     
+      58 +    if (sel && [...sel.options].some((o) => o.value === a.datas
+         +et.package)) { sel.value = a.dataset.package; sel.dispatchEvent
+         +(new Event("input")); }                                        
+      59 +  }));                                                         
+      60 +                                                               
+      61    /* Forms: checked in the browser, sent only if an endpoint ha
+          s been set */
+      62    $$("[data-form]").forEach((form) => {
+      63      const status = $(".form__status", form), submit = $("[type=
+          submit]", form);
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● All three are clean. The "no label" hits are the comparison sliders, which are
+  named through aria-label. Now a visual check:
+
+  Read 5 files (ctrl+o to expand)
+
+● Three small fixes are needed before integration: an empty corner in the
+  landscaping gallery, a stray space in the Brightnest logo, and UK terms plus
+  US-dollar prices to correct. I'll integrate everything into the main site
+  afterward. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● Next: preview images from the real demos, the catalog section, homepage cards,
+  About Me and Contact.
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● Everything is integrated; I'm removing a <base> tag from the 404 page that
+  would break its skip link, then running the functional tests in parallel. 
+  · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● Every demo and page test passes except three on the contact form. I need to
+  find out whether that's the site or my test.
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● The dropdown check I added rejected every service choice, so no visitor could
+  submit the form; I'm fixing that bug and tightening the two false-pass tests. 
+  · summary
+
+● Update(js\main.js)
+  ⎿  Added 1 line, removed 1 line
+      128      const showError = (field) => {
+      129        const error = document.getElementById(field.getAttribute
+           ("aria-describedby"));
+      130        const value = field.value.trim();
+      131 -      const valid = field.checkValidity() && value.length >= M
+          -ath.max(1, field.minLength) &&                                
+      131 +      const valid = field.checkValidity() && value.length >= M
+          +ath.max(1, field.minLength || 0) &&                           
+      132          (field.type !== "email" || /^[^\s@]+@[^\s@]+\.[^\s@]{2
+           ,}$/.test(value));
+      133        field.setAttribute("aria-invalid", String(!valid));
+      134        if (error) error.textContent = valid ? "" : field.datase
+           t.error || field.validationMessage;
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● The dropdown bug is fixed and all 11 contact form tests pass; the remaining
+  audit items are intentional. I'm visually checking the changed pages next. 
+  · summary
+
+  Read 5 files (ctrl+o to expand)
+
+● Rendering checks out; next I'll fix the empty strip under the narrow homepage
+  portfolio cards, write the customization guide, and test the client workflow
+  on a throwaway copy. · summary
+
+● Write(TEMPLATES.md)
+  ⎿  Wrote 57 lines to TEMPLATES.md
+       1 # Website templates: how to customize and deliver them
+       2 
+       3 Five working one-page websites: `restaurant`, `construction`, `l
+         andscaping`, `auto-detailing`, `cleaning`.
+       4 
+       5 | What | Where |
+       6 |---|---|
+       7 | All text, prices, contact details, colors, fonts, image names
+         | `template-src/<name>/site.json` |
+       8 | Order of sections | `template-src/<name>/layout.html` |
+     … +49 lines (ctrl+o to expand)
+
+  Ran 1 shell command, wrote 2 memories (ctrl+o to expand)
+
+● The client workflow works end to end. The one "broken image" is probably the
+  invalid blank placeholder in the photo viewer, so I'll fix it, confirm, and do
+  a final pass.
+
+> end                                                                           
+
+● I've stopped here. The site is now NextWave Web, and all five template
+  websites are built and linked from it. It isn't ready to publish yet: the
+  contact form isn't connected and some placeholders need your details. I
+  stopped well short of four hours.
+
+  What changed
+
+  - Rebrand: OrbitPeak Digital is gone from every page, the social sharing image
+    and your agent files. The site now uses nextwaveweb.com.
+  - New on your site: an About Me section, a fuller contact page with your phone
+    placeholder, a "page not found" page, and Our Website Templates with
+    previews, features, pricing, and demo and inquiry buttons.
+  - Five demo websites: restaurant, construction, landscaping, auto detailing
+    and cleaning. Each has its own design, and one settings file holds its text,
+    prices, colors and photos. TEMPLATES.md explains how to customize one for a
+    client.
+
+  Main files: all the site's pages, css/styles.css, js/main.js, partials/,
+  README.md and sitemap.xml. New folders are demos/, template-src/ and
+  assets/templates/, plus tools/build-templates.ps1.
+
+  Subagents: none ran. You stopped their launch, so I did all three roles
+  myself.
+
+  Bugs fixed
+
+  - Button text was too faint to read easily.
+  - Three pages skipped heading levels.
+  - Contact icons were squashed and grey.
+  - The contact form accepted blank spaces and incomplete emails.
+  - I also caught a bug of my own that blocked every contact form submission.
+
+  Tests
+
+  I checked every page in Edge at desktop and phone sizes. There were no console
+  errors, broken links or sideways scrolling. Form, menu, gallery and filter
+  tests pass. Sending was only tested with a simulated connection, so no real
+  message has gone out.
+
+  Not finished
+
+  - The hidden photo viewer in the demos has an invalid blank placeholder image;
+    galleries still work.
+  - I didn't visually check my last spacing fix to the homepage portfolio cards.
+  - The preview server I started may still be running on port 8123; closing this
+    session should stop it.
+
+  Before you publish
+
+  1. Confirm you own nextwaveweb.com and set up its mailbox. I didn't check who
+     owns it.
+  2. Connect the contact form through Formspree (steps are in README.md).
+  3. Fill in [YOUR NAME], the business phone number, your hours and the legal
+     page placeholders.
+  4. Don't upload the .claude folder. It holds the backup of your original site,
+     in site-backup-2026-12-28.
+
+  Next session: finish the two small fixes, send a real test message, then add
+  real client work to the portfolio when you have it.
+
+✻ Cooked for 11s · done 10:02 PM
+
+> did you finish everything i told you                                          
+
+● No. Most of it is done, but these parts aren't:
+
+  Not done
+  - Three subagents: none ran. The launch was declined, so I did the design,
+    development and SEO work myself and never asked if you wanted to try again.
+  - Four hours of work: I stopped well short of that, when you typed "end".
+  - Two small fixes: the photo viewer in the demos still has an invalid blank
+    placeholder image, and I haven't looked at my last spacing change to the
+    homepage portfolio cards. I also didn't rerun the full page checks after
+    that change.
+
+  Only partly done
+  - Image and speed work: I compressed the new photos and made most of them load
+    only when needed, but I never measured page speed.
+  - Visual checks: every page passed automated checks at phone size, but I
+    didn't look at all of them myself. The ones I missed include the restaurant
+    and landscaping demos on a phone and the new "page not found" page.
+  - Before-and-after gallery: the slider works, but the "before" side is the
+    same photo with a dull effect, and it's labeled as simulated. It needs real
+    photos.
+  - Purchase button: each template has an inquiry button, which your brief
+    allowed. There is no online payment.
+
+  Needs you
+  - Your name, business phone number, hours and legal details.
+  - Ownership of nextwaveweb.com and a working mailbox.
+  - A Formspree account, because the contact form can't send messages until it's
+    connected.
+
+  The rest of your list is built: the rebrand, About Me, the contact section,
+  all five template websites, the template catalog and the customization system.
+
+  Do you want me to finish the two small fixes and the remaining checks now, and
+  should I use the three subagents for a final review?
+
+✻ Brewed for 5s · done 10:03 PM
+
+> can you fix everything right now and get it done asap                         
+
+● Yes. I'm fixing the leftovers now and running the three specialist reviews
+  alongside. They're read-only, so nothing can collide.
+
+● 3 background agents launched (↓ to manage)
+   ├ Design review
+   ├ Code review
+   └ SEO and quality review
+
+  Read 2 files, ran 1 shell command (ctrl+o to expand)
+● The viewer placeholder is fixed, and the portfolio cards and 404 page look
+  right. While the reviewers work, I'll measure page weight and speed and look
+  at the two phone layouts I hadn't seen.
+
+  Read 2 files, ran 1 shell command (ctrl+o to expand)
+
+● Both phone layouts look right, and every page I measured showed its main
+  content in under 0.8 seconds, though that's on this computer rather than a
+  real internet connection. The three specialist reviews are still running. When
+  they report back, I'll fix what they find and run the final checks.
+
+✻ Cooked for 52s · done 10:05 PM
+
+› Message from reviewer
+  SEO and quality review of C:\Users\CLind\NextWaveWeb: 8 problems, most
+  important first. This was a source review only; I did not run the site in a
+  browser. Pages with PARTIAL markers may be regenerated, so make shared fixes
+  in the source as well.
+
+  1. **The $39 package appears to include a working form, but it does not.**
+     - Where: C:\Users\CLind\NextWaveWeb\templates.html:139, plus feature lists
+  at lines 89, 100, 111, 122 and 133.
+     - Why: Each template lists a request form next to "From $39", and line 139
+  says the demos match the Starter package. Contact form setup first appears in
+  Professional, $69 (pricing.html:111). It is not in the Starter list
+  (pricing.html:93-98).
+     - Fix: Replace the line 139 text with "Demos are one-page websites, like
+  the Starter package. Setting up a working contact form is included from the
+  Professional package ($69). Extra pages are included in the Professional and
+  Premium packages. Demo forms check your details but do not send anything."
+
+  2. **The ownership promise conflicts with the Terms for template buyers.**
+     - Where: C:\Users\CLind\NextWaveWeb\index.html:366 and terms.html:109,
+  against terms.html:111.
+     - Why: The homepage says finished files are "yours to keep, host and change
+  as you like". The Terms say template buyers only get a license for one
+  website and cannot resell the template.
+     - Fix, index.html:366: "Once your project is paid in full, the finished
+  website files are yours to keep, host and change. Template designs are
+  licensed for one website."
+     - Fix, terms.html:109: begin with "Except for the template designs and
+  reusable code described below, once your project is paid in full, you own...".
+  This is legal wording, so include it in the planned review.
+
+  3. **The services page promises work that no package lists.**
+     - Where: C:\Users\CLind\NextWaveWeb\services.html:138-140.
+     - Why: It promises competitor planning, "Wireframes, visual design and
+  interactive prototypes" and "integrations". The custom packages list only a
+  design mockup (pricing.html:153), while pricing.html:70 says every package
+  lists exactly what is included.
+     - Fix, line 138: "Goals, audience and content planning."
+     - Fix, line 139: "Layout and visual design, with a mockup for you to
+  approve on custom projects."
+     - Fix, line 140: "Responsive development and testing on phones, tablets and
+  desktops."
+
+  4. **"Request this template" does not say which template was chosen.**
+     - Where: C:\Users\CLind\NextWaveWeb\templates.html:170, 184, 198, 212, 226,
+  240.
+     - Why: All six links go to `contact.html?service=template`, so the inquiry
+  loses the template name. Screen readers also hear six identical links.
+  js/main.js:117-119 already pre-fills the message from a `package` parameter.
+     - Fix, line 170: `<a
+  href="contact.html?service=template&amp;package=Apex%20Corporate%20Template"
+  class="link-arrow">Request this template<span class="sr-only">: Apex
+  Corporate</span> ...`
+     - Repeat for Shoreline Store, Studio Folio, Summit Trades, Pulse SaaS and
+  Harbor Bistro.
+
+  5. **The 404 page breaks for missing URLs inside folders.**
+     - Where: C:\Users\CLind\NextWaveWeb\404.html:25, 34-51, 64, 74-117 and 123.
+     - Why: If the host serves this file at a URL such as /demos/old-page,
+  `css/styles.css` resolves to /demos/css/styles.css. The page loses its styling
+  and script, and its links break.
+     - Fix: In 404.html only, make every local path root-relative:
+  `/css/styles.css`, `/js/main.js`, `/index.html`, `/templates.html` and so on.
+  Apply this after the partials are inserted, or the next rebuild will undo it.
+  Do not use `<base href="/">`, because it would send the `#main` skip link to
+  the homepage. This assumes the site is hosted at the domain root, as the
+  canonicals indicate.
+
+  6. **Several links have the same name but different destinations.**
+     - Where: C:\Users\CLind\NextWaveWeb\pricing.html:100 and 159 ("Choose
+  Starter"); 130, 192 and 245 ("Choose Premium"); index.html:204, 212, 220, 228,
+  236, 244 ("Learn more"); services.html:84, 92, 100, 108, 116, 124 ("Discuss
+  this service").
+     - Why: In a screen reader's link list, visitors cannot tell the $99
+  template, $1,199 custom and $99/month Premium plans apart.
+     - Fix: Add hidden text with the existing `sr-only` class. Examples: `Choose
+  Premium<span class="sr-only"> custom website</span>`, `Learn more<span
+  class="sr-only"> about SEO Foundations</span>`, `Discuss this service<span
+  class="sr-only">: Web Development</span>`.
+
+  7. **British spellings appear on a US English site.**
+     - contact.html:136: "New enquiry" to "New inquiry" (the visible form
+  heading already uses "inquiry").
+     - privacy.html:100 and 118: "enquiry" to "inquiry".
+     - terms.html:111: "licence" to "license".
+     - terms.html:126: "cancelled" to "canceled".
+     - demos\construction\index.html:60 and 61: "two-storey" and "single-storey"
+  to "two-story" and "single-story".
+     - demos\construction\index.html:82: "provider and cover" to "provider and
+  coverage".
+     - demos\auto-detailing\index.html:92 and 93: "grey" to "gray".
+     - demos\cleaning\index.html:65: "worktops" to "countertops".
+     - The demo pages are generated, so also change their source content.
+
+  8. **The 404 page has two contradictory robots tags.**
+     - Where: C:\Users\CLind\NextWaveWeb\404.html:8 (`noindex`) and :10 (`index,
+  follow`, from partials\head.html:1).
+     - Why: Google applies the more restrictive rule, so this is low risk there,
+  but the page gives crawlers mixed instructions.
+     - Fix: Remove line 1 from partials\head.html and the inserted copy from
+  every root page. Index and follow are the defaults. Keep only `<meta
+  name="robots" content="noindex" />` in 404.html.
+
+● The SEO specialist found real problems. The most important is that "From $39"
+  sits next to a request form the Starter package doesn't include. I'm applying
+  the fixes now, except the Terms of Service ownership wording, because that's
+  legal text for you and your reviewer to decide.
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● Agent "SEO and quality review" finished · 52s
+
+● All of the SEO specialist's findings are fixed except the Terms wording. The
+  design and code reviews are still running. I'll apply their fixes when they
+  report, then run the full test set one last time.
+
+✻ Cogitated for 21s · done 10:05 PM
+
+> how long will these subagents run for                                         
+
+● Probably only another minute or two, but I can't see their progress, so that's
+  an estimate. The SEO review took 52 seconds, and the design and code reviews
+  started at the same time with similar-sized jobs. They stop on their own once
+  they report, so nothing keeps running or using your allowance after that.
+
+  I'll then fix what they found and run the final tests, which should take a few
+  more minutes. If either review drags on, I can stop it and finish without it.
+
+✻ Baked for 2s · done 10:05 PM
+
+› Message from reviewer
+  I found 5 real problems. This was a source review only: I did not run the
+  build or open the site in a browser. No files were edited.
+
+  **1. HIGH: Delivered client sites still say "(sample project)" or "(sample
+  photo)"**
+  - **Where:**
+  `C:\Users\CLind\NextWaveWeb\template-src\construction\layout.html:29` and
+  `C:\Users\CLind\NextWaveWeb\template-src\landscaping\layout.html:25`
+  - **Failure:** The text is hard-coded in `data-photo`, which is the photo
+  viewer caption. A client site built with `"demo": false` and real photos still
+  shows "Hillside house: New home (sample project)" when a photo is opened. The
+  text is not in `site.json`, and TEMPLATES.md's "Before delivering" list does
+  not mention it. The export warning does not catch it either, because it only
+  checks for the demo bar.
+  - **Fix:** Make the text depend on demo mode, then rebuild.
+    - Construction: `data-photo="{{caption}}: {{detail}}{{#demo}} (sample
+  project){{/demo}}"`
+    - Landscaping: `data-photo="{{caption}}{{#demo}} (sample photo){{/demo}}"`
+
+  **2. HIGH: Following TEMPLATES.md can break every later build and export**
+  - **Where:** `C:\Users\CLind\NextWaveWeb\TEMPLATES.md:28` and
+  `C:\Users\CLind\NextWaveWeb\tools\build-templates.ps1:88`
+  - **Failure:** The guide says to move client folders out of `demos/` before
+  uploading, but not the matching `template-src/<client>` folder. The next build
+  still finds `template-src\joes-diner\site.json`. `WriteAllText` then throws
+  because `demos\joes-diner` no longer exists, and the script stops. Templates
+  later in the folder order are not built. `-Export` for any other site also
+  fails, because export runs after the build loop.
+  - **Fix, guide:** Change line 28 to: "Client folders in `demos/` would be
+  published with your own website. Before you upload it, move both
+  `demos/<client>` and `template-src/<client>` out of the project. Move both
+  back to edit that site again."
+  - **Fix, script:** Add this after line 74 (`$name = $_.Name`):
+    `if (-not (Test-Path (Join-Path $demos $name))) { Write-Warning "$name :
+  skipped, demos\$name does not exist"; return }`
+    Use `return`, not `continue`, because this is a `ForEach-Object` block.
+
+  **3. MEDIUM: No main menu on phones when JavaScript is unavailable (main
+  site)**
+  - **Where:** `C:\Users\CLind\NextWaveWeb\css\styles.css:603-604`
+  - **Failure:** At 1020px and below, `.nav__links` is hidden and the menu
+  button is shown, but only `js/main.js` can open it. If JavaScript is off or
+  `main.js` fails to load, the button does nothing. Only the footer and in-page
+  links remain. The demo templates already handle the JavaScript-off case.
+  - **Fix:** Add this to `C:\Users\CLind\NextWaveWeb\partials\head.html` after
+  the stylesheet link, then run `tools\sync-partials.ps1`:
+    `<noscript><style>@media (max-width:1020px){.nav{position:static;height:auto
+  }.nav__inner{height:auto;flex-wrap:wrap;padding-block:16px}.nav__links{display
+  :flex;flex-wrap:wrap}.nav__toggle{display:none}}</style></noscript>`
+  - **Limits:** This covers JavaScript being off, not `main.js` failing to load.
+  I avoided `.no-js` CSS rules because that class is only removed at the end of
+  the page, so the open menu could flash on every phone page load. Check the
+  result at phone width.
+
+  **4. LOW now, matters once forms are connected: `novalidate` in the HTML turns
+  off browser checks without JavaScript**
+  - **Where:** `C:\Users\CLind\NextWaveWeb\contact.html:94`, and
+  `C:\Users\CLind\NextWaveWeb\template-src\shared\form.html:2` and `:20`
+  - **Failure:** After an endpoint is set, a visitor without JavaScript can send
+  an empty form or a bad email address, because the `required` and
+  `type="email"` checks are off. The template form also tells that visitor "This
+  form needs JavaScript", although a normal HTML post to the endpoint would be
+  sent.
+  - **Fix:**
+    - Remove `novalidate` from both form tags.
+    - Turn it on from script instead. Add `form.noValidate = true;` inside `if
+  (form) {` at `js/main.js:103`, and at the start of the `$$("[data-form]")`
+  callback at `demos/shared/template.js:62`.
+    - Show the template's `<noscript>` note only when unconnected, by wrapping
+  it in `{{^form.endpoint}}...{{/form.endpoint}}`. Then rebuild.
+
+  **5. LOW: The demo menu highlights the wrong section**
+  - **Where:** `C:\Users\CLind\NextWaveWeb\demos\shared\template.js:22-25`
+  - **Failure:** The highlight only changes when another linked section reaches
+  the middle of the screen, and it is never cleared on leaving one. In Auto
+  Detailing, scroll to Packages and back to the top: "Packages" stays underlined
+  and keeps `aria-current` over the hero. In the restaurant demo, "Hours &
+  location" stays marked throughout the reservation section, which has no menu
+  link of its own.
+  - **Fix:** Replace lines 23-24 with:
+    `links.forEach((a) => { if (a.getAttribute("href") !== "#" + en.target.id)
+  return; en.isIntersecting ? a.setAttribute("aria-current", "true") :
+  a.removeAttribute("aria-current"); });`
+
+  **No other real bugs found in the reviewed code**
+  - Contact form validation and submission, including the pre-filled `service`
+  and `package` links from the pricing, services and templates pages.
+  - Mobile menu open and close logic, photo viewer controls and the before/after
+  slider.
+  - `site.json` menu links, which all match section IDs in their layouts.
+  - README.md instructions.
+
+  I did not check image files, colour contrast or the wording of the legal
+  pages.
+
+● The code review is back with five valid problems. The big two: client sites
+  would still have said "(sample project)" in the photo viewer, and following my
+  guide could have broken later builds. I'm fixing all five.
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● Agent "Code review" finished · 1m 23s
+
+› Message from reviewer
+  I found 6 problems, most important first. I read the source only and rendered
+  nothing in a browser. Items 2 and 4 rest on size arithmetic, so check them at
+  the widths given.
+
+  **1. Card hover effects are cancelled by the scroll-reveal rule**
+  - **Where:** `C:\Users\CLind\NextWaveWeb\css\styles.css:580-581`, conflicting
+  with `:280-282` (`.card`) and `:134-143` (`.btn`)
+  - **Effect:**
+    - `.reveal.is-visible { transform: none }` has the same specificity as
+  `.card:hover` and comes later. Every `.card.reveal` (template, service,
+  product, portfolio and pricing cards) therefore never lifts on hover.
+    - The "View All Templates" and "View All Samples" buttons (`index.html:154`,
+  `:276`) don't lift either.
+    - `.reveal` also replaces the elements' own `transition`, so border, shadow
+  and background changes snap instead of fading.
+  - **Fix:** move the reveal to the separate `translate` property. Replace lines
+  580-582 with:
+  ```css
+  .reveal { opacity: 0; translate: 0 32px; transition: opacity 1s var(--ease)
+  var(--delay, 0s), translate 1s var(--ease) var(--delay, 0s), transform .5s
+  var(--ease), border-color .4s, box-shadow .5s var(--ease), background .3s,
+  color .3s; }
+  .reveal.is-visible { opacity: 1; translate: none; }
+  .no-js .reveal { opacity: 1; translate: none; }
+  .card.form:hover { transform: none; }
+  ```
+  At line 586, change `transform: none` to `translate: none`. The
+  `.card.form:hover` line stops the contact form from starting to move under the
+  cursor.
+
+  **2. The desktop nav is too wide just above its breakpoint (about 1021-1060px,
+  including 1024px tablets)**
+  - **Where:** `css\styles.css:602` and
+  `C:\Users\CLind\NextWaveWeb\js\main.js:39`
+  - **Effect:** the logo, seven links, "Start a Project" button and gaps need
+  about 1010px, estimated from font widths. At 1024px the container has 976px of
+  content width. Nothing in the row can wrap, so the button runs into or past
+  the right edge, and `body { overflow-x: hidden }` hides any overflow.
+  - **Fix:** change `max-width: 1020px` to `max-width: 1080px` at
+  `styles.css:602`, and `> 1020` to `> 1080` at `main.js:39`. Update the comment
+  at `styles.css:601` to match.
+
+  **3. Keyboard focus is invisible on filled buttons in the auto-detailing
+  demo**
+  - **Where:** `C:\Users\CLind\NextWaveWeb\demos\auto-detailing\theme.css:9`,
+  conflicting with `demos\shared\base.css:13`
+  - **Effect:** the slanted `clip-path` also clips the focus outline, which is
+  drawn 3px outside the button. "Book a detail" and "Send booking request" show
+  no focus ring. `.button--line` is not affected.
+  - **Fix:** add after line 10:
+  ```css
+  .button:focus-visible { clip-path: none; }
+  ```
+
+  **4. Cleaning demo hero text overlaps the spray bottle on portrait tablets
+  (about 701-900px)**
+  - **Where:** `C:\Users\CLind\NextWaveWeb\demos\cleaning\theme.css:56-59`, with
+  `:10-13`
+  - **Effect:** at 768x1024 the right-aligned photo is cropped so the bottle
+  starts about 290px from the left. The headline and paragraph extend to roughly
+  330-340px, so their right ends sit on the bottle. The stacked layout only
+  starts at 700px.
+  - **Fix:** move the three hero rules (lines 57-59) from the 700px query into
+  the existing `@media (max-width: 900px)` block. Leave the `.prices` rules at
+  700px.
+
+  **5. Three-card rows leave an empty slot at 641-920px**
+  - **Where:** `css\styles.css:623`
+  - **Effect:** `.grid--3` drops to two columns, so the third card sits alone
+  beside a blank half-row. This affects Featured Templates (`index.html:157`),
+  Why NextWave Web (`index.html:348`) and all three pricing groups
+  (`pricing.html:87`, `:145`, `:207`). Six-card grids are fine.
+  - **Fix:** add after line 623, inside the same media query:
+  ```css
+  .grid--3 > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+  ```
+
+  **6. Dead CSS (low priority, no visible effect)**
+  - **Where:** `css\styles.css:123-127` (`.sample-badge`), `:412` (`.concepts`),
+  `:276` and `:637` (`.grid--2`)
+  - **Evidence:** none of the three classes is used in the site's pages.
+  `templates.html:144` uses `id="concepts"`, not the class, so the 96px margin
+  never applies.
+  - **Fix:** delete lines 123-127, 276 and 412, and remove `, .grid--2` from
+  line 637.
+
+  **Coverage:** I read all the requested CSS, plus `index.html`,
+  `templates.html`, `contact.html` and the auto-detailing, restaurant and
+  cleaning demo pages in full. For the landscaping demo page I only searched the
+  markup. For the construction demo I read `theme.css` and its colour
+  variables, but not the page itself.
+
+● Agent "Design review" finished · 1m 30s
+
+● The design review is back with six more, including card hover effects that
+  never worked and an invisible keyboard focus ring. I'm fixing all of them,
+  then running the full test set.
+
+  Ran 1 shell command (ctrl+o to expand)
+
+> why did they not work earlyier                                                
+
+● The subagents were never broken: their first launch was declined and I wrongly
+  treated that as a no, so I did the work myself; the retry was approved and
+  finished in under two minutes. I'm now repairing a phone-layout CSS rule that
+  my cleanup accidentally removed, before testing. · summary
+
+  Ran 1 shell command (ctrl+o to expand)
+
+● Repaired. Running the full test set in two parallel halves, plus checks for
+  hover, no-JavaScript and a client build.
+
+  Ran 3 shell commands (ctrl+o to expand)
+
+● All 183 functional checks and 42 page audits pass; the "failure" matches above
+  were false positives. I'm doing a final look at the tablet and no-JavaScript
+  views before stopping the preview server. · summary
+
+  Read 3 files (ctrl+o to expand)
+
+● Stop Task
+  ⎿  powershell -NoProfile -ExecutionPolicy Bypass -File tools\serve.ps1
+     -Port 8123 · stopped
+
+● Everything I can do without you is finished: the NextWave Web site and all
+  five template websites are built and tested. It still can't go live until you 
+  do the steps below, mainly because the contact form can't send messages yet.
+
+  What the three subagents found
+
+  They reviewed the site and I made the fixes. All 19 findings are fixed except
+  part of one: the Terms wording in step 5 below.
+  - Design (6): card hover effects never worked, and keyboard users couldn't see
+    which button was selected in the auto detailing demo. The menu, cleaning
+    demo and card rows also needed adjusting on tablets.
+  - Code (5): sites built for clients would still have said "(sample project)"
+    on photos. Following my guide could also have broken later builds.
+  - SEO and quality (8): the $39 price sat next to a contact form that package
+    doesn't include. The Services page also promised work that no package lists.
+
+  I also fixed the photo viewer placeholder and checked the portfolio cards, the
+  404 page and the phone layouts I hadn't looked at before.
+
+  Final tests
+
+  - Features: all 183 checks passed, covering forms, menus, galleries, sliders
+    and filters.
+  - Pages: all 14 pages passed at desktop, tablet and phone sizes, with no
+    broken links or console errors.
+  - Speed: the eight pages I measured showed their main content in under 0.8
+    seconds on this computer. Expect it to be slower over a real connection.
+  - Not tested: sending a real message, which needs your Formspree account.
+
+  What only you can do
+
+  1. Confirm you own nextwaveweb.com and set up its mailbox.
+  2. Create a Formspree account and connect the contact form (steps are in
+     README.md).
+  3. Replace [YOUR NAME], the business phone number and your hours.
+  4. Fill in the legal page placeholders and have those pages reviewed.
+  5. In that review, settle one conflict in the Terms: one line says clients own
+     their finished website, while the next says template designs are only
+     licensed.
+
+  Don't upload the .claude folder, which holds the backup of your original site.
+
+  To see the site now, double-click index.html in your NextWaveWeb folder, then
+  open Templates to try the five demos.
+
+✻ Baked for 4m 13s · done 10:08 PM

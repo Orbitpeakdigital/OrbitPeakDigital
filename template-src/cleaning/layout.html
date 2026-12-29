@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  {{> head}}
+</head>
+<body id="top">
+  {{> header}}
+  <main id="main" tabindex="-1">
+    <section class="hero">
+      <img src="{{hero.image}}" alt="{{hero.alt}}" width="1600" height="1067" fetchpriority="high" />
+      <div class="wrap hero__text">
+        <h1>{{hero.heading}}</h1>
+        <p>{{hero.text}}</p>
+        <div class="actions"><a class="button" href="{{cta.href}}">{{cta.label}}</a><a class="button button--line" href="#prices">{{hero.secondLabel}}</a></div>
+      </div>
+    </section>
+
+    <div class="band wrap places">
+      <section class="place" id="homes">
+        <img src="{{homes.image}}" alt="{{homes.alt}}" loading="lazy" />
+        <h2>{{homes.heading}}</h2><p>{{homes.text}}</p>
+        <dl>{{#homes.services}}<div><dt>{{name}}</dt><dd>{{text}}</dd></div>{{/homes.services}}</dl>
+      </section>
+      <section class="place place--work" id="workplaces">
+        <img src="{{workplaces.image}}" alt="{{workplaces.alt}}" loading="lazy" />
+        <h2>{{workplaces.heading}}</h2><p>{{workplaces.text}}</p>
+        <dl>{{#workplaces.services}}<div><dt>{{name}}</dt><dd>{{text}}</dd></div>{{/workplaces.services}}</dl>
+      </section>
+    </div>
+
+    <section class="wrap rooms" aria-labelledby="rooms-title">
+      <h2 id="rooms-title">{{photosHeading}}</h2>
+      <div class="rooms__row">
+        {{#photos}}<a class="shot" href="{{image}}" data-photo="{{caption}}"><img src="{{image}}" alt="{{alt}}" loading="lazy" /><span>{{caption}}</span></a>
+        {{/photos}}
+      </div>
+    </section>
+
+    <section class="band" id="prices">
+      <div class="wrap prices">
+        <div><h2>{{pricesHeading}}</h2><p>{{pricesNote}}</p></div>
+        <ul>
+          {{#prices}}<li class="rise"><div><h3>{{name}}</h3><p>{{text}}</p></div><p class="cost"><strong>{{price}}</strong>{{unit}}</p><a class="button button--line" href="#quote" data-package="{{choice}}">Choose<span class="vh"> {{name}}</span></a></li>
+          {{/prices}}
+        </ul>
+      </div>
+    </section>
+
+    <section class="band reviews" id="reviews">
+      <div class="wrap">
+        <h2>{{reviewsHeading}}</h2>
+        {{#demo}}<p class="reviews__note">{{reviewsNote}}</p>{{/demo}}
+        <ul>{{#reviews}}<li>{{#demo}}<strong class="flag">Demo review</strong>{{/demo}}<blockquote>{{text}}</blockquote><p>{{name}}<br />{{detail}}</p></li>{{/reviews}}</ul>
+      </div>
+    </section>
+
+    <section class="band wrap quote" id="quote">
+      <div><h2>{{quote.heading}}</h2><p>{{quote.text}}</p>
+        <address id="contact">
+          <p><a href="tel:{{business.phoneLink}}">{{business.phone}}</a></p>
+          <p><a href="mailto:{{business.email}}">{{business.email}}</a></p>
+          <p>{{business.street}}<br />{{business.city}}</p>
+          <p>{{business.hours}}</p>
+        </address>
+      </div>
+      {{> form}}
+    </section>
+  </main>
+  <footer class="foot"><div class="wrap"><p>&copy; <span data-year>2026</span> {{business.name}}</p><p><a href="#top">Back to top</a></p></div></footer>
+  {{> end}}
+</body>
+</html>

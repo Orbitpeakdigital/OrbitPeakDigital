@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  {{> head}}
+</head>
+<body id="top">
+  {{> header}}
+  <main id="main" tabindex="-1">
+    <section class="hero">
+      <img class="cover" src="{{hero.image}}" alt="{{hero.alt}}" width="1600" height="1067" fetchpriority="high" />
+      <div class="wrap hero__text">
+        <h1>{{hero.heading}}</h1>
+        <p>{{hero.text}}</p>
+        <div class="actions"><a class="button" href="{{cta.href}}">{{cta.label}}</a><a class="button button--line" href="#menu-list">{{hero.secondLabel}}</a></div>
+      </div>
+    </section>
+
+    <section class="band paper" id="menu-list">
+      <div class="wrap">
+        <div class="menu-intro"><h2>{{menuIntro.heading}}</h2><p>{{menuIntro.text}}</p></div>
+        <div class="dishes">
+          {{#menuFeatures}}<a class="shot rise" href="{{image}}" data-photo="{{caption}}"><img src="{{image}}" alt="{{alt}}" loading="lazy" /></a>
+          {{/menuFeatures}}
+        </div>
+        <div class="courses">
+          {{#menu}}<section class="course">
+            <h3>{{category}}</h3>
+            <ul>
+              {{#items}}<li><p class="course__line"><strong>{{name}}</strong><span>{{price}}</span></p><p>{{text}}</p></li>
+              {{/items}}
+            </ul>
+          </section>
+          {{/menu}}
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="about">
+      <div class="wrap kitchen">
+        <img class="rise" src="{{about.image}}" alt="{{about.alt}}" loading="lazy" width="1100" height="1693" />
+        <div>
+          <h2>{{about.heading}}</h2>
+          {{#about.paragraphs}}<p>{{.}}</p>
+          {{/about.paragraphs}}
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" aria-labelledby="gallery-title">
+      <div class="wrap"><h2 id="gallery-title">{{galleryHeading}}</h2></div>
+      <div class="room">
+        {{#gallery}}<a class="shot" href="{{image}}" data-photo="{{caption}}"><img src="{{image}}" alt="{{alt}}" loading="lazy" /><span>{{caption}}</span></a>
+        {{/gallery}}
+      </div>
+    </section>
+
+    <section class="band" id="visit">
+      <div class="wrap visit">
+        <h2>{{visit.heading}}</h2>
+        <dl>{{#hours}}<div><dt>{{days}}</dt><dd>{{time}}</dd></div>{{/hours}}</dl>
+        <address>
+          <p>{{business.street}}<br />{{business.city}}</p>
+          <p><a href="{{business.mapLink}}" target="_blank" rel="noopener">Get directions (opens a new tab)</a></p>
+          <p><a href="tel:{{business.phoneLink}}">{{business.phone}}</a><br /><a href="mailto:{{business.email}}">{{business.email}}</a></p>
+          <p>{{visit.note}}</p>
+        </address>
+      </div>
+    </section>
+
+    <section class="band reserve" id="reserve">
+      <div class="wrap reserve__in">
+        <div><h2>{{reserve.heading}}</h2><p>{{reserve.text}}</p><p><a href="tel:{{business.phoneLink}}">Call {{business.phone}}</a></p></div>
+        {{> form}}
+      </div>
+    </section>
+  </main>
+  <footer class="wrap foot"><p>&copy; <span data-year>2026</span> {{business.name}}</p><p>{{business.street}}, {{business.city}}</p><p><a href="#top">Back to top</a></p></footer>
+  {{> end}}
+</body>
+</html>
