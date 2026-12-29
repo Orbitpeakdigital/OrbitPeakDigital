@@ -96,6 +96,35 @@
     });
   });
 
+  /* ---- Homepage: business switcher ------------------------------------ */
+  document.querySelectorAll("[data-show]").forEach((show) => {
+    const buttons = [...show.querySelectorAll("[data-site]")];
+    const desktop = show.querySelector("[data-show-desktop]");
+    const phone = show.querySelector("[data-show-phone]");
+    const shots = (site) => [`assets/templates/${site}.jpg`, `assets/templates/${site}-phone.jpg`];
+    const load = (src) => new Promise((done) => { const i = new Image(); i.onload = i.onerror = done; i.src = src; });
+    let latest = "";
+    buttons.forEach((button) => {
+      const { site, name } = button.dataset;
+      ["pointerenter", "focus"].forEach((type) => button.addEventListener(type, () => shots(site).forEach(load), { once: true }));
+      button.addEventListener("click", async () => {
+        latest = site;
+        buttons.forEach((b) => {
+          b.classList.toggle("is-active", b === button);
+          b.setAttribute("aria-pressed", String(b === button));
+        });
+        show.querySelector("[data-show-link]").href = `demos/${site}/index.html`;
+        show.querySelector("[data-show-name]").textContent = name;
+        show.classList.add("is-swapping");
+        const [big, small] = shots(site);
+        await Promise.all([load(big), load(small), new Promise((r) => setTimeout(r, 180))]);
+        if (latest !== site) return; // another business was picked meanwhile
+        desktop.src = big;
+        phone.src = small;
+        show.classList.remove("is-swapping");
+      });
+    });
+  });
   /* ---- Contact form (Formspree) --------------------------------------- */
   // The form posts to the Formspree endpoint in its action attribute. Until the
   // YOUR_FORM_ID placeholder is replaced, nothing is sent and the visitor is told so.
