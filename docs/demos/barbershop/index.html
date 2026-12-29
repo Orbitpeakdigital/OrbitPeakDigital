@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Northline Barbers | Haircuts, Fades &amp; Hot Towel Shaves</title>
+  <meta name="description" content="Haircuts, skin fades, beard trims and hot towel shaves. See prices and opening hours, then request an appointment." />
+  <meta name="robots" content="noindex, follow" />
+  <meta name="theme-color" content="#1443bd" />
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&amp;family=Figtree:wght@400;600;700&amp;display=swap" />
+  <link rel="stylesheet" href="../shared/base.css" />
+  <link rel="stylesheet" href="theme.css" />
+  <style>:root { --font-display: "Alfa Slab One"; --font-body: "Figtree"; --bg: #ffffff; --ink: #14203f; --muted: #4a5573; --line: #c9d2ea; --brand: #cf311b; --brand-dark: #14203f; --on-brand: #ffffff; --cobalt: #1443bd; --focus: #1443bd; --field-bg: #ffffff; --field-line: #6d7896; --error: #b3200c; --button-radius: 4px; --field-radius: 4px; }</style>
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <aside class="demo-bar" aria-label="About this demo">
+    <p><strong>Demo template.</strong> Northline Barbers is a fictional business.</p>
+    <p><a href="../../templates.html#our-templates">All templates</a><a href="../../contact.html?service=template&amp;package=Barbershop%20Template">Get this template</a></p>
+  </aside>
+  <header class="site-header">
+    <div class="wrap site-header__in">
+      <a class="logo" href="#top" aria-label="Northline Barbers, back to top">Northline <span>Barbers</span></a>
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu"><span class="menu-btn__label">Menu</span><i aria-hidden="true"></i></button>
+      <nav id="menu" class="menu" aria-label="Main">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#barbers">Barbers</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="button" href="#book">Request a chair</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="front">
+      <div class="front__sign">
+        <h1><span>Sit down. </span><span>Look sharp. </span></h1>
+        <p>Haircuts, fades, beard trims and hot towel shaves in a friendly neighborhood shop.</p>
+        <div class="actions"><a class="button" href="#book">Request a chair</a><a class="button button--line" href="#services">See prices</a></div>
+      </div>
+      <div class="pole" aria-hidden="true"></div>
+      <img src="images/hero.jpg" alt="Barber using clippers and a comb to fade the back of a man's hair" width="1500" height="1000" fetchpriority="high" />
+    </section>
+    <section class="band wrap" id="services">
+      <div class="board__head"><h2>What'll it be?</h2><p>Example prices and times. Pick a service to start your request.</p></div>
+      <ul class="board">
+        <li>
+          <h3>Classic haircut</h3>
+          <p class="board__price">$32</p>
+          <p class="board__text">Clippers and scissors, styled before you go. <span>30 minutes</span></p>
+          <a href="#book" data-package="Classic haircut">Request<span class="vh"> Classic haircut</span></a>
+        </li>
+        <li>
+          <h3>Skin fade</h3>
+          <p class="board__price">$38</p>
+          <p class="board__text">Blended down to the skin, low, mid or high. <span>45 minutes</span></p>
+          <a href="#book" data-package="Skin fade">Request<span class="vh"> Skin fade</span></a>
+        </li>
+        <li>
+          <h3>Beard trim</h3>
+          <p class="board__price">$20</p>
+          <p class="board__text">Shaped, lined up and finished with beard oil. <span>20 minutes</span></p>
+          <a href="#book" data-package="Beard trim">Request<span class="vh"> Beard trim</span></a>
+        </li>
+        <li>
+          <h3>Hot towel shave</h3>
+          <p class="board__price">$36</p>
+          <p class="board__text">Warm lather, a straight razor and a cool towel to finish. <span>40 minutes</span></p>
+          <a href="#book" data-package="Hot towel shave">Request<span class="vh"> Hot towel shave</span></a>
+        </li>
+        <li>
+          <h3>Cut and beard</h3>
+          <p class="board__price">$48</p>
+          <p class="board__text">A haircut and a beard trim in one visit. <span>50 minutes</span></p>
+          <a href="#book" data-package="Cut and beard">Request<span class="vh"> Cut and beard</span></a>
+        </li>
+        <li>
+          <h3>Kids' haircut</h3>
+          <p class="board__price">$24</p>
+          <p class="board__text">For ages 12 and under. Wiggling is fine. <span>30 minutes</span></p>
+          <a href="#book" data-package="Kids' haircut">Request<span class="vh"> Kids' haircut</span></a>
+        </li>
+      </ul>
+    </section>
+    <section class="chairs" id="barbers">
+      <img class="cover" src="images/chair.jpg" alt="Brown leather barber chair with white enamel arms and chrome details" width="1200" height="800" loading="lazy" />
+      <div class="chairs__text">
+        <h2>Three chairs, three barbers</h2>
+        <p>Ask for someone by name, or take the first open chair. The names and days here are placeholders.</p>
+        <ul>
+          <li><p class="chairs__no">1</p><div><h3>[Barber name]</h3><p>Owner and barber</p><p>Classic cuts and scissor work</p><p>In Tuesday to Friday</p></div></li>
+          <li><p class="chairs__no">2</p><div><h3>[Barber name]</h3><p>Barber</p><p>Skin fades and line-ups</p><p>In Wednesday to Saturday</p></div></li>
+          <li><p class="chairs__no">3</p><div><h3>[Barber name]</h3><p>Barber</p><p>Beards and hot towel shaves</p><p>In Thursday to Saturday</p></div></li>
+        </ul>
+      </div>
+    </section>
+    <section class="band wrap" id="gallery">
+      <div class="cuts">
+        <div class="cuts__head"><h2>Fresh from the chair</h2><p>Sample photos for demonstration. Replace these with your own cuts.</p></div>
+        <a class="shot" href="images/pompadour.jpg" data-photo="Pompadour (sample photo)"><img src="images/pompadour.jpg" alt="Man in profile with a high, glossy pompadour as his neck is brushed clean" width="1000" height="1155" loading="lazy" /></a>
+        <a class="shot" href="images/textured-cut.jpg" data-photo="Textured cut with a fade (sample photo)"><img src="images/textured-cut.jpg" alt="Barber combing a textured haircut with faded sides, seen from behind" width="1200" height="703" loading="lazy" /></a>
+        <a class="shot" href="images/beard-shave.jpg" data-photo="Beard and neck shave (sample photo)"><img src="images/beard-shave.jpg" alt="Shaving lather on a man's neck below a full, dark beard" width="1000" height="1050" loading="lazy" /></a>
+      </div>
+    </section>
+    <section class="wrap about" id="about">
+      <img class="rise" src="images/barber-at-work.jpg" alt="Barber in an apron concentrating on a client's curly hair with faded sides" width="1000" height="1025" loading="lazy" />
+      <div>
+        <h2>We ask first, then cut</h2>
+        <p>Every visit starts with a short talk about what you want, how much time you spend on your hair and what it does when you leave it alone. Bring a photo if that's easier.</p>
+        <p>We cut all kinds of hair, from straight to tightly coiled. Before you get up, we'll show you the back and fix anything you're not sure about.</p>
+      </div>
+    </section>
+    <section class="visit" id="contact">
+      <div class="wrap visit__in">
+        <div>
+          <h2>When we're open</h2>
+          <dl class="hours"><div><dt>Monday</dt><dd>Closed</dd></div><div><dt>Tuesday</dt><dd>9am – 6pm</dd></div><div><dt>Wednesday</dt><dd>9am – 6pm</dd></div><div><dt>Thursday</dt><dd>9am – 8pm</dd></div><div><dt>Friday</dt><dd>9am – 8pm</dd></div><div><dt>Saturday</dt><dd>8am – 4pm</dd></div><div><dt>Sunday</dt><dd>Closed</dd></div></dl>
+        </div>
+        <address>
+          <h3>Find us</h3>
+          <p>123 Example Street<br />Your City, ST 00000</p>
+          <p>Add a short note here about parking, transit or which door to use.</p>
+          <h3>Call or write</h3>
+          <p><a class="visit__phone" href="tel:+15555550126">(555) 555-0126</a></p>
+          <p><a href="mailto:chairs@example.com">chairs@example.com</a></p>
+        </address>
+      </div>
+    </section>
+    <section class="band wrap book" id="book">
+      <div class="book__text"><h2>Request an appointment</h2><p>Tell us what you'd like and when. We'll reply to confirm a time, so your appointment isn't set until you hear from us.</p></div>
+        <form class="form" data-form action="" method="POST">
+          <p class="form__demo">Demo form: you can try it, but nothing is sent.</p>
+          <p class="form__hint">Fields marked * are required.</p>
+          <div class="form__grid">
+            <div class="field">
+              <label for="f-name">Name *</label>
+              <input id="f-name" name="name" type="text" maxlength="200" autocomplete="name" required aria-describedby="e-name" data-error="Please enter your name." />
+              <p class="field__error" id="e-name"></p>
+            </div>
+            <div class="field">
+              <label for="f-phone">Phone *</label>
+              <input id="f-phone" name="phone" type="tel" maxlength="200" autocomplete="tel" required aria-describedby="e-phone" data-error="Please enter a phone number with at least 7 digits." />
+              <p class="field__error" id="e-phone"></p>
+            </div>
+            <div class="field field--wide">
+              <label for="f-email">Email *</label>
+              <input id="f-email" name="email" type="email" maxlength="200" autocomplete="email" required aria-describedby="e-email" data-error="Please enter an email like name@example.com." />
+              <p class="field__error" id="e-email"></p>
+            </div>
+            <div class="field">
+              <label for="f-package">Service *</label>
+              <select id="f-package" name="package" required aria-describedby="e-package" data-error="Please choose a service.">
+                <option value="">Please choose</option>
+                <option>Classic haircut</option>
+                <option>Skin fade</option>
+                <option>Beard trim</option>
+                <option>Hot towel shave</option>
+                <option>Cut and beard</option>
+                <option>Kids' haircut</option>
+              </select>
+              <p class="field__error" id="e-package"></p>
+            </div>
+            <div class="field">
+              <label for="f-barber">Barber</label>
+              <select id="f-barber" name="barber" aria-describedby="e-barber" data-error="">
+                <option value="">Please choose</option>
+                <option>First available</option>
+                <option>Chair 1</option>
+                <option>Chair 2</option>
+                <option>Chair 3</option>
+              </select>
+              <p class="field__error" id="e-barber"></p>
+            </div>
+            <div class="field">
+              <label for="f-date">Preferred day *</label>
+              <input id="f-date" name="date" type="date" maxlength="200" required aria-describedby="e-date" data-error="Please choose today or a later date." />
+              <p class="field__error" id="e-date"></p>
+            </div>
+            <div class="field">
+              <label for="f-time">Time of day *</label>
+              <select id="f-time" name="time" required aria-describedby="e-time" data-error="Please choose a time of day.">
+                <option value="">Please choose</option>
+                <option>Morning</option>
+                <option>Afternoon</option>
+                <option>Evening (Thursday and Friday)</option>
+              </select>
+              <p class="field__error" id="e-time"></p>
+            </div>
+            <div class="field field--wide">
+              <label for="f-notes">Anything we should know?</label>
+              <textarea id="f-notes" name="notes" rows="4" maxlength="3000" aria-describedby="e-notes" data-error=""></textarea>
+              <p class="field__error" id="e-notes"></p>
+            </div>
+          </div>
+          <div class="trap" aria-hidden="true"><label for="f-gotcha">Leave this empty</label><input id="f-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off" /></div>
+          <button type="submit" class="button">Send request</button>
+          <p class="form__status" role="status" tabindex="-1" data-success="Thank you. We have your request and will reply to confirm a time."></p>
+          <noscript><p class="form__hint">This form needs JavaScript. Please call or email us instead.</p></noscript>
+        </form>
+    </section>
+  </main>
+  <footer class="wrap foot"><p>&copy; <span data-year>2026</span> Northline Barbers</p><p><a href="#top">Back to top</a></p></footer>
+  <dialog class="lightbox" aria-label="Photo viewer">
+    <button type="button" class="lightbox__btn lightbox__close" data-close>Close</button>
+    <figure><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" /><figcaption></figcaption></figure>
+    <button type="button" class="lightbox__btn lightbox__prev" data-prev>Previous</button>
+    <button type="button" class="lightbox__btn lightbox__next" data-next>Next</button>
+  </dialog>
+  <script src="../shared/template.js"></script>
+</body>
+</html>

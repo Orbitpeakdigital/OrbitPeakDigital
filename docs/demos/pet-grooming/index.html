@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wag &amp; Wander | Dog and Cat Grooming</title>
+  <meta name="description" content="Baths, haircuts, nail trims and brush-outs for dogs and cats. See example prices by pet size and request a grooming appointment." />
+  <meta name="robots" content="noindex, follow" />
+  <meta name="theme-color" content="#8ed4ff" />
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&amp;family=Nunito:wght@400;700&amp;display=swap" />
+  <link rel="stylesheet" href="../shared/base.css" />
+  <link rel="stylesheet" href="theme.css" />
+  <style>:root { --font-display: "Fredoka"; --font-body: "Nunito"; --bg: #ffffff; --ink: #10304c; --sky: #8ed4ff; --sky-pale: #e4f4ff; --tangerine: #ff8b2b; --line: #b9dcf2; --brand: #ff8b2b; --brand-dark: #10304c; --on-brand: #10304c; --on-brand-dark: #ffffff; --focus: #0a5fa8; --field-bg: #ffffff; --field-line: #5f86a3; --error: #b3201c; --button-radius: 999px; --field-radius: 14px; }</style>
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <aside class="demo-bar" aria-label="About this demo">
+    <p><strong>Demo template.</strong> Wag &amp; Wander is a fictional business.</p>
+    <p><a href="../../templates.html#our-templates">All templates</a><a href="../../contact.html?service=template&amp;package=Pet%20Grooming%20Template">Get this template</a></p>
+  </aside>
+  <header class="site-header">
+    <div class="wrap site-header__in">
+      <a class="logo" href="#top" aria-label="Wag &amp; Wander, back to top">Wag <span>&amp; Wander</span></a>
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu"><span class="menu-btn__label">Menu</span><i aria-hidden="true"></i></button>
+      <nav id="menu" class="menu" aria-label="Main">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#prices">Prices</a></li>
+          <li><a href="#first-visit">First visit</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="button" href="#book">Request an appointment</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero">
+      <div class="wrap hero__in">
+        <h1>All ears for your best friend</h1>
+        <p class="hero__text">Baths, haircuts and nail trims for dogs and cats, at a pace they're happy with.</p>
+        <img src="images/hero.jpg" alt="Corgi puppy with very large ears sitting against an orange backdrop" width="1200" height="1664" fetchpriority="high" />
+        <div class="hero__go">
+          <a class="button" href="#book">Request an appointment</a>
+          <a class="hero__more" href="#prices">See example prices</a>
+        </div>
+      </div>
+    </section>
+    <section class="services wrap" id="services">
+      <h2>Who's coming in?</h2>
+      <article>
+        <img src="images/toy.jpg" alt="Brown and white dog sitting with a striped toy elephant in its mouth" width="1000" height="1333" loading="lazy" />
+        <h3>Dogs</h3>
+        <dl><div><dt>Bath and blow-dry</dt><dd>Shampoo, conditioner, a warm dry and a full brush.</dd></div><div><dt>Full groom</dt><dd>The bath, plus a haircut, nail trim and ear clean.</dd></div><div><dt>Puppy's first groom</dt><dd>A short, gentle visit to get used to the sounds and the table.</dd></div><div><dt>Nail trim</dt><dd>A quick stop between grooms.</dd></div></dl>
+      </article>
+      <article>
+        <img src="images/tabby.jpg" alt="Tabby cat with green eyes against a clear blue sky" width="1000" height="1000" loading="lazy" />
+        <h3>Cats</h3>
+        <dl><div><dt>Brush-out</dt><dd>Loose fur and small tangles combed out by hand.</dd></div><div><dt>Bath and dry</dt><dd>A calm wash in a room away from the dogs.</dd></div><div><dt>Claw trim</dt><dd>Front and back, with breaks if they need them.</dd></div></dl>
+      </article>
+    </section>
+    <section class="wrap" id="prices">
+      <div class="prices">
+        <h2 id="prices-title">Prices by size</h2>
+        <p>These are example prices. Coat type and tangles can change the time a groom takes, and we agree the price with you first.</p>
+        <fieldset class="sizes">
+          <legend>Choose your pet's size</legend>
+          <label><input type="radio" name="price-size" value="Small dog" checked /><span><b>Small dog</b> up to 20 lb</span></label>
+          <label><input type="radio" name="price-size" value="Medium dog" /><span><b>Medium dog</b> 21 to 50 lb</span></label>
+          <label><input type="radio" name="price-size" value="Large dog" /><span><b>Large dog</b> over 50 lb</span></label>
+          <label><input type="radio" name="price-size" value="Cat" /><span><b>Cat</b> any size</span></label>
+        </fieldset>
+        <table aria-labelledby="prices-title">
+          <thead><tr><th scope="col">Service</th><th scope="col">Small dog</th><th scope="col">Medium dog</th><th scope="col">Large dog</th><th scope="col">Cat</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Bath and dry</th><td>$40</td><td>$55</td><td>$75</td><td>$60</td></tr>
+            <tr><th scope="row">Full groom</th><td>$70</td><td>$90</td><td>$120</td><td>Not offered</td></tr>
+            <tr><th scope="row">Brush-out</th><td>$25</td><td>$35</td><td>$45</td><td>$35</td></tr>
+            <tr><th scope="row">Nail or claw trim</th><td>$15</td><td>$18</td><td>$20</td><td>$18</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section class="first" id="first-visit">
+      <div class="wrap">
+        <h2>How the first visit goes</h2>
+        <div class="walk">
+          <svg aria-hidden="true" viewBox="0 0 1000 230" preserveAspectRatio="none"><path d="M-400 52 C-200 30 50 20 190 40 C240 47 215 175 262 186 C320 198 390 195 440 180 C490 165 465 52 512 42 C570 30 640 30 690 40 C740 47 715 175 762 186 C900 204 1100 170 1400 190" /></svg>
+          <ol><li><h3>Say hello</h3><p>You both look around and your pet gets time to sniff.</p></li><li><h3>Talk it over</h3><p>Tell us what you'd like, what they don't like and any health notes.</p></li><li><h3>Get groomed</h3><p>We work in small steps and stop for breaks.</p></li><li><h3>Head home</h3><p>We call when they're ready and share tips for brushing at home.</p></li></ol>
+        </div>
+      </div>
+    </section>
+    <section class="about" id="about">
+      <div class="wrap about__in">
+        <h2>Some pets love a bath. Some need a minute.</h2>
+        <div><p>Wag &amp; Wander is a small grooming studio for dogs and cats. We book with space between appointments, so there's time for a nervous first-timer or a very thick coat.</p>
+        <p>If your pet has had enough for one day, we'll stop, tell you and plan the rest for another visit.</p>
+        </div>
+      </div>
+    </section>
+    <section class="wrap pals" id="gallery">
+      <div class="pals__head"><h2>Clean, dry and off again</h2><p>Demo photos</p></div>
+      <div class="pals__grid">
+        <a class="shot" href="images/running.jpg" data-photo="Straight back to the park (sample photo)"><img src="images/running.jpg" alt="Small curly white dog running across grass with its ears up" width="1300" height="867" loading="lazy" /></a>
+        <a class="shot" href="images/kitten.jpg" data-photo="High five (sample photo)"><img src="images/kitten.jpg" alt="Fluffy kitten reaching one paw up in the air" width="1000" height="1263" loading="lazy" /></a>
+        <a class="shot" href="images/bath.jpg" data-photo="Bath time (sample photo)"><img src="images/bath.jpg" alt="Golden retriever looking happy while being washed in a bathtub" width="1400" height="933" loading="lazy" /></a>
+      </div>
+    </section>
+    <section class="book" id="book">
+      <div class="wrap book__in">
+        <div class="book__text">
+          <h2>Request an appointment</h2>
+          <p>Tell us who's coming and which day suits you. We'll reply to confirm a time, so your appointment isn't final until you hear from us.</p>
+          <address id="contact">
+            <h3>Talk to us</h3>
+            <p><a class="big" href="tel:+15555550127">(555) 555-0127</a></p>
+            <p><a href="mailto:hello@example.com">hello@example.com</a></p>
+            <p>123 Example Street<br />Your City, ST 00000</p>
+          </address>
+          <h3>Opening hours</h3>
+          <dl class="hours"><div><dt>Tuesday to Friday</dt><dd>8 am – 5 pm</dd></div><div><dt>Saturday</dt><dd>9 am – 3 pm</dd></div><div><dt>Sunday and Monday</dt><dd>Closed</dd></div></dl>
+        </div>
+        <div class="book__form">        <form class="form" data-form action="" method="POST">
+          <p class="form__demo">Demo form: you can try it, but nothing is sent.</p>
+          <p class="form__hint">Fields marked * are required.</p>
+          <div class="form__grid">
+            <div class="field field--wide">
+              <label for="f-pet_name">Pet's name *</label>
+              <input id="f-pet_name" name="pet_name" type="text" maxlength="200" required aria-describedby="e-pet_name" data-error="Please enter your pet's name." />
+              <p class="field__error" id="e-pet_name"></p>
+            </div>
+            <div class="field">
+              <label for="f-pet_type">Type of pet *</label>
+              <select id="f-pet_type" name="pet_type" required aria-describedby="e-pet_type" data-error="Please choose dog or cat.">
+                <option value="">Please choose</option>
+                <option>Dog</option>
+                <option>Cat</option>
+              </select>
+              <p class="field__error" id="e-pet_type"></p>
+            </div>
+            <div class="field">
+              <label for="f-pet_size">Size *</label>
+              <select id="f-pet_size" name="pet_size" required aria-describedby="e-pet_size" data-error="Please choose a size.">
+                <option value="">Please choose</option>
+                <option>Up to 20 lb</option>
+                <option>21 to 50 lb</option>
+                <option>Over 50 lb</option>
+                <option>Not sure</option>
+              </select>
+              <p class="field__error" id="e-pet_size"></p>
+            </div>
+            <div class="field">
+              <label for="f-name">Your name *</label>
+              <input id="f-name" name="name" type="text" maxlength="200" autocomplete="name" required aria-describedby="e-name" data-error="Please enter your name." />
+              <p class="field__error" id="e-name"></p>
+            </div>
+            <div class="field">
+              <label for="f-phone">Phone *</label>
+              <input id="f-phone" name="phone" type="tel" maxlength="200" autocomplete="tel" required aria-describedby="e-phone" data-error="Please enter a phone number with at least 7 digits." />
+              <p class="field__error" id="e-phone"></p>
+            </div>
+            <div class="field">
+              <label for="f-email">Email *</label>
+              <input id="f-email" name="email" type="email" maxlength="200" autocomplete="email" required aria-describedby="e-email" data-error="Please enter an email like name@example.com." />
+              <p class="field__error" id="e-email"></p>
+            </div>
+            <div class="field">
+              <label for="f-date">Preferred day *</label>
+              <input id="f-date" name="date" type="date" maxlength="200" required aria-describedby="e-date" data-error="Please choose today or a later date." />
+              <p class="field__error" id="e-date"></p>
+            </div>
+            <div class="field field--wide">
+              <label for="f-notes">What would you like done? Anything that worries them?</label>
+              <textarea id="f-notes" name="notes" rows="4" maxlength="3000" aria-describedby="e-notes" data-error=""></textarea>
+              <p class="field__error" id="e-notes"></p>
+            </div>
+          </div>
+          <div class="trap" aria-hidden="true"><label for="f-gotcha">Leave this empty</label><input id="f-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off" /></div>
+          <button type="submit" class="button">Send request</button>
+          <p class="form__status" role="status" tabindex="-1" data-success="Thank you. We have your request and will reply to confirm a time."></p>
+          <noscript><p class="form__hint">This form needs JavaScript. Please call or email us instead.</p></noscript>
+        </form></div>
+      </div>
+    </section>
+  </main>
+  <footer class="foot"><div class="wrap"><p>&copy; <span data-year>2026</span> Wag &amp; Wander</p><p><a href="#top">Back to top</a></p></div></footer>
+  <dialog class="lightbox" aria-label="Photo viewer">
+    <button type="button" class="lightbox__btn lightbox__close" data-close>Close</button>
+    <figure><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" /><figcaption></figcaption></figure>
+    <button type="button" class="lightbox__btn lightbox__prev" data-prev>Previous</button>
+    <button type="button" class="lightbox__btn lightbox__next" data-next>Next</button>
+  </dialog>
+  <script src="../shared/template.js"></script>
+</body>
+</html>

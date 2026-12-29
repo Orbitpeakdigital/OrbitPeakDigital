@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Second Street Coffee | Coffee, Breakfast &amp; Pastries</title>
+  <meta name="description" content="Neighborhood coffee shop with espresso drinks, breakfast and pastries. See today's hours, the full menu and how to place a large order." />
+  <meta name="robots" content="noindex, follow" />
+  <meta name="theme-color" content="#d1301f" />
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&amp;family=Figtree:wght@400;600;700&amp;display=swap" />
+  <link rel="stylesheet" href="../shared/base.css" />
+  <link rel="stylesheet" href="theme.css" />
+  <style>:root { --font-display: "Bagel Fat One"; --font-body: "Figtree"; --bg: #ffffff; --ink: #3a100b; --pink: #ffdcdc; --line: #f0b4b0; --brand: #d1301f; --brand-dark: #8f1a0e; --on-brand: #ffffff; --header-bg: #d1301f; --header-ink: #ffffff; --focus: #3a100b; --field-bg: #ffffff; --field-line: #a05a52; --error: #a3140a; --button-radius: 999px; --field-radius: 14px; }</style>
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <aside class="demo-bar" aria-label="About this demo">
+    <p><strong>Demo template.</strong> Second Street Coffee is a fictional business.</p>
+    <p><a href="../../templates.html#our-templates">All templates</a><a href="../../contact.html?service=template&amp;package=Coffee%20Shop%20Template">Get this template</a></p>
+  </aside>
+  <header class="site-header">
+    <div class="wrap site-header__in">
+      <a class="logo" href="#top" aria-label="Second Street Coffee, back to top">Second Street <span>Coffee</span></a>
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu"><span class="menu-btn__label">Menu</span><i aria-hidden="true"></i></button>
+      <nav id="menu" class="menu" aria-label="Main">
+        <ul>
+          <li><a href="#board">Menu</a></li>
+          <li><a href="#pastries">Pastries</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Find us</a></li>
+        </ul>
+        <a class="button" href="#order">Large orders</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="front">
+      <div class="awning" aria-hidden="true"></div>
+      <div class="wrap front__in">
+        <div class="front__text">
+          <h1>Good coffee, two doors from the corner</h1>
+          <div class="today">
+            <p class="today__time"><span data-today-label>Open every day</span> <strong data-today-time></strong></p>
+            <p>Monday to Friday 6:30 am – 4 pm, weekends 7:30 am – 3 pm</p>
+            <p class="today__where"><strong>200 Second Street</strong>, Your City, ST 00000</p>
+          </div>
+          <div class="actions"><a class="button" href="#board">See the menu</a><a class="button button--line" href="https://www.google.com/maps/search/?api=1&amp;query=coffee+shop">Get directions</a></div>
+        </div>
+        <div class="cup"><img src="images/black-coffee.jpg" alt="Fresh black coffee with golden foam, seen from above" width="900" height="900" fetchpriority="high" /></div>
+      </div>
+    </section>
+    <section class="band wrap" id="board">
+      <h2>The menu</h2>
+      <div class="board">
+        <div class="board__col"><h3>Hot</h3>
+          <ul><li><span class="board__name">Drip coffee</span><span class="board__price">$3</span><span class="board__text">Changes with the season</span></li><li><span class="board__name">Espresso</span><span class="board__price">$3.25</span><span class="board__text">A double, always</span></li><li><span class="board__name">Cappuccino</span><span class="board__price">$4.50</span><span class="board__text">Equal parts and plenty of foam</span></li><li><span class="board__name">Latte</span><span class="board__price">$4.75</span><span class="board__text">Plain, vanilla or maple</span></li><li><span class="board__name">Hot chocolate</span><span class="board__price">$4.25</span><span class="board__text">Made with dark chocolate</span></li></ul>
+        </div>
+        <div class="board__col"><h3>Cold</h3>
+          <ul><li><span class="board__name">Cold brew</span><span class="board__price">$4.50</span><span class="board__text">Steeped overnight</span></li><li><span class="board__name">Iced latte</span><span class="board__price">$5</span><span class="board__text">Poured over ice, milk last</span></li><li><span class="board__name">Iced tea</span><span class="board__price">$3.50</span><span class="board__text">Black or hibiscus</span></li><li><span class="board__name">Lemonade</span><span class="board__price">$4</span><span class="board__text">Squeezed here</span></li></ul>
+        </div>
+        <div class="board__col"><h3>To eat</h3>
+          <ul><li><span class="board__name">Egg &amp; cheddar roll</span><span class="board__price">$7.50</span><span class="board__text">Soft roll, tomato jam</span></li><li><span class="board__name">Avocado toast</span><span class="board__price">$8.50</span><span class="board__text">Lemon, chili, seeded bread</span></li><li><span class="board__name">Yogurt &amp; granola</span><span class="board__price">$6.50</span><span class="board__text">Honey and fruit</span></li><li><span class="board__name">Grilled cheese</span><span class="board__price">$8</span><span class="board__text">From 11 am</span></li><li><span class="board__name">Pastries</span><span class="board__price">from $3</span><span class="board__text">See today's tray</span></li></ul>
+        </div>
+      </div>
+      <p class="small">Oat or almond milk +$0.75. Extra shot +$1. Please tell us about any allergies before you order. This is a sample menu with sample prices.</p>
+    </section>
+    <section class="tray" id="pastries">
+      <img src="images/pastries.jpg" alt="Tray of chocolate croissants beside small round pies" width="1400" height="840" loading="lazy" />
+      <div class="tray__text">
+        <h2>Come early for the chocolate croissants</h2>
+        <p>We bake in small trays through the morning. When a tray is empty, that's it until tomorrow.</p>
+        <ul><li><span>Chocolate croissant</span><span>$4.25</span></li><li><span>Custard tart</span><span>$3.75</span></li><li><span>Little apple pie</span><span>$4.50</span></li></ul>
+      </div>
+    </section>
+    <section class="band wrap about" id="about">
+      <div><h2>Stay for one cup or the whole morning</h2>
+        <p>We're a small neighborhood shop with a short menu, big windows and tables you're welcome to linger at. Order at the counter and we'll bring it over.</p>
+        <p>Bring a laptop, a stroller or the crossword. If you'd like something that isn't on the board, just ask.</p>
+      </div>
+      <img src="images/window-table.jpg" alt="French press and coffee cups on a round wooden table beside a tall window" width="1200" height="800" loading="lazy" />
+    </section>
+    <section class="look" id="gallery">
+      <div class="wrap">
+        <h2>A look around</h2>
+        <p class="small">Sample photos for this demo, not taken at a real shop.</p>
+        <div class="look__row">
+          <a class="shot" href="images/three-cups.jpg" data-photo="Coffee with friends (sample photo)"><img src="images/three-cups.jpg" alt="Three people bringing two lattes and an iced coffee together over a table" width="1200" height="800" loading="lazy" /></a>
+          <a class="shot" href="images/iced-coffee.jpg" data-photo="Iced latte (sample photo)"><img src="images/iced-coffee.jpg" alt="Glass of iced coffee with milk swirling through it" width="1200" height="801" loading="lazy" /></a>
+          <a class="shot" href="images/latte-pour.jpg" data-photo="Pouring a latte (sample photo)"><img src="images/latte-pour.jpg" alt="Milk being poured into a white cup to make a leaf pattern" width="1200" height="671" loading="lazy" /></a>
+        </div>
+      </div>
+    </section>
+    <section class="band wrap order" id="order">
+      <div>
+        <h2>Coffee for a crowd</h2><p>Office breakfast, team meeting or birthday? Tell us how many people and when. We'll reply with a price and confirm that we can do it.</p>
+        <h3>What we can pack</h3>
+        <ul><li>Drip coffee in carriers, with cups, milk and sugar</li><li>Mixed pastry boxes</li><li>Breakfast rolls and yogurt pots</li></ul>
+      </div>
+        <form class="form" data-form action="" method="POST">
+          <p class="form__demo">Demo form: you can try it, but nothing is sent.</p>
+          <p class="form__hint">Fields marked * are required.</p>
+          <div class="form__grid">
+            <div class="field">
+              <label for="f-name">Name *</label>
+              <input id="f-name" name="name" type="text" maxlength="200" autocomplete="name" required aria-describedby="e-name" data-error="Please enter your name." />
+              <p class="field__error" id="e-name"></p>
+            </div>
+            <div class="field">
+              <label for="f-phone">Phone *</label>
+              <input id="f-phone" name="phone" type="tel" maxlength="200" autocomplete="tel" required aria-describedby="e-phone" data-error="Please enter a phone number with at least 7 digits." />
+              <p class="field__error" id="e-phone"></p>
+            </div>
+            <div class="field field--wide">
+              <label for="f-email">Email *</label>
+              <input id="f-email" name="email" type="email" maxlength="200" autocomplete="email" required aria-describedby="e-email" data-error="Please enter an email like name@example.com." />
+              <p class="field__error" id="e-email"></p>
+            </div>
+            <div class="field">
+              <label for="f-date">Date needed *</label>
+              <input id="f-date" name="date" type="date" maxlength="200" required aria-describedby="e-date" data-error="Please choose today or a later date." />
+              <p class="field__error" id="e-date"></p>
+            </div>
+            <div class="field">
+              <label for="f-people">How many people? *</label>
+              <select id="f-people" name="people" required aria-describedby="e-people" data-error="Please choose a group size.">
+                <option value="">Please choose</option>
+                <option>Up to 10</option>
+                <option>11 to 25</option>
+                <option>26 to 50</option>
+                <option>More than 50</option>
+              </select>
+              <p class="field__error" id="e-people"></p>
+            </div>
+            <div class="field field--wide">
+              <label for="f-method">Pickup or delivery? *</label>
+              <select id="f-method" name="method" required aria-describedby="e-method" data-error="Please choose pickup or delivery.">
+                <option value="">Please choose</option>
+                <option>Pickup</option>
+                <option>Delivery, please check my address</option>
+              </select>
+              <p class="field__error" id="e-method"></p>
+            </div>
+            <div class="field field--wide">
+              <label for="f-details">What would you like? Include any allergies. *</label>
+              <textarea id="f-details" name="details" rows="4" maxlength="3000" required aria-describedby="e-details" data-error="Please tell us what you'd like."></textarea>
+              <p class="field__error" id="e-details"></p>
+            </div>
+          </div>
+          <div class="trap" aria-hidden="true"><label for="f-gotcha">Leave this empty</label><input id="f-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off" /></div>
+          <button type="submit" class="button">Send order request</button>
+          <p class="form__status" role="status" tabindex="-1" data-success="Thank you. We have your request and will reply with a price."></p>
+          <noscript><p class="form__hint">This form needs JavaScript. Please call or email us instead.</p></noscript>
+        </form>
+    </section>
+    <section class="visit" id="contact">
+      <div class="wrap visit__in">
+        <div>
+          <h2>Find us</h2>
+          <address>
+            <p class="visit__street">200 Second Street</p>
+            <p>Your City, ST 00000</p>
+            <p><a href="tel:+15555550163">(555) 555-0163</a><br /><a href="mailto:hello@example.com">hello@example.com</a></p>
+          </address>
+          <a class="button" href="https://www.google.com/maps/search/?api=1&amp;query=coffee+shop">Get directions</a>
+        </div>
+        <div><h3>Opening hours</h3>
+          <dl><div data-day="Monday"><dt>Monday</dt><dd>6:30 am – 4 pm</dd></div><div data-day="Tuesday"><dt>Tuesday</dt><dd>6:30 am – 4 pm</dd></div><div data-day="Wednesday"><dt>Wednesday</dt><dd>6:30 am – 4 pm</dd></div><div data-day="Thursday"><dt>Thursday</dt><dd>6:30 am – 4 pm</dd></div><div data-day="Friday"><dt>Friday</dt><dd>6:30 am – 4 pm</dd></div><div data-day="Saturday"><dt>Saturday</dt><dd>7:30 am – 3 pm</dd></div><div data-day="Sunday"><dt>Sunday</dt><dd>7:30 am – 3 pm</dd></div></dl>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="foot"><div class="wrap"><p>&copy; <span data-year>2026</span> Second Street Coffee</p><p><a href="#top">Back to top</a></p></div></footer>
+  <script>
+    /* Shows today's opening hours, taken from the "hours" list in site.json */
+    (function () {
+      var day = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"][new Date().getDay()];
+      var row = document.querySelector('[data-day="' + day + '"]');
+      if (!row) return;
+      row.classList.add("is-today");
+      document.querySelector("[data-today-label]").textContent = "Today, " + day;
+      document.querySelector("[data-today-time]").textContent = row.querySelector("dd").textContent;
+    })();
+  </script>
+  <dialog class="lightbox" aria-label="Photo viewer">
+    <button type="button" class="lightbox__btn lightbox__close" data-close>Close</button>
+    <figure><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" /><figcaption></figcaption></figure>
+    <button type="button" class="lightbox__btn lightbox__prev" data-prev>Previous</button>
+    <button type="button" class="lightbox__btn lightbox__next" data-next>Next</button>
+  </dialog>
+  <script src="../shared/template.js"></script>
+</body>
+</html>
