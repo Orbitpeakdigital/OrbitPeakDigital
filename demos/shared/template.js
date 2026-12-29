@@ -1,4 +1,4 @@
-/* NextWave Web templates: shared behaviour. No dependencies. */
+/* OrbitPeak Digital templates: shared behaviour. No dependencies. */
 (function () {
   "use strict";
   const $ = (s, r = document) => r.querySelector(s);

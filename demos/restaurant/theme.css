@@ -35,6 +35,10 @@ h2 { font-size: clamp(2.3rem, 5vw, 4rem); }
 .room .shot { height: clamp(280px, 38vw, 560px); }
 .room span { position: absolute; left: 0; bottom: 0; padding: 8px 18px; background: var(--bg); }
 
+.services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px clamp(28px, 4vw, 56px); margin: 48px 0 40px; }
+.services li { padding-top: 18px; border-top: 2px solid var(--paper-ink); }
+.services h3 { font-size: 1.7rem; font-weight: 400; margin-bottom: 10px; }
+
 .visit { display: grid; grid-template-columns: 1fr 1.3fr 1fr; gap: 40px 64px; }
 .visit h2 { font-size: clamp(2rem, 3.4vw, 2.9rem); }
 .visit dl div { display: flex; justify-content: space-between; gap: 20px; padding: 13px 0; border-bottom: 1px solid var(--line); }
@@ -49,7 +53,7 @@ h2 { font-size: clamp(2.3rem, 5vw, 4rem); }
 .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 32px; padding-block: 28px; border-top: 1px solid var(--line); color: var(--muted); }
 
 @media (max-width: 860px) {
-  .menu-intro, .kitchen, .visit, .reserve__in { grid-template-columns: 1fr; }
+  .menu-intro, .kitchen, .services, .visit, .reserve__in { grid-template-columns: 1fr; }
   .courses { columns: 1; }
   .dishes { grid-template-columns: 1fr 1fr; margin: 36px 0 48px; }
   .dishes .shot:first-child { grid-column: 1 / -1; }

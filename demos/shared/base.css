@@ -1,4 +1,4 @@
-/* NextWave Web templates: shared foundation.
+/* OrbitPeak Digital templates: shared foundation.
    Structure and behaviour only. Each template's look lives in its own theme.css,
    and colors/fonts come from "theme" in template-src/<name>/site.json. */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
