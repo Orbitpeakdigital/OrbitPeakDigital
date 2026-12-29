@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ember &amp; Oak | Wood-Fired Restaurant</title>
+  <meta name="description" content="Seasonal plates cooked over a wood fire. See the menu, opening hours and location, or request a table." />
+  <meta name="robots" content="noindex, follow" />
+  <meta name="theme-color" content="#12211c" />
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&amp;family=Gloock&amp;display=swap" />
+  <link rel="stylesheet" href="../shared/base.css" />
+  <link rel="stylesheet" href="theme.css" />
+  <style>:root { --font-display: "Gloock"; --font-body: "Figtree"; --bg: #12211c; --ink: #eef2e4; --muted: #b9c5b6; --line: #33463e; --brand: #eda63a; --brand-dark: #ffc163; --on-brand: #1b1406; --paper: #e7ecdb; --paper-ink: #17261f; --field-bg: #1b2e27; --field-line: #6d8377; --error: #ffb09c; --button-radius: 2px; --field-radius: 2px; }</style>
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <aside class="demo-bar" aria-label="About this demo">
+    <p><strong>Demo template.</strong> Ember &amp; Oak is a fictional business.</p>
+    <p><a href="../../templates.html#our-templates">All templates</a><a href="../../contact.html?service=template&amp;package=Restaurant%20Template">Get this template</a></p>
+  </aside>
+  <header class="site-header">
+    <div class="wrap site-header__in">
+      <a class="logo" href="#top" aria-label="Ember &amp; Oak, back to top">Ember <span>&amp; Oak</span></a>
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu"><span class="menu-btn__label">Menu</span><i aria-hidden="true"></i></button>
+      <nav id="menu" class="menu" aria-label="Main">
+        <ul>
+          <li><a href="#menu-list">Menu</a></li>
+          <li><a href="#about">Our kitchen</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#visit">Hours &amp; contact</a></li>
+        </ul>
+        <a class="button" href="#reserve">Request a table</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero">
+      <img class="cover" src="images/hero.jpg" alt="Dining room with wooden chairs, warm wall panels and tall windows" width="1600" height="1067" fetchpriority="high" />
+      <div class="wrap hero__text">
+        <h1>Dinner, cooked over the fire</h1>
+        <p>Seasonal plates, a short wine list and a room made for long evenings.</p>
+        <div class="actions"><a class="button" href="#reserve">Request a table</a><a class="button button--line" href="#menu-list">See the menu</a></div>
+      </div>
+    </section>
+    <section class="band paper" id="menu-list">
+      <div class="wrap">
+        <div class="menu-intro"><h2>The menu</h2><p>Our menu follows the season. Tell us about allergies when you book and we'll guide you through it.</p></div>
+        <div class="dishes">
+          <a class="shot rise" href="images/shared-plates.jpg" data-photo="Plates for the table"><img src="images/shared-plates.jpg" alt="Three plates of roast meat, salad and toast on a wooden table" loading="lazy" /></a>
+          <a class="shot rise" href="images/pasta.jpg" data-photo="Garden pasta"><img src="images/pasta.jpg" alt="Bow-tie pasta with tomatoes and salad leaves" loading="lazy" /></a>
+          <a class="shot rise" href="images/dessert.jpg" data-photo="Burnt caramel brownie"><img src="images/dessert.jpg" alt="Caramel being poured over ice cream and a brownie" loading="lazy" /></a>
+        </div>
+        <div class="courses">
+          <section class="course">
+            <h3>To start</h3>
+            <ul>
+              <li><p class="course__line"><strong>Fire-roasted beets</strong><span>$12</span></p><p>Whipped feta, walnut, dill</p></li>
+              <li><p class="course__line"><strong>Grilled sourdough</strong><span>$8</span></p><p>Smoked butter, sea salt</p></li>
+              <li><p class="course__line"><strong>Charred corn soup</strong><span>$11</span></p><p>Lime, chili oil</p></li>
+            </ul>
+          </section>
+          <section class="course">
+            <h3>From the fire</h3>
+            <ul>
+              <li><p class="course__line"><strong>Half chicken</strong><span>$26</span></p><p>Lemon, thyme, pan juices</p></li>
+              <li><p class="course__line"><strong>Sliced flank steak</strong><span>$32</span></p><p>Herb sauce, shaved radish</p></li>
+              <li><p class="course__line"><strong>Whole trout</strong><span>$29</span></p><p>Fennel, brown butter</p></li>
+            </ul>
+          </section>
+          <section class="course">
+            <h3>Pasta &amp; greens</h3>
+            <ul>
+              <li><p class="course__line"><strong>Garden pasta</strong><span>$19</span></p><p>Basil pesto, blistered tomato</p></li>
+              <li><p class="course__line"><strong>Mushroom rigatoni</strong><span>$21</span></p><p>Rosemary cream, parmesan</p></li>
+              <li><p class="course__line"><strong>Little gem salad</strong><span>$13</span></p><p>Buttermilk, toasted seeds</p></li>
+            </ul>
+          </section>
+          <section class="course">
+            <h3>To finish</h3>
+            <ul>
+              <li><p class="course__line"><strong>Burnt caramel brownie</strong><span>$11</span></p><p>Vanilla ice cream</p></li>
+              <li><p class="course__line"><strong>Olive oil cake</strong><span>$10</span></p><p>Roast plum, crème fraîche</p></li>
+              <li><p class="course__line"><strong>Cheese plate</strong><span>$16</span></p><p>Three cheeses, honey</p></li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+    <section class="band" id="about">
+      <div class="wrap kitchen">
+        <img class="rise" src="images/chef.jpg" alt="Chef finishing a dish under copper heat lamps" loading="lazy" width="1100" height="1693" />
+        <div>
+          <h2>One fire, one small kitchen</h2>
+          <p>Everything on our menu passes through the wood oven or over the grill at some point in the day. It is slower than a gas burner, and it is the reason the food tastes the way it does.</p>
+          <p>We buy in small amounts, change dishes when produce changes and keep the menu short enough to cook every plate with care.</p>
+        </div>
+      </div>
+    </section>
+    <section id="gallery" aria-labelledby="gallery-title">
+      <div class="wrap"><h2 id="gallery-title">In the room</h2></div>
+      <div class="room">
+        <a class="shot" href="images/dining-room.jpg" data-photo="The main room"><img src="images/dining-room.jpg" alt="Bright double-height dining room with an open bar" loading="lazy" /><span>The main room</span></a>
+        <a class="shot" href="images/dinner-service.jpg" data-photo="Evening service"><img src="images/dinner-service.jpg" alt="Plated starter and wine glasses on a dark table" loading="lazy" /><span>Evening service</span></a>
+        <a class="shot" href="images/terrace.jpg" data-photo="The terrace"><img src="images/terrace.jpg" alt="Covered terrace with tables overlooking the water" loading="lazy" /><span>The terrace</span></a>
+      </div>
+    </section>
+    <section class="band paper" id="services">
+      <div class="wrap">
+        <div class="menu-intro"><h2>Ways to join us</h2><p>Every table and event starts as a request. Nothing is booked until you hear from us.</p></div>
+        <ul class="services"><li><h3>Dining in</h3><p>Dinner from Tuesday to Saturday, and an earlier start on Sunday. Tell us if you would like the main room or the terrace.</p></li><li><h3>Group tables</h3><p>Plates to share down the middle of the table. Request up to eight seats online, or call us for nine or more.</p></li><li><h3>Private events</h3><p>Birthdays, team dinners and celebrations, by request. Call or email with your date and group size, and we'll tell you what is possible.</p></li></ul>
+        <div class="actions"><a class="button" href="#reserve">Request a table</a><a class="button button--line" href="tel:+15555550142">Call (555) 555-0142</a></div>
+      </div>
+    </section>
+    <section class="band" id="visit">
+      <div class="wrap visit">
+        <h2>Hours &amp; contact</h2>
+        <dl><div><dt>Monday</dt><dd>Closed</dd></div><div><dt>Tuesday to Thursday</dt><dd>5pm – 10pm</dd></div><div><dt>Friday &amp; Saturday</dt><dd>5pm – 11pm</dd></div><div><dt>Sunday</dt><dd>12pm – 8pm</dd></div></dl>
+        <address>
+          <p>123 Example Street<br />Your City, ST 00000</p>
+          <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Your+City" target="_blank" rel="noopener">Get directions (opens a new tab)</a></p>
+          <p><a href="tel:+15555550142">(555) 555-0142</a><br /><a href="mailto:hello@example.com">hello@example.com</a></p>
+          <p>Walk-ins are welcome when we have space.</p>
+        </address>
+      </div>
+    </section>
+    <section class="band reserve" id="reserve">
+      <div class="wrap reserve__in">
+        <div><h2>Request a table</h2><p>Send us your details and we'll reply to confirm. Your table is not booked until you hear from us. For groups of nine or more, please call.</p><p><a href="tel:+15555550142">Call (555) 555-0142</a></p></div>
+        <form class="form" data-form action="" method="POST">
+          <p class="form__demo">Demo form: you can try it, but nothing is sent.</p>
+          <p class="form__hint">Fields marked * are required.</p>
+          <div class="form__grid">
+            <div class="field">
+              <label for="f-name">Name *</label>
+              <input id="f-name" name="name" type="text" maxlength="200" autocomplete="name" required aria-describedby="e-name" data-error="Please enter your name." />
+              <p class="field__error" id="e-name"></p>
+            </div>
+            <div class="field">
+              <label for="f-phone">Phone *</label>
+              <input id="f-phone" name="phone" type="tel" maxlength="200" autocomplete="tel" required aria-describedby="e-phone" data-error="Please enter a phone number with at least 7 digits." />
+              <p class="field__error" id="e-phone"></p>
+            </div>
+            <div class="field field--wide">
+              <label for="f-email">Email *</label>
+              <input id="f-email" name="email" type="email" maxlength="200" autocomplete="email" required aria-describedby="e-email" data-error="Please enter an email like name@example.com." />
+              <p class="field__error" id="e-email"></p>
+            </div>
+            <div class="field">
+              <label for="f-date">Date *</label>
+              <input id="f-date" name="date" type="date" maxlength="200" required aria-describedby="e-date" data-error="Please choose today or a later date." />
+              <p class="field__error" id="e-date"></p>
+            </div>
+            <div class="field">
+              <label for="f-time">Time *</label>
+              <select id="f-time" name="time" required aria-describedby="e-time" data-error="Please choose a time.">
+                <option value="">Please choose</option>
+                <option>12:00pm (Sunday only)</option>
+                <option>2:00pm (Sunday only)</option>
+                <option>5:00pm</option>
+                <option>6:00pm</option>
+                <option>7:00pm</option>
+                <option>8:00pm</option>
+                <option>9:00pm</option>
+              </select>
+              <p class="field__error" id="e-time"></p>
+            </div>
+            <div class="field field--wide">
+              <label for="f-guests">Guests *</label>
+              <select id="f-guests" name="guests" required aria-describedby="e-guests" data-error="Please choose the number of guests.">
+                <option value="">Please choose</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+                <option>6</option>
+                <option>7</option>
+                <option>8</option>
+              </select>
+              <p class="field__error" id="e-guests"></p>
+            </div>
+            <div class="field field--wide">
+              <label for="f-notes">Allergies or requests</label>
+              <textarea id="f-notes" name="notes" rows="4" maxlength="3000" aria-describedby="e-notes" data-error=""></textarea>
+              <p class="field__error" id="e-notes"></p>
+            </div>
+          </div>
+          <div class="trap" aria-hidden="true"><label for="f-gotcha">Leave this empty</label><input id="f-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off" /></div>
+          <button type="submit" class="button">Send request</button>
+          <p class="form__status" role="status" tabindex="-1" data-success="Thank you. We have your request and will reply to confirm your table."></p>
+          <noscript><p class="form__hint">This form needs JavaScript. Please call or email us instead.</p></noscript>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap foot"><p>&copy; <span data-year>2026</span> Ember &amp; Oak</p><p>123 Example Street, Your City, ST 00000</p><p><a href="#top">Back to top</a></p></footer>
+  <dialog class="lightbox" aria-label="Photo viewer">
+    <button type="button" class="lightbox__btn lightbox__close" data-close>Close</button>
+    <figure><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" /><figcaption></figcaption></figure>
+    <button type="button" class="lightbox__btn lightbox__prev" data-prev>Previous</button>
+    <button type="button" class="lightbox__btn lightbox__next" data-next>Next</button>
+  </dialog>
+  <script src="../shared/template.js"></script>
+</body>
+</html>
