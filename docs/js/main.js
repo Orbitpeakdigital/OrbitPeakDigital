@@ -125,6 +125,17 @@
       });
     });
   });
+  /* ---- Before-and-after sliders ---------------------------------------- */
+  document.querySelectorAll("[data-ba]").forEach((frame) => {
+    const range = frame.querySelector(".ba__range");
+    const update = () => {
+      frame.style.setProperty("--v", range.value);
+      range.setAttribute("aria-valuetext", `${range.value}% before, ${100 - range.value}% after`);
+    };
+    range.addEventListener("input", update);
+    update(); // browsers can restore an earlier position on reload
+  });
+
   /* ---- Contact form (Formspree) --------------------------------------- */
   // The form posts to the Formspree endpoint in its action attribute. Until the
   // YOUR_FORM_ID placeholder is replaced, nothing is sent and the visitor is told so.
