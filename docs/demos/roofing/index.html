@@ -52,7 +52,7 @@
               <div class="actions"><a class="button" href="#inspection">Request an inspection</a><a class="button button--line" href="#signs">What to look for</a></div>
             </div>
           </div>
-          <img src="images/hero.jpg" alt="Roofer in a safety harness and rope walking along a dark shingle roof under a blue sky" fetchpriority="high" width="1400" height="934" />
+          <img src="images/hero.jpg" alt="Roofer in a safety harness and rope walking along a dark shingle roof under a blue sky" fetchpriority="high" width="1400" height="934" srcset="images/hero-800.webp 800w, images/hero.jpg 1400w" sizes="(max-width: 480px) 50vw, 100vw" />
         </div>
       </div>
     </section>
@@ -68,7 +68,7 @@
     <section class="band wrap signs" id="signs">
       <div class="signs__head"><h2>Signs your roof needs attention</h2><p>You can spot a lot from the yard or the sidewalk. Binoculars or a phone camera's zoom will help.</p></div>
       <figure class="signs__photo">
-        <div><img src="images/from-the-ground.jpg" alt="White two-story house with a brown shingle roof, brick chimney and front porch, seen from the yard" loading="lazy" width="1200" height="800" />
+        <div><img src="images/from-the-ground.jpg" alt="White two-story house with a brown shingle roof, brick chimney and front porch, seen from the yard" loading="lazy" width="1200" height="800" srcset="images/from-the-ground-800.webp 800w, images/from-the-ground.jpg 1200w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" />
           <span class="pin" style="left:15%;top:36%" aria-hidden="true">1</span>
           <span class="pin" style="left:34%;top:29%" aria-hidden="true">2</span>
           <span class="pin" style="left:71%;top:22%" aria-hidden="true">3</span>
@@ -110,7 +110,7 @@
       <div class="wrap">
         <div class="projects__head"><h2>Roofs worth a second look</h2><p>Sample photos to show the layout. They aren't jobs by Ridgeline Roofing.</p></div>
         <div class="projects__grid">
-          <figure><a class="shot" href="images/red-metal-roof.webp" data-photo="Red standing-seam metal (sample photo)"><img src="images/red-metal-roof.webp" alt="White wooden house with a bright red metal roof and two dormer windows" loading="lazy" width="1200" height="712" /></a><figcaption>Red standing-seam metal</figcaption></figure>
+          <figure><a class="shot" href="images/red-metal-roof.webp" data-photo="Red standing-seam metal (sample photo)"><img src="images/red-metal-roof.webp" alt="White wooden house with a bright red metal roof and two dormer windows" loading="lazy" width="1200" height="712" srcset="images/red-metal-roof-800.webp 800w, images/red-metal-roof.webp 1200w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" /></a><figcaption>Red standing-seam metal</figcaption></figure>
           <figure><a class="shot" href="images/brick-gable.webp" data-photo="Dark roof on red brick (sample photo)"><img src="images/brick-gable.webp" alt="Brick house with a dark roof and a wide central gable" loading="lazy" width="1000" height="667" /></a><figcaption>Dark roof on red brick</figcaption></figure>
           <figure><a class="shot" href="images/shingle-gables.webp" data-photo="Steep gray shingle gables (sample photo)"><img src="images/shingle-gables.webp" alt="New suburban homes with steep gray shingle roofs" loading="lazy" width="1000" height="667" /></a><figcaption>Steep gray shingle gables</figcaption></figure>
           <figure><a class="shot" href="images/gray-dormers.jpg" data-photo="Pale roof with twin dormers (sample photo)"><img src="images/gray-dormers.jpg" alt="Gray house with a pale roof, stone chimney and two front dormers" loading="lazy" width="1000" height="667" /></a><figcaption>Pale roof with twin dormers</figcaption></figure>
@@ -125,7 +125,7 @@
       </div>
       <div class="papers" id="credentials">
         <h3>License and insurance</h3>
-        <dl><div><dt>Roofing license</dt><dd>Your license number</dd></div><div><dt>Insurance</dt><dd>Your insurer and coverage</dd></div></dl>
+        <dl><div><dt>Roofing license</dt><dd>License 000000 (sample)</dd></div><div><dt>Insurance</dt><dd>Insurer name (sample)</dd></div></dl>
         <p>Placeholders. Replace each one with details you can prove, or remove it.</p>
       </div>
       <div class="areas" id="areas">
@@ -146,8 +146,8 @@
               <p>123 Example Street<br />Your City, ST 00000</p>
             </address>
           </div>
-        <form class="form" data-form action="" method="POST">
-          <p class="form__demo">Demo form: you can try it, but nothing is sent.</p>
+        <form class="form" data-form method="POST">
+          <p class="form__demo">Demo form: <span class="js-only">you can try it, but </span>nothing is sent.</p>
           <p class="form__hint">Fields marked * are required.</p>
           <div class="form__grid">
             <div class="field">
@@ -194,19 +194,27 @@
             </div>
           </div>
           <div class="trap" aria-hidden="true"><label for="f-gotcha">Leave this empty</label><input id="f-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off" /></div>
-          <button type="submit" class="button">Request an inspection</button>
+          <button type="submit" class="button" disabled>Request an inspection</button>
           <p class="form__status" role="status" tabindex="-1" data-success="Thank you. We have your request and will reply to agree on a day."></p>
-          <noscript><p class="form__hint">This form needs JavaScript. Please call or email us instead.</p></noscript>
+          <noscript><p class="form__hint">To try this form, turn on JavaScript.</p></noscript>
         </form>
         </div>
       </div>
     </section>
   </main>
-  <footer class="foot"><div class="wrap"><p>&copy; <span data-year>2026</span> Ridgeline Roofing</p><p><a href="#top">Back to top</a></p></div></footer>
+  <footer class="foot"><div class="wrap">
+    <div class="foot__info">
+      <p class="foot__name">Ridgeline Roofing</p>
+      <address>123 Example Street<br />Your City, ST 00000</address>
+      <p><a href="tel:+15555550171">(555) 555-0171</a><br /><a href="mailto:office@example.com">office@example.com</a></p>
+      <div><p>Monday to Friday, 8am – 5pm</p></div>
+    </div>
+    <p>&copy; <span data-year>2026</span> Ridgeline Roofing</p><p><a href="#top">Back to top</a></p></div></footer>
   <aside class="demo-end" aria-label="Order this template">
     <p class="demo-end__title">Like this design?</p>
     <p>We can set up the Roofing template with your logo, colors and content, <strong>from $39</strong> one-time. A working contact form is included from the Professional package ($69).</p>
     <p class="demo-end__links"><a class="demo-btn demo-btn--go" href="../../contact.html?service=template&amp;package=Roofing%20Template">Get this template</a><a class="demo-btn" href="../../templates.html#template-roofing"><span aria-hidden="true">&larr;</span> Back to all templates</a></p>
+    <a class="demo-btn demo-btn--go demo-float" href="../../contact.html?service=template&amp;package=Roofing%20Template">Get this template</a>
   </aside>
   <dialog class="lightbox" aria-label="Photo viewer">
     <button type="button" class="lightbox__btn lightbox__close" data-close>Close</button>

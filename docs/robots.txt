@@ -2,5 +2,4 @@
 User-agent: *
 Allow: /
 
-# DOMAIN: https://orbitpeakdigital.com must be registered and connected before publishing (see README)
 Sitemap: https://orbitpeakdigital.com/sitemap.xml

@@ -75,7 +75,8 @@
       return f.checkValidity();
     };
     const check = (f) => { const good = ok(f); f.setAttribute("aria-invalid", String(!good)); document.getElementById(f.getAttribute("aria-describedby")).textContent = good ? "" : f.dataset.error; return good; };
-    const say = (text, error) => { status.textContent = text; status.classList.toggle("is-error", !!error); };
+    const say = (text, error) => { status.replaceChildren(...[].concat(text)); status.classList.toggle("is-error", !!error); };
+    submit.disabled = false; // forms without an address start switched off, so nothing can be posted without this script
     fields.forEach((f) => {
       f.addEventListener("blur", () => { if (f.value) check(f); });
       f.addEventListener("input", () => { if (f.getAttribute("aria-invalid") === "true") check(f); });
@@ -86,7 +87,15 @@
       const bad = fields.filter((f) => !check(f));
       if (bad.length) { say("Please check the highlighted " + (bad.length === 1 ? "field." : "fields."), true); bad[0].focus(); return; }
       const url = form.getAttribute("action");
-      if (!url) { say($(".demo-bar") ? "Your details passed the form checks. This is a demo, so nothing was sent." : "This form is not connected yet, so nothing was sent. Please call or email instead."); status.focus(); return; }
+      if (!url) {
+        const order = $(".demo-bar .demo-btn--go");
+        if (order) {
+          const link = document.createElement("a");
+          link.href = order.getAttribute("href"); link.textContent = "get this template";
+          say(["This is a demo, so nothing was sent, but if you like the design, you can ", link, "."]);
+        } else say("This form is not connected yet, so nothing was sent. Please call or email instead.");
+        status.focus(); return;
+      }
       if (form.elements._gotcha.value) return;
       submit.disabled = true; say("Sending…");
       try {
@@ -97,6 +106,26 @@
       finally { submit.disabled = false; }
     });
   });
+
+  /* Demo only: the "Get this template" button on phones. It gives way to anything it would repeat or cover. */
+  const float = $(".demo-float");
+  if (float) {
+    const phone = matchMedia("(max-width: 640px)"), rivals = $$(".demo-bar, .demo-end, [data-form] [type=submit]");
+    const onScreen = (r) => r.bottom > 0 && r.top < innerHeight;
+    const near = (a, b) => a.bottom > b.top - 10 && a.top < b.bottom + 10 && a.right > b.left - 10 && a.left < b.right + 10;
+    let waiting = false;
+    const update = () => {
+      waiting = false;
+      const el = document.activeElement, spot = el.getBoundingClientRect();
+      const busy = (el.matches("form *") && onScreen(spot)) || (!el.matches("body, main") && el !== float && near(spot, float.getBoundingClientRect()));
+      float.classList.toggle("is-on", phone.matches && scrollY > innerHeight && !busy && !$(".menu.is-open, .lightbox[open]") && !rivals.some((r) => onScreen(r.getBoundingClientRect())));
+    };
+    const queue = () => { if (!waiting) { waiting = true; requestAnimationFrame(update); } };
+    ["scroll", "resize"].forEach((t) => addEventListener(t, queue, { passive: true }));
+    ["click", "keyup", "focusin", "focusout"].forEach((t) => document.addEventListener(t, queue));
+    document.addEventListener("close", queue, true);
+    queue();
+  }
 
   $$("[data-year]").forEach((el) => { el.textContent = new Date().getFullYear(); });
 })();

@@ -4,11 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Website Pricing &amp; Packages | OrbitPeak Digital</title>
-  <meta name="description" content="Introductory pricing: website templates $39 to $99, custom websites $499 to $1,199 and maintenance plans $49 to $99 per month. See what each package includes." />
+  <meta name="description" content="Introductory prices: website templates $39 to $99, custom websites $499 to $1,199 and maintenance $49 to $99 a month. See what each package includes." />
   <link rel="canonical" href="https://orbitpeakdigital.com/pricing.html" />
   <meta property="og:url" content="https://orbitpeakdigital.com/pricing.html" />
   <meta property="og:title" content="Website Pricing &amp; Packages | OrbitPeak Digital" />
-  <meta property="og:description" content="Introductory pricing: website templates $39 to $99, custom websites $499 to $1,199 and maintenance plans $49 to $99 per month. See what each package includes." />
+  <meta property="og:description" content="Introductory prices: website templates $39 to $99, custom websites $499 to $1,199 and maintenance $49 to $99 a month. See what each package includes." />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; object-src 'none'; base-uri 'self'" />
   <meta name="theme-color" content="#050608" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="OrbitPeak Digital" />
@@ -18,7 +20,7 @@
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="OrbitPeak Digital logo with the tagline Websites That Move Businesses Forward on a dark background with electric blue accents" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232f7bff'/%3E%3Cpath d='M5 19c4 0 4-7 8-7s4 7 8 7 4-7 6-7' fill='none' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
   <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="css/styles.css" />
@@ -55,10 +57,12 @@
           <li><a href="faq.html">FAQ</a></li>
           <li><a href="contact.html">Contact</a></li>
           <li class="nav__mobile-cta"><a href="contact.html">Get a Free Quote</a></li>
+          <li class="nav__mobile-call"><a href="tel:+17632766008">Call (763) 276-6008 <span>Mon&ndash;Fri, 4pm&ndash;11pm</span></a></li>
         </ul>
       </nav>
       <div class="nav__cta">
         <a href="contact.html" class="btn btn--primary btn--sm">Get a Free Quote</a>
+        <a href="tel:+17632766008" class="nav__call" aria-label="Call (763) 276-6008"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></a>
         <button type="button" class="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
       </div>
     </div>
@@ -70,15 +74,20 @@
       <div class="container">
         <nav class="breadcrumb reveal" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Pricing</span></nav>
         <span class="eyebrow reveal" style="display:flex;justify-content:center">Introductory Pricing</span>
-        <h1 class="reveal">Simple, transparent <span class="text-gradient">packages.</span></h1>
+        <h1 class="reveal">Website prices, <span class="text-gradient">published up front.</span></h1>
         <p class="reveal">Introductory prices for website templates, custom websites and monthly maintenance. See what each package includes, what it doesn't, and what else you may need to pay for.</p>
-        <nav class="price-jump reveal" aria-label="Pricing categories">
-          <a href="#templates" class="chip">Website Templates</a>
-          <a href="#custom" class="chip">Custom Websites</a>
-          <a href="#maintenance" class="chip">Maintenance Plans</a>
-          <a href="#timeline" class="chip">Delivery Times</a>
-          <a href="#extra-costs" class="chip">Additional Costs</a>
-        </nav>
+      </div>
+    </section>
+
+    <section class="section picks-section" aria-labelledby="picks-title">
+      <div class="container">
+        <h2 id="picks-title">Which one is right for you?</h2>
+        <ul class="picks">
+          <li class="pick"><h3><a href="#templates">Happy with a ready-made design?</a></h3><p>Choose a template, from $39 to $99, and we'll add your logo, colors, text and photos to a layout that's already built.</p></li>
+          <li class="pick"><h3><a href="#custom">Want a website made just for you?</a></h3><p>Custom starts at $499, well above our $99 top template, because we design and code it from scratch instead of adding your details to a finished layout.</p></li>
+          <li class="pick"><h3><a href="contact.html?service=not-sure">Not sure yet?</a></h3><p>Tell us what your business does and what you need, and we'll recommend the package that fits your goals and budget.</p></li>
+        </ul>
+        <p class="picks-links"><a href="#maintenance" class="text-link">Maintenance plans</a><a href="#extra-costs" class="text-link">Additional costs</a><a href="#timeline" class="text-link">Delivery times</a></p>
       </div>
     </section>
 
@@ -89,7 +98,7 @@
           <h2 class="reveal" id="templates-title">Website Templates</h2>
           <p class="reveal">A ready-made design from our <a href="templates.html" class="text-link">template gallery</a>, set up with your logo, colors and content. Best when you want a professional site quickly and on a small budget.</p>
         </div>
-        <div class="grid grid--3">
+        <div class="grid grid--3 grid--prices">
           <article class="card price-card reveal">
             <h3>Starter</h3>
             <p>A single-page website for getting online fast.</p>
@@ -97,7 +106,6 @@
             <dl class="key-facts">
               <div><dt>Pages</dt><dd>1</dd></div>
               <div><dt>Changes</dt><dd>1 round</dd></div>
-              <div><dt>Delivery</dt><dd>Date agreed before you pay</dd></div>
             </dl>
             <ul>
               <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>One template from our gallery</li>
@@ -107,26 +115,25 @@
               <li class="is-not"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 12h12"/></svg>No working contact form</li>
             </ul>
             <a href="contact.html?service=template&amp;package=Template%20Starter%20(%2439)" class="btn btn--ghost">Get the Starter Package<span class="sr-only">: website template</span></a>
-            <p class="price-card__next">Opens a short form. No payment yet.</p>
           </article>
 
-          <article class="card price-card price-card--featured reveal" style="--delay:.1s">
-            <span class="price-card__badge tag">Recommended</span>
-            <h3>Professional</h3>
-            <p>A multi-page template site for an established small business.</p>
-            <div class="price">$69 <small>one-time</small></div>
-            <dl class="key-facts">
-              <div><dt>Pages</dt><dd>Up to 5</dd></div>
-              <div><dt>Changes</dt><dd>2 rounds</dd></div>
-              <div><dt>Delivery</dt><dd>Date agreed before you pay</dd></div>
-            </dl>
-            <ul>
-              <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Everything in Starter</li>
-              <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Contact form set up for your own Formspree account</li>
-              <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Page titles and meta descriptions</li>
-            </ul>
-            <a href="contact.html?service=template&amp;package=Template%20Professional%20(%2469)" class="btn btn--primary">Get the Professional Package<span class="sr-only">: website template</span></a>
-            <p class="price-card__next">Opens a short form. No payment yet.</p>
+          <article class="card price-card price-card--featured price-card--raised reveal" style="--delay:.1s">
+            <p class="price-card__why"><span class="tag">Recommended</span> The lowest-priced template package with a working contact form.</p>
+            <div class="price-card__main">
+              <h3>Professional</h3>
+              <p>A multi-page template site for an established small business.</p>
+              <div class="price">$69 <small>one-time</small></div>
+              <dl class="key-facts">
+                <div><dt>Pages</dt><dd>Up to 5</dd></div>
+                <div><dt>Changes</dt><dd>2 rounds</dd></div>
+              </dl>
+              <ul>
+                <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Everything in Starter</li>
+                <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Contact form set up for your own Formspree account</li>
+                <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Page titles and meta descriptions</li>
+              </ul>
+              <a href="contact.html?service=template&amp;package=Template%20Professional%20(%2469)" class="btn btn--primary">Get the Professional Package<span class="sr-only">: website template</span></a>
+            </div>
           </article>
 
           <article class="card price-card reveal" style="--delay:.2s">
@@ -136,7 +143,6 @@
             <dl class="key-facts">
               <div><dt>Pages</dt><dd>Up to 8</dd></div>
               <div><dt>Changes</dt><dd>3 rounds</dd></div>
-              <div><dt>Delivery</dt><dd>Date agreed before you pay</dd></div>
             </dl>
             <ul>
               <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Everything in Professional</li>
@@ -145,30 +151,31 @@
               <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Written instructions for uploading to your host</li>
             </ul>
             <a href="contact.html?service=template&amp;package=Template%20Premium%20(%2499)" class="btn btn--ghost">Get the Premium Package<span class="sr-only">: website template</span></a>
-            <p class="price-card__next">Opens a short form. No payment yet.</p>
           </article>
         </div>
+        <p class="price-note">Each button opens a short form. No payment yet.</p>
         <p class="send-line"><strong>What you send us:</strong> your logo, colors, photos, services, prices, hours, service area and contact info. <a href="template-customization.html#what-to-send" class="text-link">See the full checklist</a></p>
-        <h3 class="compare-title" id="templates-compare">Compare template packages</h3>
-        <table class="compare compare--packages" role="table" aria-labelledby="templates-compare">
-          <thead role="rowgroup">
-            <tr role="row"><th scope="col" role="columnheader">Details</th><th scope="col" role="columnheader">Starter <span>$39</span></th><th scope="col" role="columnheader">Professional <span>$69</span></th><th scope="col" role="columnheader">Premium <span>$99</span></th></tr>
-          </thead>
-          <tbody role="rowgroup">
-              <tr role="row"><th scope="row" role="rowheader">What you receive</th><td role="cell" colspan="3">Website files ready to upload to your web host, and a license to use the template for one website</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Pages</th><td role="cell">1</td><td role="cell">Up to 5</td><td role="cell">Up to 8</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Customization</th><td role="cell">Your logo, brand colors, text and images</td><td role="cell">Same as Starter</td><td role="cell">Same as Starter, plus font choice and section order</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Rounds of small changes</th><td role="cell">1</td><td role="cell">2</td><td role="cell">3</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Mobile-responsive</th><td role="cell">Yes</td><td role="cell">Yes</td><td role="cell">Yes</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Working contact form</th><td role="cell" class="is-no">No</td><td role="cell">Yes, for your own Formspree account</td><td role="cell">Yes, for your own Formspree account</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Page titles and meta descriptions</th><td role="cell" class="is-no">No</td><td role="cell">Yes</td><td role="cell">Yes</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">sitemap.xml and robots.txt files</th><td role="cell" class="is-no">No</td><td role="cell" class="is-no">No</td><td role="cell">Yes</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Written upload instructions</th><td role="cell" class="is-no">No</td><td role="cell" class="is-no">No</td><td role="cell">Yes</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Delivery</th><td role="cell" colspan="3">We agree on the date before you pay. We set up each template by hand, so it is not an instant download.</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Not included</th><td role="cell" colspan="3">New layouts or features beyond the template (these need a custom website), domain, hosting and copywriting</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Additional costs</th><td role="cell" colspan="3">Your domain and hosting, plus anything optional you choose. <a href="#extra-costs" class="text-link">See additional costs</a></td></tr>
-          </tbody>
-        </table>
+        <p class="send-line"><strong>Not included:</strong> new layouts or features beyond the template, domain, hosting and copywriting (writing your website text). We agree on the delivery date before you pay. <a href="#extra-costs" class="text-link">See additional costs</a></p>
+        <details class="compare-fold" open>
+          <summary><h3 id="templates-compare">Compare template packages</h3></summary>
+          <table class="compare compare--packages" role="table" aria-labelledby="templates-compare">
+            <thead role="rowgroup">
+              <tr role="row"><th scope="col" role="columnheader">Details</th><th scope="col" role="columnheader">Starter <span>$39</span></th><th scope="col" role="columnheader">Professional <span>$69</span></th><th scope="col" role="columnheader">Premium <span>$99</span></th></tr>
+            </thead>
+            <tbody role="rowgroup">
+                <tr role="row"><th scope="row" role="rowheader">In every package</th><td role="cell" colspan="3">Mobile-responsive layout</td></tr>
+                <tr role="row"><th scope="row" role="rowheader">What you receive</th><td role="cell" colspan="3">Website files ready to upload to your web host, and a license to use the template for one website</td></tr>
+                <tr role="row"><th scope="row" role="rowheader">Pages</th><td role="cell">1</td><td role="cell">Up to 5</td><td role="cell">Up to 8</td></tr>
+                <tr role="row"><th scope="row" role="rowheader">Customization</th><td role="cell">Your logo, brand colors, text and images</td><td role="cell">Same as Starter</td><td role="cell">Same as Starter, plus font choice and section order</td></tr>
+                <tr role="row"><th scope="row" role="rowheader">Rounds of small changes</th><td role="cell">1</td><td role="cell">2</td><td role="cell">3</td></tr>
+                <tr role="row"><th scope="row" role="rowheader">Working contact form</th><td role="cell" class="is-no">No</td><td role="cell">Yes, for your own Formspree account</td><td role="cell">Yes, for your own Formspree account</td></tr>
+                <tr role="row"><th scope="row" role="rowheader">Page titles and meta descriptions</th><td role="cell" class="is-no">No</td><td role="cell">Yes</td><td role="cell">Yes</td></tr>
+                <tr role="row"><th scope="row" role="rowheader">sitemap.xml and robots.txt files</th><td role="cell" class="is-no">No</td><td role="cell" class="is-no">No</td><td role="cell">Yes</td></tr>
+                <tr role="row"><th scope="row" role="rowheader">Written upload instructions</th><td role="cell" class="is-no">No</td><td role="cell" class="is-no">No</td><td role="cell">Yes</td></tr>
+                <tr role="row"><th scope="row" role="rowheader">Delivery</th><td role="cell" colspan="3">We agree on the date before you pay. We set up each template by hand, so it is not an instant download.</td></tr>
+            </tbody>
+          </table>
+        </details>
         <p class="notice">A round is one set of combined feedback that we apply together. Extra rounds are quoted before we do them. New to Formspree? <a href="#contact-form-setup">How contact form setup works</a></p>
       </div>
     </section>
@@ -178,9 +185,9 @@
         <div class="section-head section-head--center">
           <span class="eyebrow reveal">One-time price</span>
           <h2 class="reveal" id="custom-title">Custom Website Development</h2>
-          <p class="reveal">A website designed and hand-coded from scratch around your brand and goals. You approve a design mockup before we start building.</p>
+          <p class="reveal">A website <a href="custom-web-design.html" class="text-link">designed and hand-coded from scratch</a> around your brand and goals. You approve a design mockup before we start building.</p>
         </div>
-        <div class="grid grid--3">
+        <div class="grid grid--3 grid--prices">
           <article class="card price-card reveal">
             <h3>Starter</h3>
             <p>A custom-designed site for a new or small business.</p>
@@ -199,28 +206,28 @@
               <li class="is-not"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 12h12"/></svg>No bug-fix period after launch</li>
             </ul>
             <a href="contact.html?service=custom-design&amp;package=Custom%20Starter%20(%24499)" class="btn btn--ghost">Get the Starter Package<span class="sr-only">: custom website</span></a>
-            <p class="price-card__next">Opens a short form. No payment yet.</p>
           </article>
 
-          <article class="card price-card price-card--featured reveal" style="--delay:.1s">
-            <span class="price-card__badge tag">Recommended</span>
-            <h3>Business</h3>
-            <p>More pages and polish for a growing business.</p>
-            <div class="price">$799 <small>one-time</small></div>
-            <dl class="key-facts">
-              <div><dt>Pages</dt><dd>Up to 6</dd></div>
-              <div><dt>Revisions</dt><dd>3 rounds</dd></div>
-              <div><dt>Delivery</dt><dd>About 3 to 10 days</dd></div>
-            </dl>
-            <ul>
-              <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Everything in Starter</li>
-              <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Unique layouts for each type of page</li>
-              <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Scroll and hover animations</li>
-              <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Accessibility checks: contrast, headings, keyboard use</li>
-              <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>14 days of bug fixes after launch</li>
-            </ul>
-            <a href="contact.html?service=custom-design&amp;package=Custom%20Business%20(%24799)" class="btn btn--primary">Get the Business Package<span class="sr-only">: custom website</span></a>
-            <p class="price-card__next">Opens a short form. No payment yet.</p>
+          <article class="card price-card price-card--featured price-card--raised reveal" style="--delay:.1s">
+            <p class="price-card__why"><span class="tag">Recommended</span> The lowest-priced custom package with bug fixes after launch: 14 days.</p>
+            <div class="price-card__main">
+              <h3>Business</h3>
+              <p>More pages and polish for a growing business.</p>
+              <div class="price">$799 <small>one-time</small></div>
+              <dl class="key-facts">
+                <div><dt>Pages</dt><dd>Up to 6</dd></div>
+                <div><dt>Revisions</dt><dd>3 rounds</dd></div>
+                <div><dt>Delivery</dt><dd>About 3 to 10 days</dd></div>
+              </dl>
+              <ul>
+                <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Everything in Starter</li>
+                <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Unique layouts for each type of page</li>
+                <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Scroll and hover animations</li>
+                <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Accessibility checks: contrast, headings, keyboard use</li>
+                <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>14 days of bug fixes after launch</li>
+              </ul>
+              <a href="contact.html?service=custom-design&amp;package=Custom%20Business%20(%24799)" class="btn btn--primary">Get the Business Package<span class="sr-only">: custom website</span></a>
+            </div>
           </article>
 
           <article class="card price-card reveal" style="--delay:.2s">
@@ -240,32 +247,30 @@
               <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>30 days of bug fixes after launch</li>
             </ul>
             <a href="contact.html?service=custom-design&amp;package=Custom%20Premium%20(%241%2C199)" class="btn btn--ghost">Get the Premium Package<span class="sr-only">: custom website</span></a>
-            <p class="price-card__next">Opens a short form. No payment yet.</p>
           </article>
         </div>
-        <h3 class="compare-title" id="custom-compare">Compare custom packages</h3>
-        <table class="compare compare--packages" role="table" aria-labelledby="custom-compare">
-          <thead role="rowgroup">
-            <tr role="row"><th scope="col" role="columnheader">Details</th><th scope="col" role="columnheader">Starter <span>$499</span></th><th scope="col" role="columnheader">Business <span>$799</span></th><th scope="col" role="columnheader">Premium <span>$1,199</span></th></tr>
-          </thead>
-          <tbody role="rowgroup">
-              <tr role="row"><th scope="row" role="rowheader">What you receive</th><td role="cell" colspan="3">Your finished website files. Once you have paid in full, they are yours to host and change. <a href="terms.html" class="text-link">Our terms</a> list what we keep, such as reusable code.</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Pages</th><td role="cell">Up to 3</td><td role="cell">Up to 6</td><td role="cell">Up to 10</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Design</th><td role="cell">Custom design based on your brand</td><td role="cell">Same as Starter, plus a unique layout for each type of page</td><td role="cell">Same as Business, plus portfolio, gallery or service-listing sections</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Mockup to approve before we build</th><td role="cell">Yes</td><td role="cell">Yes</td><td role="cell">Yes</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Animations</th><td role="cell" class="is-no">No</td><td role="cell">Scroll and hover</td><td role="cell">Advanced, plus interactive elements</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Revision rounds</th><td role="cell">2</td><td role="cell">3</td><td role="cell">4</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Mobile-responsive</th><td role="cell">Yes</td><td role="cell">Yes</td><td role="cell">Yes</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Working contact form</th><td role="cell">Yes, for your own Formspree account</td><td role="cell">Yes, for your own Formspree account</td><td role="cell">Yes, for your own Formspree account</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">SEO basics: titles, descriptions, sitemap</th><td role="cell">Yes</td><td role="cell">Yes</td><td role="cell">Yes</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Accessibility checks: contrast, headings, keyboard use</th><td role="cell" class="is-no">No</td><td role="cell">Yes</td><td role="cell">Yes</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Estimated delivery</th><td role="cell">About 3 to 10 days, usually toward the shorter end</td><td role="cell">About 3 to 10 days</td><td role="cell">About 3 to 10 days, usually toward the longer end</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Help going live on your hosting</th><td role="cell" class="is-no">No</td><td role="cell" class="is-no">No</td><td role="cell">Yes</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Bug fixes after launch</th><td role="cell" class="is-no">No</td><td role="cell">14 days</td><td role="cell">30 days</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Not included</th><td role="cell" colspan="3">Online checkout, booking systems, logins and other web applications (quoted separately), domain, hosting and copywriting</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Additional costs</th><td role="cell" colspan="3">Your domain and hosting, plus anything optional you choose. <a href="#extra-costs" class="text-link">See additional costs</a></td></tr>
-          </tbody>
-        </table>
+        <p class="price-note">Each button opens a short form. No payment yet.</p>
+        <p class="send-line"><strong>Not included:</strong> online checkout, booking systems, logins and other web applications (quoted separately), or domain, hosting and copywriting (writing your website text). <a href="#extra-costs" class="text-link">See additional costs</a></p>
+        <details class="compare-fold" open>
+          <summary><h3 id="custom-compare">Compare custom packages</h3></summary>
+          <table class="compare compare--packages" role="table" aria-labelledby="custom-compare">
+            <thead role="rowgroup">
+              <tr role="row"><th scope="col" role="columnheader">Details</th><th scope="col" role="columnheader">Starter <span>$499</span></th><th scope="col" role="columnheader">Business <span>$799</span></th><th scope="col" role="columnheader">Premium <span>$1,199</span></th></tr>
+            </thead>
+            <tbody role="rowgroup">
+                <tr role="row"><th scope="row" role="rowheader">In every package</th><td role="cell" colspan="3">A design mockup to approve before we build, a mobile-responsive website, a contact form for your own Formspree account, and SEO basics: titles, descriptions, sitemap</td></tr>
+                <tr role="row"><th scope="row" role="rowheader">What you receive</th><td role="cell" colspan="3">Your finished website files. Once you have paid in full, they are yours to host and change. <a href="terms.html" class="text-link">Our terms</a> list what we keep, such as reusable code.</td></tr>
+                <tr role="row"><th scope="row" role="rowheader">Pages</th><td role="cell">Up to 3</td><td role="cell">Up to 6</td><td role="cell">Up to 10</td></tr>
+                <tr role="row"><th scope="row" role="rowheader">Design</th><td role="cell">Custom design based on your brand</td><td role="cell">Same as Starter, plus a unique layout for each type of page</td><td role="cell">Same as Business, plus portfolio, gallery or service-listing sections</td></tr>
+                <tr role="row"><th scope="row" role="rowheader">Animations</th><td role="cell" class="is-no">No</td><td role="cell">Scroll and hover</td><td role="cell">Advanced, plus interactive elements</td></tr>
+                <tr role="row"><th scope="row" role="rowheader">Revision rounds</th><td role="cell">2</td><td role="cell">3</td><td role="cell">4</td></tr>
+                <tr role="row"><th scope="row" role="rowheader">Accessibility checks: contrast, headings, keyboard use</th><td role="cell" class="is-no">No</td><td role="cell">Yes</td><td role="cell">Yes</td></tr>
+                <tr role="row"><th scope="row" role="rowheader">Estimated delivery</th><td role="cell">About 3 to 10 days, usually toward the shorter end</td><td role="cell">About 3 to 10 days</td><td role="cell">About 3 to 10 days, usually toward the longer end</td></tr>
+                <tr role="row"><th scope="row" role="rowheader">Help going live on your hosting</th><td role="cell" class="is-no">No</td><td role="cell" class="is-no">No</td><td role="cell">Yes</td></tr>
+                <tr role="row"><th scope="row" role="rowheader">Bug fixes after launch</th><td role="cell" class="is-no">No</td><td role="cell">14 days</td><td role="cell">30 days</td></tr>
+            </tbody>
+          </table>
+        </details>
         <p class="notice">A round is one set of combined feedback that we apply together. Extra rounds are quoted before we do them. Delivery times are estimates, not guarantees. <a href="#timeline">See each step</a>. New to Formspree? <a href="#contact-form-setup">How contact form setup works</a></p>
       </div>
     </section>
@@ -277,7 +282,7 @@
           <h2 class="reveal" id="maintenance-title">Monthly Maintenance</h2>
           <p class="reveal">Keep your website accurate and working after launch, without having to touch the code yourself.</p>
         </div>
-        <div class="grid grid--3">
+        <div class="grid grid--3 grid--prices">
           <article class="card price-card reveal">
             <h3>Basic</h3>
             <p>Essential upkeep for a site that rarely changes.</p>
@@ -285,7 +290,6 @@
             <dl class="key-facts">
               <div><dt>Updates</dt><dd>Up to 30 minutes a month</dd></div>
               <div><dt>Email reply</dt><dd>Within 2 business days</dd></div>
-              <div><dt>To cancel</dt><dd>30 days' written notice</dd></div>
             </dl>
             <ul>
               <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Monthly check of pages, links and contact form</li>
@@ -293,25 +297,24 @@
               <li class="is-not"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 12h12"/></svg>Fixes for problems found in checks not included</li>
             </ul>
             <a href="contact.html?service=care&amp;package=Maintenance%20Basic%20(%2449%2Fmonth)" class="btn btn--ghost">Get the Basic Plan<span class="sr-only">: maintenance</span></a>
-            <p class="price-card__next">Opens a short form. No payment yet.</p>
           </article>
 
-          <article class="card price-card price-card--featured reveal" style="--delay:.1s">
-            <span class="price-card__badge tag">Recommended</span>
-            <h3>Standard</h3>
-            <p>Regular updates for an active small business.</p>
-            <div class="price">$79 <small>/month</small></div>
-            <dl class="key-facts">
-              <div><dt>Updates</dt><dd>Up to 90 minutes a month</dd></div>
-              <div><dt>Email reply</dt><dd>Within 1 business day</dd></div>
-              <div><dt>To cancel</dt><dd>30 days' written notice</dd></div>
-            </dl>
-            <ul>
-              <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Everything in Basic</li>
-              <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Fixes for broken links or layout issues found in checks</li>
-            </ul>
-            <a href="contact.html?service=care&amp;package=Maintenance%20Standard%20(%2479%2Fmonth)" class="btn btn--primary">Get the Standard Plan<span class="sr-only">: maintenance</span></a>
-            <p class="price-card__next">Opens a short form. No payment yet.</p>
+          <article class="card price-card price-card--featured price-card--raised reveal" style="--delay:.1s">
+            <p class="price-card__why"><span class="tag">Recommended</span> The lowest-priced plan that fixes broken links and layout issues we find.</p>
+            <div class="price-card__main">
+              <h3>Standard</h3>
+              <p>Regular updates for an active small business.</p>
+              <div class="price">$79 <small>/month</small></div>
+              <dl class="key-facts">
+                <div><dt>Updates</dt><dd>Up to 90 minutes a month</dd></div>
+                <div><dt>Email reply</dt><dd>Within 1 business day</dd></div>
+              </dl>
+              <ul>
+                <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Everything in Basic</li>
+                <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Fixes for broken links or layout issues found in checks</li>
+              </ul>
+              <a href="contact.html?service=care&amp;package=Maintenance%20Standard%20(%2479%2Fmonth)" class="btn btn--primary">Get the Standard Plan<span class="sr-only">: maintenance</span></a>
+            </div>
           </article>
 
           <article class="card price-card reveal" style="--delay:.2s">
@@ -321,7 +324,6 @@
             <dl class="key-facts">
               <div><dt>Updates</dt><dd>Up to 3 hours a month</dd></div>
               <div><dt>Email reply</dt><dd>Within 1 business day</dd></div>
-              <div><dt>To cancel</dt><dd>30 days' written notice</dd></div>
             </dl>
             <ul>
               <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Everything in Standard</li>
@@ -329,29 +331,83 @@
               <li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Your update requests scheduled first</li>
             </ul>
             <a href="contact.html?service=care&amp;package=Maintenance%20Premium%20(%2499%2Fmonth)" class="btn btn--ghost">Get the Premium Plan<span class="sr-only">: maintenance</span></a>
-            <p class="price-card__next">Opens a short form. No payment yet.</p>
           </article>
         </div>
-        <h3 class="compare-title" id="maintenance-compare">Compare maintenance plans</h3>
-        <table class="compare compare--packages" role="table" aria-labelledby="maintenance-compare">
+        <p class="price-note">Each button opens a short form. No payment yet.</p>
+        <p class="send-line"><strong>Not included:</strong> new pages or features (quoted separately), hosting, domain renewals and copywriting (writing your website text). Cancel any time with 30 days' written notice. <a href="#extra-costs" class="text-link">See additional costs</a></p>
+        <details class="compare-fold" open>
+          <summary><h3 id="maintenance-compare">Compare maintenance plans</h3></summary>
+          <table class="compare compare--packages" role="table" aria-labelledby="maintenance-compare">
+            <thead role="rowgroup">
+              <tr role="row"><th scope="col" role="columnheader">Details</th><th scope="col" role="columnheader">Basic <span>$49/month</span></th><th scope="col" role="columnheader">Standard <span>$79/month</span></th><th scope="col" role="columnheader">Premium <span>$99/month</span></th></tr>
+            </thead>
+            <tbody role="rowgroup">
+                <tr role="row"><th scope="row" role="rowheader">In every plan</th><td role="cell" colspan="3">A monthly check of pages, links and contact form, and a monthly backup copy of your website files</td></tr>
+                <tr role="row"><th scope="row" role="rowheader">Update time each month</th><td role="cell">Up to 30 minutes of small content updates</td><td role="cell">Up to 90 minutes of content updates</td><td role="cell">Up to 3 hours of content updates</td></tr>
+                <tr role="row"><th scope="row" role="rowheader">Fixes for broken links or layout issues found in checks</th><td role="cell" class="is-no">No</td><td role="cell">Yes</td><td role="cell">Yes</td></tr>
+                <tr role="row"><th scope="row" role="rowheader">Email replies</th><td role="cell">Within 2 business days</td><td role="cell">Within 1 business day</td><td role="cell">Within 1 business day</td></tr>
+                <tr role="row"><th scope="row" role="rowheader">Update requests scheduled first</th><td role="cell" class="is-no">No</td><td role="cell" class="is-no">No</td><td role="cell">Yes</td></tr>
+                <tr role="row"><th scope="row" role="rowheader">Quarterly review of titles, descriptions and speed</th><td role="cell" class="is-no">No</td><td role="cell" class="is-no">No</td><td role="cell">Yes, with written suggestions</td></tr>
+                <tr role="row"><th scope="row" role="rowheader">Unused time</th><td role="cell" colspan="3">Does not carry over to the next month</td></tr>
+                <tr role="row"><th scope="row" role="rowheader">Canceling</th><td role="cell" colspan="3">Any time, with 30 days' written notice, such as an email. <a href="website-maintenance.html#cancel" class="text-link">See canceling and refunds</a></td></tr>
+            </tbody>
+          </table>
+        </details>
+        <p class="notice">Maintenance is ongoing, so it has no delivery date. Plans are measured in update time instead of pages or revision rounds.</p>
+      </div>
+    </section>
+
+    <section class="section section--alt commit" aria-labelledby="commit-title">
+      <div class="container process">
+        <div class="section-head">
+          <h2 id="commit-title">Before you commit: <span class="text-gradient">five things you can count on</span></h2>
+          <p><a href="terms.html" class="text-link">Read the terms</a></p>
+        </div>
+        <ul class="plain-list plain-list--yes commit-list">
+          <li>You get the price and what's included in writing before any work starts.</li>
+          <li>The price we confirm won't change unless the scope of work does.</li>
+          <li>For a website, you pay half before we start and half before we hand over the finished files.</li>
+          <li>Cancel a website project before we start work and we refund everything you've paid.</li>
+          <li>Your domain, hosting and contact form (Formspree) accounts belong to you.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section price-section" id="extra-costs" aria-labelledby="extra-costs-title">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <span class="eyebrow reveal">Not included in any package</span>
+          <h2 class="reveal" id="extra-costs-title">Additional costs to plan for</h2>
+          <p class="reveal">Every website needs a domain and hosting. The rest depends on what you choose. Other companies bill you directly, so you stay in control of your accounts.</p>
+        </div>
+        <table class="compare compare--packages compare--costs" role="table" aria-labelledby="extra-costs-title">
           <thead role="rowgroup">
-            <tr role="row"><th scope="col" role="columnheader">Details</th><th scope="col" role="columnheader">Basic <span>$49/month</span></th><th scope="col" role="columnheader">Standard <span>$79/month</span></th><th scope="col" role="columnheader">Premium <span>$99/month</span></th></tr>
+            <tr role="row"><th scope="col" role="columnheader">Cost</th><th scope="col" role="columnheader">Who you pay</th><th scope="col" role="columnheader">When it applies</th></tr>
           </thead>
           <tbody role="rowgroup">
-              <tr role="row"><th scope="row" role="rowheader">Update time each month</th><td role="cell">Up to 30 minutes of small content updates</td><td role="cell">Up to 90 minutes of content updates</td><td role="cell">Up to 3 hours of content updates</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Monthly check of pages, links and contact form</th><td role="cell">Yes</td><td role="cell">Yes</td><td role="cell">Yes</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Monthly backup copy of your website files</th><td role="cell">Yes</td><td role="cell">Yes</td><td role="cell">Yes</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Fixes for broken links or layout issues found in checks</th><td role="cell" class="is-no">No</td><td role="cell">Yes</td><td role="cell">Yes</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Email replies</th><td role="cell">Within 2 business days</td><td role="cell">Within 1 business day</td><td role="cell">Within 1 business day</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Update requests scheduled first</th><td role="cell" class="is-no">No</td><td role="cell" class="is-no">No</td><td role="cell">Yes</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Quarterly review of titles, descriptions and speed</th><td role="cell" class="is-no">No</td><td role="cell" class="is-no">No</td><td role="cell">Yes, with written suggestions</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Unused time</th><td role="cell" colspan="3">Does not carry over to the next month</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Canceling</th><td role="cell" colspan="3">Any time, with 30 days' written notice, such as an email. <a href="website-maintenance.html#cancel" class="text-link">See canceling and refunds</a></td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Not included</th><td role="cell" colspan="3">New pages or features (quoted separately), hosting, domain renewals and copywriting</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Additional costs</th><td role="cell" colspan="3">Your domain and hosting, billed by the provider. <a href="#extra-costs" class="text-link">See additional costs</a></td></tr>
+              <tr role="row"><th scope="row" role="rowheader">Domain name</th><td role="cell">Your domain registrar</td><td role="cell">When you register it, and each time it renews</td></tr>
+              <tr role="row"><th scope="row" role="rowheader">Web hosting</th><td role="cell">Your hosting provider</td><td role="cell">For as long as your website is online</td></tr>
+              <tr role="row"><th scope="row" role="rowheader">Third-party services, such as Formspree</th><td role="cell">The service</td><td role="cell">Only if you need one of their paid plans</td></tr>
+              <tr role="row"><th scope="row" role="rowheader">Paid fonts, stock photos or plugins</th><td role="cell">The seller</td><td role="cell">Only if you choose to use them</td></tr>
+              <tr role="row"><th scope="row" role="rowheader">Copywriting</th><td role="cell">A writer, if you hire one</td><td role="cell">Only if you don't want to write your own website text</td></tr>
+              <tr role="row"><th scope="row" role="rowheader">Extra pages, features or revisions</th><td role="cell">OrbitPeak Digital</td><td role="cell">Only if you ask for more than your package includes. We quote it before we do it.</td></tr>
+              <tr role="row"><th scope="row" role="rowheader">Online checkout, booking systems or logins</th><td role="cell">OrbitPeak Digital</td><td role="cell">Only if your website needs them. Quoted separately.</td></tr>
+              <tr role="row"><th scope="row" role="rowheader">Monthly maintenance</th><td role="cell">OrbitPeak Digital</td><td role="cell">Optional, <a href="#maintenance" class="text-link">from $49 per month</a></td></tr>
           </tbody>
         </table>
-        <p class="notice">Maintenance is ongoing, so it has no delivery date. Plans are measured in update time instead of pages or revision rounds.</p>
+        <p class="notice">Other companies set their own prices, so check with them before you sign up.</p>
+        <div class="faq faq--single">
+          <details id="contact-form-setup">
+            <summary>How contact form setup works</summary>
+            <div class="faq__body">
+              <p>Formspree is an outside service. When someone fills in the form on your website, Formspree receives the message and emails it to your business.</p>
+              <p><strong>Is setup included?</strong> Yes, with Template Professional, Template Premium and all three custom packages. Template Starter does not have a working contact form.</p>
+              <p><strong>You need your own Formspree account.</strong> It belongs to you, and we connect your website's form to it.</p>
+              <p><strong>Formspree may charge you.</strong> If you need one of its paid plans, you pay Formspree directly. That cost is not part of our price.</p>
+              <p>Plans and limits can change, so check <a href="https://formspree.io/plans" class="text-link" rel="noopener">Formspree's current plans</a> before you sign up.</p>
+            </div>
+          </details>
+        </div>
       </div>
     </section>
 
@@ -393,80 +449,52 @@
           </li>
         </ol>
         <p class="timeline__note reveal"><strong>These are estimates, not guarantees.</strong> We agree on your own timeline before any work starts.</p>
-        <dl class="policies timeline__facts">
-          <div class="reveal"><dt>What can add time</dt><dd>
-            <ul class="plain-list">
-              <li>Late text, photos or logo</li>
-              <li>Slow feedback or mockup approval</li>
-              <li>A larger or more complex project</li>
-            </ul></dd></div>
-          <div class="reveal"><dt>What we need from you</dt><dd>
-            <ul class="plain-list plain-list--yes">
-              <li>Your business details, text, logo and photos</li>
-              <li>The 50% deposit before we start</li>
-              <li>Approval of the mockup for custom websites</li>
-              <li>Your changes in one list</li>
-              <li>The final payment before handover</li>
-            </ul></dd></div>
-        </dl>
-
-        <div class="delivery reveal">
-          <div class="delivery__intro">
-            <h3>Choosing a template instead?</h3>
-            <p>The design is already finished, so there's less to do. We add your details and send you the completed website files.</p>
-            <p><strong>Is it an instant download?</strong> Not at the moment. No payments are taken on this website, and we set up every template for you by hand. We agree on your delivery date before you pay.</p>
-            <a href="templates.html#our-templates" class="btn btn--primary">Explore Website Templates</a>
-          </div>
-          <ol class="delivery__steps">
-            <li><strong>Pick your design.</strong> Choose a template and package, and tell us through the <a href="contact.html?service=template" class="text-link">inquiry form</a>.</li>
-            <li><strong>Send your details.</strong> We confirm the price and take a 50% deposit. You send your logo, text and photos from <a href="template-customization.html#what-to-send" class="text-link">this checklist</a>.</li>
-            <li><strong>Check your version.</strong> You review the finished site and ask for the small changes your package includes.</li>
-            <li><strong>Get your files.</strong> Once the balance is paid, we send you the complete website files.</li>
-            <li><strong>Put it online.</strong> Upload all the files to your web host, keeping the folders as they are. Then open your domain on your phone to check it. Written upload instructions come with the Template Premium package.</li>
-          </ol>
+        <div class="faq timeline__more reveal">
+          <details>
+            <summary>What can add time, and what we need from you</summary>
+            <div class="faq__body">
+              <dl class="policies">
+                <div><dt>What can add time</dt><dd>
+                  <ul class="plain-list">
+                    <li>Late text, photos or logo</li>
+                    <li>Slow feedback or mockup approval</li>
+                    <li>A larger or more complex project</li>
+                  </ul></dd></div>
+                <div><dt>What we need from you</dt><dd>
+                  <ul class="plain-list plain-list--yes">
+                    <li>Your business details, text, logo and photos</li>
+                    <li>The 50% deposit before we start</li>
+                    <li>Approval of the mockup for custom websites</li>
+                    <li>Your changes in one list</li>
+                    <li>The final payment before handover</li>
+                  </ul></dd></div>
+              </dl>
+            </div>
+          </details>
+          <details>
+            <summary>Choosing a template instead?</summary>
+            <div class="faq__body">
+              <div class="delivery">
+                <div class="delivery__intro">
+                  <p>The design is already finished, so there's less to do. We add your details and send you the completed website files.</p>
+                  <p><strong>Is it an instant download?</strong> Not at the moment. No payments are taken on this website, and we set up every template for you by hand. We agree on your delivery date before you pay.</p>
+                  <a href="templates.html#our-templates" class="btn btn--primary">Explore Website Templates</a>
+                </div>
+                <ol class="delivery__steps">
+                  <li><strong>Pick your design.</strong> Choose a template and package, and tell us through the <a href="contact.html?service=template" class="text-link">inquiry form</a>.</li>
+                  <li><strong>Send your details.</strong> We confirm the price and take a 50% deposit. You send your logo, text and photos from <a href="template-customization.html#what-to-send" class="text-link">this checklist</a>.</li>
+                  <li><strong>Check your version.</strong> You review the finished site and ask for the small changes your package includes.</li>
+                  <li><strong>Get your files.</strong> Once the balance is paid, we send you the complete website files.</li>
+                  <li><strong>Put it online.</strong> Upload all the files to your web host, keeping the folders as they are. Then open your domain on your phone to check it. Written upload instructions come with the Template Premium package.</li>
+                </ol>
+              </div>
+            </div>
+          </details>
         </div>
       </div>
     </section>
 
-    <section class="section price-section" id="extra-costs" aria-labelledby="extra-costs-title">
-      <div class="container">
-        <div class="section-head section-head--center">
-          <span class="eyebrow reveal">Not included in any package</span>
-          <h2 class="reveal" id="extra-costs-title">Additional costs to plan for</h2>
-          <p class="reveal">Every website needs a domain and hosting. The rest depends on what you choose. Other companies bill you directly, so you stay in control of your accounts.</p>
-        </div>
-        <table class="compare compare--packages compare--costs" role="table" aria-labelledby="extra-costs-title">
-          <thead role="rowgroup">
-            <tr role="row"><th scope="col" role="columnheader">Cost</th><th scope="col" role="columnheader">Who you pay</th><th scope="col" role="columnheader">When it applies</th></tr>
-          </thead>
-          <tbody role="rowgroup">
-              <tr role="row"><th scope="row" role="rowheader">Domain name</th><td role="cell">Your domain registrar</td><td role="cell">When you register it, and each time it renews</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Web hosting</th><td role="cell">Your hosting provider</td><td role="cell">For as long as your website is online</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Third-party services, such as Formspree</th><td role="cell">The service</td><td role="cell">Only if you need one of their paid plans</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Paid fonts, stock photos or plugins</th><td role="cell">The seller</td><td role="cell">Only if you choose to use them</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Copywriting</th><td role="cell">A writer, if you hire one</td><td role="cell">Only if you don't want to write your own website text</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Extra pages, features or revisions</th><td role="cell">OrbitPeak Digital</td><td role="cell">Only if you ask for more than your package includes. We quote it before we do it.</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Online checkout, booking systems or logins</th><td role="cell">OrbitPeak Digital</td><td role="cell">Only if your website needs them. Quoted separately.</td></tr>
-              <tr role="row"><th scope="row" role="rowheader">Monthly maintenance</th><td role="cell">OrbitPeak Digital</td><td role="cell">Optional, <a href="#maintenance" class="text-link">from $49 per month</a></td></tr>
-          </tbody>
-        </table>
-        <p class="notice">Other companies set their own prices, so check with them before you sign up.</p>
-        <div class="delivery" id="contact-form-setup">
-          <div class="delivery__intro">
-            <h3>How contact form setup works</h3>
-            <p>Formspree is an outside service. When someone fills in the form on your website, Formspree receives the message and emails it to your business.</p>
-            <p><strong>Is setup included?</strong> Yes, with Template Professional, Template Premium and all three custom packages. Template Starter does not have a working contact form.</p>
-          </div>
-          <div>
-            <p><strong>You need your own Formspree account.</strong> It belongs to you, and we connect your website's form to it.</p>
-            <p><strong>Formspree may charge you.</strong> If you need one of its paid plans, you pay Formspree directly. That cost is not part of our price.</p>
-            <p>Plans and limits can change, so check <a href="https://formspree.io/plans" class="text-link" rel="noopener">Formspree's current plans</a> before you sign up.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--alt" id="faq" aria-labelledby="faq-title">
+    <section class="section" id="faq" style="padding-bottom:0" aria-labelledby="faq-title">
       <div class="container">
         <div class="faq faq--single reveal">
           <h2 id="faq-title">Frequently asked questions</h2>

@@ -2,7 +2,7 @@
    Structure and behaviour only. Each template's look lives in its own theme.css,
    and colors/fonts come from "theme" in template-src/<name>/site.json. */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; -webkit-text-size-adjust: 100%; }
 body { font: 400 1.0625rem/1.65 var(--font-body), system-ui, sans-serif; color: var(--ink); background: var(--bg); overflow-x: clip; }
 img { display: block; max-width: 100%; height: auto; }
 ul, ol { list-style: none; }
@@ -10,16 +10,16 @@ a { color: inherit; }
 h1, h2, h3 { font-family: var(--font-display), system-ui, sans-serif; line-height: 1.1; text-wrap: balance; overflow-wrap: break-word; }
 p { text-wrap: pretty; }
 button, input, select, textarea { font: inherit; color: inherit; }
-:focus-visible { outline: 3px solid var(--focus, var(--brand)); outline-offset: 3px; }
-[id] { scroll-margin-top: 96px; }
+:focus-visible, .field input:focus-within { outline: 3px solid var(--focus, var(--brand)); outline-offset: 3px; }
 main:focus { outline: none; }
 .wrap { width: 100%; max-width: 1220px; margin-inline: auto; padding-inline: clamp(20px, 4vw, 40px); }
 .band { padding-block: clamp(72px, 9vw, 128px); }
 .cover { width: 100%; height: 100%; object-fit: cover; }
 .skip { position: absolute; left: 12px; top: -80px; z-index: 60; padding: 10px 16px; background: var(--ink); color: var(--bg); }
 .skip:focus { top: 12px; }
+html:not(.js) .js-only { display: none; }
 
-/* Demo bar and order prompt (only present while "demo" is true) */
+/* Demo bar, order prompt and phone button (only present while "demo" is true) */
 .demo-bar, .demo-end { --focus: #8cc2ff; background: #0b0d12; color: #d5dae3; font: 400 .9rem/1.45 system-ui, sans-serif; }
 .demo-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px; padding: 8px clamp(20px, 4vw, 40px); }
 .demo-bar strong, .demo-end strong { color: #fff; }
@@ -31,10 +31,19 @@ main:focus { outline: none; }
 .demo-end p { max-width: 60ch; margin-inline: auto; }
 .demo-end .demo-end__title { margin-bottom: 8px; color: #fff; font-size: 1.5rem; font-weight: 600; line-height: 1.2; }
 .demo-end__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 20px; }
-@media (max-width: 760px) {
+@media (max-width: 930px) {
   .demo-bar { gap: 8px; }
   .demo-bar p { order: -1; flex: 1 0 100%; }
+}
+@media (max-width: 760px) {
   .demo-btn { flex: 1 1 auto; padding-inline: 12px; }
+}
+/* Phone button: template.js shows it after the first screen. A theme with its own bar at the bottom sets --bar to that height. */
+.demo-float { display: none; }
+@media (max-width: 640px) {
+  .demo-float { position: fixed; right: calc(14px + env(safe-area-inset-right, 0px)); bottom: calc(14px + var(--bar, 0px) + env(safe-area-inset-bottom, 0px)); z-index: 45; display: inline-flex; min-height: 46px; padding-inline: 20px; box-shadow: 0 3px 12px rgba(0, 0, 0, .4); opacity: 0; visibility: hidden; transition: opacity .2s, visibility .2s, background-color .2s; }
+  .demo-float.is-on { opacity: 1; visibility: visible; }
+  .demo-float:focus-visible { outline-color: #fff; outline-offset: 2px; box-shadow: 0 0 0 8px #0b0d12; }
 }
 
 /* Buttons */
@@ -82,7 +91,7 @@ main:focus { outline: none; }
 .field__error:empty { display: none; }
 .form__demo { padding: 10px 14px; margin-bottom: 14px; border: 1px dashed currentColor; border-radius: var(--field-radius, 6px); font-size: .95rem; }
 .form__hint { font-size: .9rem; margin-bottom: 16px; }
-.form__status { margin-top: 16px; font-weight: 600; }
+.form__status { margin-top: 16px; scroll-margin-bottom: 24px; font-weight: 600; }
 .form__status:empty { display: none; }
 .form__status:focus { outline: none; }
 .trap { position: absolute; left: -9999px; }
@@ -112,6 +121,18 @@ main:focus { outline: none; }
 .compare__tag--b { left: 14px; } .compare__tag--a { right: 14px; }
 .compare input { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; touch-action: pan-y; }
 .compare:focus-within { outline: 3px solid var(--focus, var(--brand)); outline-offset: 3px; }
+
+html:not(.js) .compare input { display: none; }
+
+/* Footer details: structure only, each theme adds its own type and colors */
+.foot, .foot .wrap { flex-wrap: wrap; align-items: baseline; }
+.foot__info { flex: 0 0 100%; display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; align-items: baseline; gap: 20px clamp(24px, 4vw, 56px); padding-block: 14px 26px; margin-bottom: 8px; border-bottom: 1px solid var(--foot-line, var(--line)); line-height: 1.6; }
+.foot__info > * { min-width: 0; max-width: 34ch; overflow-wrap: anywhere; }
+.foot__name { font: 400 1.5rem/1.15 var(--font-display), system-ui, sans-serif; }
+.foot address { font-style: normal; }
+.foot a { display: inline-block; padding-block: 2px; text-underline-offset: 4px; }
+@media (max-width: 900px) { .foot__info { grid-template-columns: 1fr 1fr; justify-content: stretch; } }
+@media (max-width: 560px) { .foot__info { grid-template-columns: 1fr; gap: 14px; } .foot a { padding-block: 9px; } }
 
 /* Gentle entrance, only with JavaScript and when motion is welcome */
 @media (prefers-reduced-motion: no-preference) {

@@ -12,15 +12,31 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "OrbitPeak Digital",
-    "description": "Web design and development for small businesses: website templates, custom websites and monthly maintenance.",
-    "url": "https://orbitpeakdigital.com/",
-    "founder": { "@type": "Person", "name": "Charles Lindberg" },
-    "email": "lindberg@orbitpeakdigital.com",
-    "telephone": "+1-763-276-6008"
+    "@graph": [
+    { "@type": "WebSite", "@id": "https://orbitpeakdigital.com/#website", "name": "OrbitPeak Digital", "url": "https://orbitpeakdigital.com/", "publisher": { "@id": "https://orbitpeakdigital.com/#organization" } },
+    {
+      "@type": "Organization",
+      "@id": "https://orbitpeakdigital.com/#organization",
+      "name": "OrbitPeak Digital",
+      "description": "Web design and development for small businesses: website templates, custom websites and monthly maintenance.",
+      "url": "https://orbitpeakdigital.com/",
+      "logo": "https://orbitpeakdigital.com/assets/icon.svg",
+      "email": "lindberg@orbitpeakdigital.com",
+      "telephone": "+1-763-276-6008",
+      "founder": { "@type": "Person", "name": "Charles Lindberg", "jobTitle": "Founder", "url": "https://orbitpeakdigital.com/#about" },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "telephone": "+1-763-276-6008",
+        "email": "lindberg@orbitpeakdigital.com",
+        "hoursAvailable": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "16:00", "closes": "23:00" }
+      }
+    }
+    ]
   }
   </script>
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; object-src 'none'; base-uri 'self'" />
   <meta name="theme-color" content="#050608" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="OrbitPeak Digital" />
@@ -30,7 +46,7 @@
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="OrbitPeak Digital logo with the tagline Websites That Move Businesses Forward on a dark background with electric blue accents" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232f7bff'/%3E%3Cpath d='M5 19c4 0 4-7 8-7s4 7 8 7 4-7 6-7' fill='none' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
   <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="css/styles.css" />
@@ -56,10 +72,12 @@
           <li><a href="faq.html">FAQ</a></li>
           <li><a href="contact.html">Contact</a></li>
           <li class="nav__mobile-cta"><a href="contact.html">Get a Free Quote</a></li>
+          <li class="nav__mobile-call"><a href="tel:+17632766008">Call (763) 276-6008 <span>Mon&ndash;Fri, 4pm&ndash;11pm</span></a></li>
         </ul>
       </nav>
       <div class="nav__cta">
         <a href="contact.html" class="btn btn--primary btn--sm">Get a Free Quote</a>
+        <a href="tel:+17632766008" class="nav__call" aria-label="Call (763) 276-6008"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></a>
         <button type="button" class="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
       </div>
     </div>
@@ -75,18 +93,13 @@
 
       <div class="container hero__inner">
         <div class="hero__content">
+          <p class="hero__local"><a href="web-design-northwest-minneapolis.html" class="eyebrow">Small business web design in the northwest Minneapolis area</a></p>
           <h1>Websites That Move <span class="text-gradient">Businesses Forward.</span></h1>
-          <p class="hero__lead">We design and build affordable websites for small businesses. Choose a ready-made design we set up with your details, or have one made just for you.</p>
+          <p class="hero__lead">Pick a ready-made website design from $39 and we'll set it up with your details, or have one made for your business from $499. Either way, you deal directly with Charles, who builds it.</p>
           <div class="hero__actions">
             <a href="contact.html" class="btn btn--primary btn--lg">Get a Free Quote <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
             <a href="templates.html" class="btn btn--ghost">Explore Website Templates</a>
           </div>
-          <p class="hero__note">Free quote. You get the price and scope in writing before you pay anything. Domain and hosting are separate.</p>
-          <ul class="hero__stats" aria-label="Starting prices">
-            <li><a href="pricing.html#templates"><span>Template websites from</span><strong>$39</strong></a></li>
-            <li><a href="pricing.html#custom"><span>Custom websites from</span><strong>$499</strong></a></li>
-            <li><a href="pricing.html#maintenance"><span>Optional monthly care from</span><strong>$49/mo</strong></a></li>
-          </ul>
         </div>
 
         <div class="show" data-show>
@@ -102,10 +115,19 @@
             </div>
           </div>
           <a class="show__stage" href="demos/roofing/index.html" data-show-link>
-            <span class="show__desktop"><img src="assets/templates/roofing.webp" alt="Ridgeline Roofing demo website on a computer" width="960" height="640" fetchpriority="high" data-show-desktop /></span>
+            <span class="show__desktop"><img src="assets/templates/roofing.webp" srcset="assets/templates/roofing-640.webp 640w, assets/templates/roofing.webp 960w" sizes="(max-width: 480px) 50vw, (max-width: 1080px) 88vw, 525px" alt="Ridgeline Roofing demo website on a computer" width="960" height="640" fetchpriority="high" data-show-desktop /></span>
             <span class="phone show__phone"><img src="assets/templates/roofing-phone.webp" alt="Ridgeline Roofing demo website on a phone" width="390" height="800" data-show-phone /></span>
-            <span class="show__caption" aria-live="polite"><span>Open the live demo: <strong data-show-name>Ridgeline Roofing</strong></span> <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <span class="show__caption" aria-live="polite"><span>View Live Demo: <strong data-show-name>Ridgeline Roofing</strong></span> <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           </a>
+        </div>
+
+        <div class="hero__foot">
+          <p class="hero__note">Free quote. You get the price and scope in writing before you pay anything. Domain and hosting are separate.</p>
+          <ul class="hero__stats" aria-label="Starting prices">
+            <li><a href="pricing.html#templates"><span>Template websites from</span><strong>$39</strong></a></li>
+            <li><a href="pricing.html#custom"><span>Custom websites from</span><strong>$499</strong></a></li>
+            <li><a href="pricing.html#maintenance"><span>Optional monthly care from</span><strong>$49/mo</strong></a></li>
+          </ul>
         </div>
       </div>
     </section>
@@ -121,18 +143,18 @@
         </div>
       </div>
       <ul class="strip">
+          <li><a href="demos/barbershop/index.html"><span class="phone"><img src="assets/templates/barbershop-phone.webp" alt="Barbershop website template on a phone" width="390" height="800" loading="lazy" /></span><strong>Barbershop</strong><span class="strip__name">Northline Barbers</span></a></li>
+          <li><a href="demos/coffee-shop/index.html"><span class="phone"><img src="assets/templates/coffee-shop-phone.webp" alt="Coffee shop website template on a phone" width="390" height="800" loading="lazy" /></span><strong>Coffee shop</strong><span class="strip__name">Second Street Coffee</span></a></li>
+          <li><a href="demos/fitness/index.html"><span class="phone"><img src="assets/templates/fitness-phone.webp" alt="Fitness website template on a phone" width="390" height="800" loading="lazy" /></span><strong>Fitness</strong><span class="strip__name">Ironwood Strength</span></a></li>
+          <li><a href="demos/photography/index.html"><span class="phone"><img src="assets/templates/photography-phone.webp" alt="Photography website template on a phone" width="390" height="800" loading="lazy" /></span><strong>Photography</strong><span class="strip__name">Juniper Lane Photography</span></a></li>
+          <li><a href="demos/pet-grooming/index.html"><span class="phone"><img src="assets/templates/pet-grooming-phone.webp" alt="Pet grooming website template on a phone" width="390" height="800" loading="lazy" /></span><strong>Pet grooming</strong><span class="strip__name">Wag &amp; Wander</span></a></li>
+          <li><a href="demos/construction/index.html"><span class="phone"><img src="assets/templates/construction-phone.webp" alt="Construction website template on a phone" width="390" height="800" loading="lazy" /></span><strong>Construction</strong><span class="strip__name">Keystone Build Co.</span></a></li>
           <li><a href="demos/roofing/index.html"><span class="phone"><img src="assets/templates/roofing-phone.webp" alt="Roofing website template on a phone" width="390" height="800" loading="lazy" /></span><strong>Roofing</strong><span class="strip__name">Ridgeline Roofing</span></a></li>
           <li><a href="demos/landscaping/index.html"><span class="phone"><img src="assets/templates/landscaping-phone.webp" alt="Landscaping website template on a phone" width="390" height="800" loading="lazy" /></span><strong>Landscaping</strong><span class="strip__name">Fern &amp; Field</span></a></li>
           <li><a href="demos/plumbing-heating/index.html"><span class="phone"><img src="assets/templates/plumbing-heating-phone.webp" alt="Plumbing website template on a phone" width="390" height="800" loading="lazy" /></span><strong>Plumbing</strong><span class="strip__name">Clearway Plumbing &amp; Heating</span></a></li>
           <li><a href="demos/cleaning/index.html"><span class="phone"><img src="assets/templates/cleaning-phone.webp" alt="Cleaning website template on a phone" width="390" height="800" loading="lazy" /></span><strong>Cleaning</strong><span class="strip__name">Brightnest</span></a></li>
           <li><a href="demos/auto-detailing/index.html"><span class="phone"><img src="assets/templates/auto-detailing-phone.webp" alt="Auto detailing website template on a phone" width="390" height="800" loading="lazy" /></span><strong>Auto detailing</strong><span class="strip__name">Gloss Theory</span></a></li>
           <li><a href="demos/restaurant/index.html"><span class="phone"><img src="assets/templates/restaurant-phone.webp" alt="Restaurant website template on a phone" width="390" height="800" loading="lazy" /></span><strong>Restaurant</strong><span class="strip__name">Ember &amp; Oak</span></a></li>
-          <li><a href="demos/barbershop/index.html"><span class="phone"><img src="assets/templates/barbershop-phone.webp" alt="Barbershop website template on a phone" width="390" height="800" loading="lazy" /></span><strong>Barbershop</strong><span class="strip__name">Northline Barbers</span></a></li>
-          <li><a href="demos/pet-grooming/index.html"><span class="phone"><img src="assets/templates/pet-grooming-phone.webp" alt="Pet grooming website template on a phone" width="390" height="800" loading="lazy" /></span><strong>Pet grooming</strong><span class="strip__name">Wag &amp; Wander</span></a></li>
-          <li><a href="demos/construction/index.html"><span class="phone"><img src="assets/templates/construction-phone.webp" alt="Construction website template on a phone" width="390" height="800" loading="lazy" /></span><strong>Construction</strong><span class="strip__name">Keystone Build Co.</span></a></li>
-          <li><a href="demos/coffee-shop/index.html"><span class="phone"><img src="assets/templates/coffee-shop-phone.webp" alt="Coffee shop website template on a phone" width="390" height="800" loading="lazy" /></span><strong>Coffee shop</strong><span class="strip__name">Second Street Coffee</span></a></li>
-          <li><a href="demos/fitness/index.html"><span class="phone"><img src="assets/templates/fitness-phone.webp" alt="Fitness website template on a phone" width="390" height="800" loading="lazy" /></span><strong>Fitness</strong><span class="strip__name">Ironwood Strength</span></a></li>
-          <li><a href="demos/photography/index.html"><span class="phone"><img src="assets/templates/photography-phone.webp" alt="Photography website template on a phone" width="390" height="800" loading="lazy" /></span><strong>Photography</strong><span class="strip__name">Juniper Lane Photography</span></a></li>
       </ul>
     </section>
 
@@ -153,7 +175,7 @@
           <article class="route route--main reveal" style="--delay:.1s">
             <h3>Have one designed for you</h3>
             <p class="route__price"><strong>$499 to $1,199</strong> one-time</p>
-            <p>We plan the layout, colors and type around your business. You approve a mockup before we build anything, so there are no surprises at the end.</p>
+            <p>We plan the layout, colors and type around your business. You approve a mockup before we build anything.</p>
             <ul><li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Up to 3, 6 or 10 pages</li><li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> 2 to 4 rounds of revisions</li></ul>
             <a href="contact.html?service=custom-design" class="btn btn--primary">Start Your Website Project</a>
             <a href="custom-web-design.html" class="link-arrow">See custom web design <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -180,24 +202,24 @@
         <div class="ba-grid">
           <article class="ba reveal">
             <div class="ba__frame" data-ba>
-              <img src="assets/templates/plumbing-heating.webp" alt="After: a bright yellow page with a very large phone number and photos of plumbing and heating work." width="960" height="640" loading="lazy" />
-              <img class="ba__before" src="assets/showcase/local-service-before.webp" alt="Before: a plain white page of text that asks customers to email and wait for a reply." width="960" height="640" loading="lazy" />
+              <img src="assets/templates/restaurant.webp" srcset="assets/templates/restaurant-640.webp 640w, assets/templates/restaurant.webp 960w" sizes="(max-width: 480px) 50vw, (max-width: 920px) 95vw, 550px" alt="After: a full-width dining room photo with buttons to request a table and see the menu." width="960" height="640" loading="lazy" />
+              <img class="ba__before" src="assets/showcase/restaurant-before.webp" srcset="assets/showcase/restaurant-before-640.webp 640w, assets/showcase/restaurant-before.webp 960w" sizes="(max-width: 480px) 50vw, (max-width: 920px) 95vw, 550px" alt="Before: a dated, centered page with a menu that has to be downloaded as a PDF." width="960" height="640" loading="lazy" />
               <span class="ba__label ba__label--before" aria-hidden="true">Before</span><span class="ba__label ba__label--after" aria-hidden="true">After</span>
               <span class="ba__line" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></span>
-              <input class="ba__range" type="range" min="0" max="100" value="50" aria-label="Clearway Plumbing &amp; Heating: how much of the before design to show" />
+              <input class="ba__range" type="range" min="0" max="100" value="35" aria-label="Ember &amp; Oak: how much of the before design to show" />
             </div>
-            <p class="ba__kind">Local service <span>&middot; Fictional concept redesign</span></p>
-            <h3>Clearway Plumbing &amp; Heating</h3>
-            <p>Someone with a leak was asked to send an email and wait. Now the phone number is the biggest thing on the page.</p>
-            <div class="product__actions"><a href="demos/plumbing-heating/index.html" class="link-arrow">Open the live demo<span class="sr-only">: Clearway Plumbing &amp; Heating</span></a></div>
+            <p class="ba__kind">Restaurant <span>&middot; Fictional concept redesign</span></p>
+            <h3>Ember &amp; Oak</h3>
+            <p>Visitors had to download a PDF to see the food and hunt for a phone number to book. Now the menu and the table request are one tap away.</p>
+            <div class="product__actions"><a href="demos/restaurant/index.html" class="link-arrow">View Live Demo<span class="sr-only">: Ember &amp; Oak</span></a></div>
           </article>
           <article class="ba reveal">
             <div class="ba__frame" data-ba>
-              <img src="assets/showcase/auto-repair-after.webp" alt="After: a calm, light page with a large car photo, a repair booking button and four clear services." width="960" height="640" loading="lazy" />
-              <img class="ba__before" src="assets/showcase/auto-repair-before.webp" alt="Before: a black page with red and yellow capital letters, small photos and a visitor counter." width="960" height="640" loading="lazy" />
+              <img src="assets/showcase/auto-repair-after.webp" srcset="assets/showcase/auto-repair-after-640.webp 640w, assets/showcase/auto-repair-after.webp 960w" sizes="(max-width: 480px) 50vw, (max-width: 920px) 95vw, 550px" alt="After: a calm, light page with a large car photo, a repair booking button and four clear services." width="960" height="640" loading="lazy" />
+              <img class="ba__before" src="assets/showcase/auto-repair-before.webp" srcset="assets/showcase/auto-repair-before-640.webp 640w, assets/showcase/auto-repair-before.webp 960w" sizes="(max-width: 480px) 50vw, (max-width: 920px) 95vw, 550px" alt="Before: a black page with red and yellow capital letters, small photos and a visitor counter." width="960" height="640" loading="lazy" />
               <span class="ba__label ba__label--before" aria-hidden="true">Before</span><span class="ba__label ba__label--after" aria-hidden="true">After</span>
               <span class="ba__line" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></span>
-              <input class="ba__range" type="range" min="0" max="100" value="50" aria-label="Harbor Street Auto: how much of the before design to show" />
+              <input class="ba__range" type="range" min="0" max="100" value="35" aria-label="Harbor Street Auto: how much of the before design to show" />
             </div>
             <p class="ba__kind">Auto repair <span>&middot; Fictional concept redesign</span></p>
             <h3>Harbor Street Auto</h3>
@@ -209,19 +231,19 @@
         <p class="teasers-note reveal">Concept projects for fictional businesses, not client work.</p>
         <ul class="teasers">
           <li class="teaser reveal">
-            <img src="assets/templates/plumbing-heating.webp" alt="Clearway Plumbing &amp; Heating on a computer: a yellow page with a very large phone number under the headline." width="960" height="640" loading="lazy" />
+            <img src="assets/templates/plumbing-heating.webp" srcset="assets/templates/plumbing-heating-640.webp 640w, assets/templates/plumbing-heating.webp 960w" sizes="(max-width: 480px) 50vw, (max-width: 920px) 95vw, 550px" alt="Clearway Plumbing &amp; Heating on a computer: a yellow page with a very large phone number under the headline." width="960" height="640" loading="lazy" />
             <div><p class="case__kind">Plumbing and heating</p><h4>Clearway Plumbing &amp; Heating</h4><p>Something is leaking, and the visitor needs a phone number now.</p><a href="case-studies.html#clearway" class="link-arrow">Read the case study<span class="sr-only">: Clearway Plumbing &amp; Heating</span></a></div>
           </li>
           <li class="teaser reveal">
-            <img src="assets/templates/pet-grooming.webp" alt="Wag &amp; Wander on a computer: a sky blue page with a big-eared corgi puppy in an orange arch." width="960" height="640" loading="lazy" />
+            <img src="assets/templates/pet-grooming.webp" srcset="assets/templates/pet-grooming-640.webp 640w, assets/templates/pet-grooming.webp 960w" sizes="(max-width: 480px) 50vw, (max-width: 920px) 95vw, 550px" alt="Wag &amp; Wander on a computer: a sky blue page with a big-eared corgi puppy in an orange arch." width="960" height="640" loading="lazy" />
             <div><p class="case__kind">Dog and cat grooming</p><h4>Wag &amp; Wander</h4><p>Owners want a price for their pet's size and a gentle visit.</p><a href="case-studies.html#wag-and-wander" class="link-arrow">Read the case study<span class="sr-only">: Wag &amp; Wander</span></a></div>
           </li>
           <li class="teaser reveal">
-            <img src="assets/templates/coffee-shop.webp" alt="Second Street Coffee on a computer: a red striped awning, today's opening hours and a coffee cup seen from above." width="960" height="640" loading="lazy" />
+            <img src="assets/templates/coffee-shop.webp" srcset="assets/templates/coffee-shop-640.webp 640w, assets/templates/coffee-shop.webp 960w" sizes="(max-width: 480px) 50vw, (max-width: 920px) 95vw, 550px" alt="Second Street Coffee on a computer: a red striped awning, today's opening hours and a coffee cup seen from above." width="960" height="640" loading="lazy" />
             <div><p class="case__kind">Coffee shop</p><h4>Second Street Coffee</h4><p>People nearby need to know if it's open and what it serves.</p><a href="case-studies.html#second-street" class="link-arrow">Read the case study<span class="sr-only">: Second Street Coffee</span></a></div>
           </li>
         </ul>
-        <a href="portfolio.html" class="btn btn--primary reveal">See the Full Portfolio</a>
+        <a href="portfolio.html" class="btn btn--ghost reveal">See the Full Portfolio</a>
       </div>
     </section>
 
@@ -230,7 +252,7 @@
         <div class="section-head">
           <h2 class="reveal" id="process-title">What happens after you say hello.</h2>
           <p class="reveal">You always know what comes next, and what we need from you.</p>
-          <a href="contact.html" class="link-arrow reveal">Start your website project <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a href="contact.html" class="link-arrow reveal">Start Your Website Project <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
         <ol class="process__list">
           <li class="reveal"><h3>We talk</h3><p>Tell us what your business does. We recommend a template or a custom site and confirm the price and scope in writing.</p><p class="process__you"><strong>From you:</strong> a few details and a 50% deposit.</p></li>
@@ -243,8 +265,6 @@
         <dl class="policies">
           <div class="reveal"><dt>How long it takes</dt><dd>Most custom websites take about 3 to 10 days, depending on the package. This is an estimate, not a guarantee.</dd></div>
           <div class="reveal"><dt>When you pay</dt><dd>Half before work starts and half before we hand over the finished files. No payments are taken on this website.</dd></div>
-          <div class="reveal"><dt>What can delay it</dt><dd>Waiting for your text, photos or feedback, or a larger or more complex project.</dd></div>
-          <div class="reveal"><dt>What we need from you</dt><dd>Your business details, text, logo and photos, and your feedback in one list.</dd></div>
         </dl>
         <a href="pricing.html#timeline" class="link-arrow reveal">See the full timeline <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
@@ -252,7 +272,6 @@
     <section class="section section--alt" id="about" aria-labelledby="about-title">
       <div class="container about-layout">
         <div class="section-head reveal">
-          <span class="eyebrow">About Me</span>
           <h2 id="about-title">The person behind <span class="text-gradient">OrbitPeak Digital.</span></h2>
           <p>Hi, I'm Charles Lindberg, the founder of OrbitPeak Digital. I design and build websites for small businesses that want to look professional online: ready-made templates set up with your brand, custom websites, and monthly maintenance plans.</p>
           <p>I started OrbitPeak Digital because I enjoy website development and technology, and I want to put that interest to work for businesses that need a stronger online presence.</p>
@@ -260,10 +279,9 @@
         </div>
         <div class="card about-note reveal" style="--delay:.1s">
           <h3>A note to future clients</h3>
-          <p>Thank you for taking the time to look around. Whether you have a detailed plan or just a rough idea, I'd be glad to hear about it.</p>
           <p>Tell me what your business does and what you'd like your website to achieve, and I'll give you an honest recommendation on the best place to start.</p>
           <p>Charles Lindberg<br />Founder, OrbitPeak Digital</p>
-          <div class="cta__actions"><a href="contact.html" class="btn btn--primary">Start a Conversation</a><a href="pricing.html" class="btn btn--ghost">See Pricing</a></div>
+          <div class="cta__actions"><a href="contact.html" class="btn btn--primary">Get a Free Quote</a></div>
         </div>
       </div>
     </section>

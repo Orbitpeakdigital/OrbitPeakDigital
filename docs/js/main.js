@@ -96,13 +96,39 @@
     });
   });
 
+  // On phones the choices sit on one row that scrolls sideways: bring the focused one fully into view
+  document.querySelectorAll(".filters, .show__chips").forEach((row) => {
+    row.addEventListener("focusin", (e) => e.target.scrollIntoView({ block: "nearest", inline: "nearest" }));
+  });
+
+  /* ---- Folded sections (<details>) ------------------------------------ */
+  // The comparison tables are long, so they start closed on phones
+  if (window.innerWidth <= 640) document.querySelectorAll(".compare-fold").forEach((fold) => { fold.open = false; });
+  // A link to something folded away, such as pricing.html#contact-form-setup, opens it first
+  const openTarget = () => {
+    const target = document.getElementById(location.hash.slice(1));
+    let fold = target && target.closest("details");
+    if (!fold) return;
+    for (; fold; fold = fold.parentElement.closest("details")) fold.open = true;
+    target.scrollIntoView();
+  };
+  openTarget();
+  window.addEventListener("hashchange", openTarget);
+  document.addEventListener("click", (e) => { // the same link again does not change the address
+    const link = e.target.closest('a[href*="#"]');
+    if (link && link.href === location.href) openTarget();
+  });
+
   /* ---- Homepage: business switcher ------------------------------------ */
   document.querySelectorAll("[data-show]").forEach((show) => {
     const buttons = [...show.querySelectorAll("[data-site]")];
     const desktop = show.querySelector("[data-show-desktop]");
     const phone = show.querySelector("[data-show-phone]");
-    const shots = (site) => [`assets/templates/${site}.webp`, `assets/templates/${site}-phone.webp`];
-    const load = (src) => new Promise((done) => { const i = new Image(); i.onload = i.onerror = done; i.src = src; });
+    const shots = (site) => {
+      const file = `assets/templates/${site}`;
+      return [{ sizes: desktop.sizes, srcset: `${file}-640.webp 640w, ${file}.webp 960w`, src: `${file}.webp` }, { src: `${file}-phone.webp` }];
+    };
+    const load = (shot) => new Promise((done) => { const i = new Image(); i.onload = i.onerror = done; Object.assign(i, shot); });
     let latest = "";
     buttons.forEach((button) => {
       const { site, name } = button.dataset;
@@ -119,8 +145,8 @@
         const [big, small] = shots(site);
         await Promise.all([load(big), load(small), new Promise((r) => setTimeout(r, 180))]);
         if (latest !== site) return; // another business was picked meanwhile
-        desktop.src = big;
-        phone.src = small;
+        Object.assign(desktop, big);
+        Object.assign(phone, small);
         desktop.alt = `${name} demo website on a computer`;
         phone.alt = `${name} demo website on a phone`;
         show.classList.remove("is-swapping");
@@ -155,23 +181,56 @@
     if (pageField) pageField.value = `${document.title} (${current}.html)`;
 
     // Pre-fill from links such as contact.html?service=template&package=Template%20Starter%20(%2439).
-    // Without a valid ?service=, use the page's own service: <body data-service="seo">
+    // Only names we know are used; other text in the address is ignored.
     const params = new URLSearchParams(location.search);
     const select = form.querySelector("#service");
-    const wanted = [params.get("service"), document.body.dataset.service]
-      .find((value) => value && select && [...select.options].some((o) => o.value === value));
-    if (wanted) select.value = wanted;
-    const pkg = params.get("package");
     const message = form.querySelector("#message");
-    if (pkg && message && !message.value) message.value = `I'm interested in: ${pkg.slice(0, 80)}\n\n`;
+    const details = form.querySelector("#template-details");
+    const choiceLine = form.querySelector("#form-choice");
+    const readChoice = (text) => {
+      const [, name, group, tier] = /^((Template|Custom|Maintenance) (\w+)|[\w &]+ Template)(?: \(\$[\d,]+(?:\/month)?\))?$/.exec(text || "") || [];
+      if (!name) return null;
+      const option = (id, test) => [...form.querySelectorAll(`#${id} option`)].slice(1).find((o) => test(o.text));
+      if (!group) { // a design, such as "Plumbing & Heating Template"
+        const design = name.replace(/ Template$/, "").replace("&", "and").toLowerCase();
+        const picked = option("design", (label) => label.toLowerCase() === design);
+        return picked ? { name, text, service: "template", menu: "design", value: picked.value } : null;
+      }
+      if (group === "Template") {
+        const picked = option("template-package", (label) => label.startsWith(`${tier},`));
+        return picked ? { name, text, service: "template", menu: "template-package", value: picked.value } : null;
+      }
+      const known = { Custom: ["Starter", "Business", "Premium"], Maintenance: ["Basic", "Standard", "Premium"] }[group].includes(tier);
+      return known ? { name, text, service: group === "Custom" ? "custom-design" : "care" } : null;
+    };
+    let choice = readChoice(params.get("package"));
+
+    // Without a valid ?service=, use the link's package or the page's own service: <body data-service="seo">
+    const wanted = [params.get("service"), choice && choice.service, document.body.dataset.service]
+      .find((value) => value && [...select.options].some((o) => o.value === value));
+    if (wanted) select.value = wanted;
+    const menu = choice && choice.menu ? form.querySelector(`#${choice.menu}`) : null;
+    if (menu) menu.value = choice.value;
+    if (choice) choiceLine.querySelector("strong").textContent = choice.name;
 
     // Website details are only asked for (and only sent) with a template inquiry
-    const details = form.querySelector("#template-details");
-    const syncDetails = () => {
-      if (details && select) details.hidden = details.disabled = select.value !== "template";
+    let prefilled = "";
+    const sync = () => {
+      const isTemplate = select.value === "template";
+      details.hidden = details.disabled = !isTemplate;
+      // The "You're asking about" line goes away when the visitor picks something else
+      const kept = Boolean(choice) && select.value === choice.service && (!menu || menu.value === choice.value);
+      choiceLine.hidden = !kept;
+      // A prefilled message follows the menus until the visitor edits it
+      if (message.value !== prefilled) return;
+      const topic = kept ? choice.text : choice && menu && isTemplate && menu.selectedIndex ? menu.value : "";
+      message.value = prefilled = topic && `I'm interested in: ${topic}\n\n`;
     };
-    if (select) select.addEventListener("change", syncDetails);
-    syncDetails();
+    form.addEventListener("change", sync);
+    sync();
+    // The Back button puts the visitor's answers back after this script has run, and skips disabled fields
+    details.disabled = false;
+    window.addEventListener("pageshow", sync);
 
     const setStatus = (text, type) => {
       status.textContent = text;
@@ -200,13 +259,19 @@
     });
 
     let sending = false; // not the button's "disabled", which would drop keyboard focus
+    let justSent = false; // until the visitor types again, another press of Send must not replace the thank-you
+    ["input", "change"].forEach((type) => form.addEventListener(type, () => {
+      if (justSent) { justSent = false; setStatus("", null); }
+    }));
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
       pressingSend = false;
-      if (sending) return;
+      if (sending || justSent) return;
       const invalid = fields.filter((field) => !showError(field));
       if (invalid.length) {
         setStatus(`Please fix ${invalid.length === 1 ? "the highlighted field" : `the ${invalid.length} highlighted fields`} and try again.`, "error");
+        const fold = invalid[0].closest("details");
+        if (fold) fold.open = true; // a closed section can't take focus
         invalid[0].focus();
         return;
       }
@@ -216,7 +281,7 @@
         return;
       }
       if (form.querySelector('[name="_gotcha"]').value) { // usually a spam bot, but possibly autofill
-        setStatus("Your message was not sent. Please reload the page and try again.", "error");
+        setStatus("Your message was not sent. Please email lindberg@orbitpeakdigital.com or call (763) 276-6008.", "error");
         return;
       }
 
@@ -230,10 +295,17 @@
         const res = await fetch(endpoint, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } });
         if (res.ok) {
           form.reset();
+          form.querySelectorAll("details").forEach((fold) => { fold.open = false; });
+          choice = null; // sent, so the next message starts fresh
+          prefilled = "";
           if (wanted) select.value = wanted;
-          syncDetails();
+          sync();
           fields.forEach((field) => field.removeAttribute("aria-invalid"));
-          setStatus(`Thanks! Your project details have been sent. Charles will reply to ${sentTo} with questions or a recommendation. If you don't see a reply, check your spam folder or call (763) 276-6008.`, "success");
+          setStatus(`Thanks! Your message has been sent. Charles will reply to ${sentTo} with questions or a recommendation. If you don't see a reply, check your spam folder or call (763) 276-6008.`, "success");
+          justSent = true;
+          // The reset can shorten the page, so bring the message back into view
+          status.focus({ preventScroll: true });
+          status.scrollIntoView({ block: "center" });
         } else {
           const data = await res.json().catch(() => null);
           const reasons = data && Array.isArray(data.errors) ? data.errors.map((err) => err.message).filter(Boolean) : [];
