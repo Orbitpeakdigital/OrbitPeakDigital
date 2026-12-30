@@ -78,158 +78,178 @@
     <section class="section" id="featured" style="padding-top:0" aria-labelledby="featured-title">
       <div class="container">
         <h2 class="sr-only" id="featured-title">Sample websites</h2>
-        <div class="filters reveal" data-target="#builds" role="group" aria-label="Filter by type of business"><button type="button" class="chip is-active" aria-pressed="true" data-filter="all">All 12</button><button type="button" class="chip" aria-pressed="false" data-filter="food">Food and drink</button><button type="button" class="chip" aria-pressed="false" data-filter="home">Home services</button><button type="button" class="chip" aria-pressed="false" data-filter="care">Health, beauty and pets</button><button type="button" class="chip" aria-pressed="false" data-filter="other">Cars and creative</button></div>
-        <div id="builds">
-          <div class="cases">
-          <article class="case reveal" id="case-plumbing-heating" data-category="home">
-            <a class="case__media" href="demos/plumbing-heating/index.html" tabindex="-1" aria-hidden="true">
-              <span class="case__desktop"><img src="assets/templates/plumbing-heating.webp" alt="Clearway Plumbing &amp; Heating demo website on a computer" width="960" height="640" /></span>
-              <span class="case__phone"><img src="assets/templates/plumbing-heating-phone.webp" alt="Clearway Plumbing &amp; Heating demo website on a phone" width="390" height="800" loading="lazy" /></span>
-            </a>
-            <div class="case__body">
-              <p class="case__kind">Plumbing and heating</p>
-              <h3>Clearway Plumbing &amp; Heating</h3>
-              <p class="case__goal">Get someone with a leak to the phone number in one second.</p>
-              <p class="case__look">Strong yellow and ink navy with wide, sturdy lettering, laid out like the side of a service van.</p>
-              <ul class="product__features"><li>A huge tap-to-call number, plus a call bar that stays at the bottom of phone screens</li><li>Plumbing and heating each get their own side, and each button fills in the request form</li><li>Safe checks to try first can save an unnecessary call-out</li></ul>
-              <p class="spec"><span class="spec__colors" aria-hidden="true"><i style="background:#ffffff"></i><i style="background:#0f1b36"></i><i style="background:#ffc91c"></i><i style="background:#eef1f6"></i></span><span>Set in Archivo</span></p>
-              <div class="product__actions"><a href="demos/plumbing-heating/index.html" class="btn btn--primary">Open the Live Site<span class="sr-only">: Clearway Plumbing &amp; Heating</span></a><a href="contact.html?service=template&amp;package=Plumbing%20%26%20Heating%20Template" class="link-arrow">I want one like this<span class="sr-only">: Clearway Plumbing &amp; Heating</span></a></div>
+        <div class="filters reveal" data-target="#builds" role="group" aria-label="Filter by type of business"><button type="button" class="chip is-active" aria-pressed="true" data-filter="all">All (12)</button><button type="button" class="chip" aria-pressed="false" data-filter="home">Home services (5)</button><button type="button" class="chip" aria-pressed="false" data-filter="food">Food and drink (2)</button><button type="button" class="chip" aria-pressed="false" data-filter="care">Health, beauty and pets (3)</button><button type="button" class="chip" aria-pressed="false" data-filter="other">Cars and creative (2)</button></div>
+        <div class="builds builds--all" id="builds">
+          <article class="build work reveal" id="work-plumbing-heating" data-category="home">
+            <div class="case__media">
+              <span class="case__desktop"><img src="assets/templates/plumbing-heating.webp" alt="Clearway Plumbing &amp; Heating on a computer: a yellow page with a very large phone number under the headline." width="960" height="640" /></span>
+              <span class="case__phone"><img src="assets/templates/plumbing-heating-phone.webp" alt="Clearway Plumbing &amp; Heating on a phone: the phone number fills the width and a call bar stays at the bottom." width="390" height="800" loading="lazy" /></span>
+              <a class="work__open" href="demos/plumbing-heating/index.html" tabindex="-1" aria-hidden="true"></a>
             </div>
+            <p class="case__kind">Plumbing and heating <span>&middot; Fictional sample</span></p>
+            <h3>Clearway Plumbing &amp; Heating</h3>
+            <p class="case__goal">Get someone with a leak to the phone number in one second.</p>
+            <p class="case__look">Strong yellow and ink navy with wide, sturdy lettering, laid out like the side of a service van.</p>
+            <ul class="product__features"><li>A huge tap-to-call number, plus a call bar that stays at the bottom of phone screens</li><li>Plumbing and heating each get their own side, and each button fills in the request form</li><li>Safe checks to try first can save an unnecessary call-out</li></ul>
+            <p class="spec"><span class="spec__colors" aria-hidden="true"><i style="background:#ffffff"></i><i style="background:#0f1b36"></i><i style="background:#ffc91c"></i><i style="background:#eef1f6"></i></span><span>Set in Archivo</span></p>
+            <div class="product__actions"><a href="demos/plumbing-heating/index.html" class="btn btn--primary">View Live Demo<span class="sr-only">: Clearway Plumbing &amp; Heating</span></a><a href="contact.html?service=template&amp;package=Plumbing%20%26%20Heating%20Template" class="link-arrow">I want one like this<span class="sr-only">: Clearway Plumbing &amp; Heating</span></a></div>
           </article>
-          <article class="case case--flip reveal" id="case-barbershop" data-category="care">
-            <a class="case__media" href="demos/barbershop/index.html" tabindex="-1" aria-hidden="true">
-              <span class="case__desktop"><img src="assets/templates/barbershop.webp" alt="Northline Barbers demo website on a computer" width="960" height="640" loading="lazy" /></span>
-              <span class="case__phone"><img src="assets/templates/barbershop-phone.webp" alt="Northline Barbers demo website on a phone" width="390" height="800" loading="lazy" /></span>
-            </a>
-            <div class="case__body">
-              <p class="case__kind">Barbershop</p>
-              <h3>Northline Barbers</h3>
-              <p class="case__goal">Turn a look at the price list into an appointment request.</p>
-              <p class="case__look">Cobalt, tomato and white with chunky slab lettering, like a freshly painted shop sign.</p>
-              <ul class="product__features"><li>Every service on the price board links to a form with that service already chosen</li><li>Customers can ask for a barber, a day and a time of day</li><li>Weekly hours are big enough to read at a glance</li></ul>
-              <p class="spec"><span class="spec__colors" aria-hidden="true"><i style="background:#ffffff"></i><i style="background:#14203f"></i><i style="background:#cf311b"></i><i style="background:#1443bd"></i></span><span>Set in Alfa Slab One and Figtree</span></p>
-              <div class="product__actions"><a href="demos/barbershop/index.html" class="btn btn--primary">Open the Live Site<span class="sr-only">: Northline Barbers</span></a><a href="contact.html?service=template&amp;package=Barbershop%20Template" class="link-arrow">I want one like this<span class="sr-only">: Northline Barbers</span></a></div>
+          <article class="build work reveal" id="work-barbershop" data-category="care">
+            <div class="case__media">
+              <span class="case__desktop"><img src="assets/templates/barbershop.webp" alt="Northline Barbers on a computer: a cobalt blue panel and a barber pole stripe beside a photo of a fade haircut." width="960" height="640" loading="lazy" /></span>
+              <span class="case__phone"><img src="assets/templates/barbershop-phone.webp" alt="Northline Barbers on a phone: the headline and two buttons come first, with the haircut photo below." width="390" height="800" loading="lazy" /></span>
+              <a class="work__open" href="demos/barbershop/index.html" tabindex="-1" aria-hidden="true"></a>
             </div>
+            <p class="case__kind">Barbershop <span>&middot; Fictional sample</span></p>
+            <h3>Northline Barbers</h3>
+            <p class="case__goal">Turn a look at the price list into an appointment request.</p>
+            <p class="case__look">Cobalt, tomato and white with chunky slab lettering, like a freshly painted shop sign.</p>
+            <ul class="product__features"><li>Every service on the price board links to a form with that service already chosen</li><li>Customers can ask for a barber, a day and a time of day</li><li>Weekly hours are big enough to read at a glance</li></ul>
+            <p class="spec"><span class="spec__colors" aria-hidden="true"><i style="background:#ffffff"></i><i style="background:#14203f"></i><i style="background:#cf311b"></i><i style="background:#1443bd"></i></span><span>Set in Alfa Slab One and Figtree</span></p>
+            <div class="product__actions"><a href="demos/barbershop/index.html" class="btn btn--primary">View Live Demo<span class="sr-only">: Northline Barbers</span></a><a href="contact.html?service=template&amp;package=Barbershop%20Template" class="link-arrow">I want one like this<span class="sr-only">: Northline Barbers</span></a></div>
           </article>
-          <article class="case reveal" id="case-photography" data-category="other">
-            <a class="case__media" href="demos/photography/index.html" tabindex="-1" aria-hidden="true">
-              <span class="case__desktop"><img src="assets/templates/photography.webp" alt="Juniper Lane Photography demo website on a computer" width="960" height="640" loading="lazy" /></span>
-              <span class="case__phone"><img src="assets/templates/photography-phone.webp" alt="Juniper Lane Photography demo website on a phone" width="390" height="800" loading="lazy" /></span>
-            </a>
-            <div class="case__body">
-              <p class="case__kind">Photography</p>
-              <h3>Juniper Lane Photography</h3>
-              <p class="case__goal">Let the photos win people over, then get them to ask about a date.</p>
-              <p class="case__look">A quiet, near-white page with one plum accent, so nothing competes with the pictures.</p>
-              <ul class="product__features"><li>It opens with two large photos and keeps the text off them</li><li>Gallery photos keep their full shape and open full screen</li><li>The inquiry form asks for session type and date, and won't accept a past day</li></ul>
-              <p class="spec"><span class="spec__colors" aria-hidden="true"><i style="background:#f3f5f7"></i><i style="background:#1c1f25"></i><i style="background:#5b1f45"></i></span><span>Set in Instrument Sans</span></p>
-              <div class="product__actions"><a href="demos/photography/index.html" class="btn btn--primary">Open the Live Site<span class="sr-only">: Juniper Lane Photography</span></a><a href="contact.html?service=template&amp;package=Photography%20Template" class="link-arrow">I want one like this<span class="sr-only">: Juniper Lane Photography</span></a></div>
+          <article class="build work reveal" id="work-photography" data-category="other">
+            <div class="case__media">
+              <span class="case__desktop"><img src="assets/templates/photography.webp" alt="Juniper Lane Photography on a computer: a beach family photo at sunset beside a wedding portrait, with small, simple text." width="960" height="640" loading="lazy" /></span>
+              <span class="case__phone"><img src="assets/templates/photography-phone.webp" alt="Juniper Lane Photography on a phone: the sunset photo sits at the top, with the text underneath." width="390" height="800" loading="lazy" /></span>
+              <a class="work__open" href="demos/photography/index.html" tabindex="-1" aria-hidden="true"></a>
             </div>
+            <p class="case__kind">Photography <span>&middot; Fictional sample</span></p>
+            <h3>Juniper Lane Photography</h3>
+            <p class="case__goal">Let the photos win people over, then get them to ask about a date.</p>
+            <p class="case__look">A quiet, near-white page with one plum accent, so nothing competes with the pictures.</p>
+            <ul class="product__features"><li>It opens with two large photos and keeps the text off them</li><li>Gallery photos keep their full shape and open full screen</li><li>The inquiry form asks for session type and date, and won't accept a past day</li></ul>
+            <p class="spec"><span class="spec__colors" aria-hidden="true"><i style="background:#f3f5f7"></i><i style="background:#1c1f25"></i><i style="background:#5b1f45"></i></span><span>Set in Instrument Sans</span></p>
+            <div class="product__actions"><a href="demos/photography/index.html" class="btn btn--primary">View Live Demo<span class="sr-only">: Juniper Lane Photography</span></a><a href="contact.html?service=template&amp;package=Photography%20Template" class="link-arrow">I want one like this<span class="sr-only">: Juniper Lane Photography</span></a></div>
           </article>
-          <article class="case case--flip reveal" id="case-pet-grooming" data-category="care">
-            <a class="case__media" href="demos/pet-grooming/index.html" tabindex="-1" aria-hidden="true">
-              <span class="case__desktop"><img src="assets/templates/pet-grooming.webp" alt="Wag &amp; Wander demo website on a computer" width="960" height="640" loading="lazy" /></span>
-              <span class="case__phone"><img src="assets/templates/pet-grooming-phone.webp" alt="Wag &amp; Wander demo website on a phone" width="390" height="800" loading="lazy" /></span>
-            </a>
-            <div class="case__body">
-              <p class="case__kind">Pet grooming</p>
-              <h3>Wag &amp; Wander</h3>
-              <p class="case__goal">Answer "how much for a dog this size?" and make the first visit feel easy.</p>
-              <p class="case__look">Sky blue and tangerine with rounded type, and a big-eared puppy as the star.</p>
-              <ul class="product__features"><li>Pick your pet's size and see the matching prices</li><li>The first visit is explained step by step along a leash</li><li>The form asks for the pet's name, type and size</li></ul>
-              <p class="spec"><span class="spec__colors" aria-hidden="true"><i style="background:#ffffff"></i><i style="background:#10304c"></i><i style="background:#8ed4ff"></i><i style="background:#e4f4ff"></i><i style="background:#ff8b2b"></i></span><span>Set in Fredoka and Nunito</span></p>
-              <div class="product__actions"><a href="demos/pet-grooming/index.html" class="btn btn--primary">Open the Live Site<span class="sr-only">: Wag &amp; Wander</span></a><a href="contact.html?service=template&amp;package=Pet%20Grooming%20Template" class="link-arrow">I want one like this<span class="sr-only">: Wag &amp; Wander</span></a></div>
+          <article class="build work reveal" id="work-pet-grooming" data-category="care">
+            <div class="case__media">
+              <span class="case__desktop"><img src="assets/templates/pet-grooming.webp" alt="Wag &amp; Wander on a computer: a sky blue page with a big-eared corgi puppy in an orange arch." width="960" height="640" loading="lazy" /></span>
+              <span class="case__phone"><img src="assets/templates/pet-grooming-phone.webp" alt="Wag &amp; Wander on a phone: a centered headline and appointment button above the puppy." width="390" height="800" loading="lazy" /></span>
+              <a class="work__open" href="demos/pet-grooming/index.html" tabindex="-1" aria-hidden="true"></a>
             </div>
+            <p class="case__kind">Pet grooming <span>&middot; Fictional sample</span></p>
+            <h3>Wag &amp; Wander</h3>
+            <p class="case__goal">Answer "how much for a dog this size?" and make the first visit feel easy.</p>
+            <p class="case__look">Sky blue and tangerine with rounded type, and a big-eared puppy as the star.</p>
+            <ul class="product__features"><li>Pick your pet's size and see the matching prices</li><li>The first visit is explained step by step along a leash</li><li>The form asks for the pet's name, type and size</li></ul>
+            <p class="spec"><span class="spec__colors" aria-hidden="true"><i style="background:#ffffff"></i><i style="background:#10304c"></i><i style="background:#8ed4ff"></i><i style="background:#e4f4ff"></i><i style="background:#ff8b2b"></i></span><span>Set in Fredoka and Nunito</span></p>
+            <div class="product__actions"><a href="demos/pet-grooming/index.html" class="btn btn--primary">View Live Demo<span class="sr-only">: Wag &amp; Wander</span></a><a href="contact.html?service=template&amp;package=Pet%20Grooming%20Template" class="link-arrow">I want one like this<span class="sr-only">: Wag &amp; Wander</span></a></div>
           </article>
-          <article class="case reveal" id="case-auto-detailing" data-category="other">
-            <a class="case__media" href="demos/auto-detailing/index.html" tabindex="-1" aria-hidden="true">
-              <span class="case__desktop"><img src="assets/templates/auto-detailing.webp" alt="Gloss Theory demo website on a computer" width="960" height="640" loading="lazy" /></span>
-              <span class="case__phone"><img src="assets/templates/auto-detailing-phone.webp" alt="Gloss Theory demo website on a phone" width="390" height="800" loading="lazy" /></span>
-            </a>
-            <div class="case__body">
-              <p class="case__kind">Auto detailing</p>
-              <h3>Gloss Theory</h3>
-              <p class="case__goal">Show the difference in the paint, then make choosing a package simple.</p>
-              <p class="case__look">Black, red and fast italic type, like a showroom at night.</p>
-              <ul class="product__features"><li>A before-and-after slider works by touch, mouse or keyboard</li><li>Packages sit side by side so they are easy to compare</li><li>Choosing a package fills it in on the booking request form</li></ul>
-              <p class="spec"><span class="spec__colors" aria-hidden="true"><i style="background:#0c0c0e"></i><i style="background:#f3f3f5"></i><i style="background:#d3201b"></i><i style="background:#18181c"></i><i style="background:#dcdde1"></i></span><span>Set in Saira Condensed and Saira</span></p>
-              <div class="product__actions"><a href="demos/auto-detailing/index.html" class="btn btn--primary">Open the Live Site<span class="sr-only">: Gloss Theory</span></a><a href="contact.html?service=template&amp;package=Auto%20Detailing%20Template" class="link-arrow">I want one like this<span class="sr-only">: Gloss Theory</span></a></div>
+          <article class="build work reveal" id="work-auto-detailing" data-category="other">
+            <div class="case__media">
+              <span class="case__desktop"><img src="assets/templates/auto-detailing.webp" alt="Gloss Theory on a computer: slanted white lettering over a photo of a silver sports car in a dark garage." width="960" height="640" loading="lazy" /></span>
+              <span class="case__phone"><img src="assets/templates/auto-detailing-phone.webp" alt="Gloss Theory on a phone: the car photo sits above the headline and booking button." width="390" height="800" loading="lazy" /></span>
+              <a class="work__open" href="demos/auto-detailing/index.html" tabindex="-1" aria-hidden="true"></a>
             </div>
+            <p class="case__kind">Auto detailing <span>&middot; Fictional sample</span></p>
+            <h3>Gloss Theory</h3>
+            <p class="case__goal">Show the difference in the paint, then make choosing a package simple.</p>
+            <p class="case__look">Black, red and fast italic type, like a showroom at night.</p>
+            <ul class="product__features"><li>A before-and-after slider works by touch, mouse or keyboard</li><li>Packages sit side by side so they are easy to compare</li><li>Choosing a package fills it in on the booking request form</li></ul>
+            <p class="spec"><span class="spec__colors" aria-hidden="true"><i style="background:#0c0c0e"></i><i style="background:#f3f3f5"></i><i style="background:#d3201b"></i><i style="background:#18181c"></i><i style="background:#dcdde1"></i></span><span>Set in Saira Condensed and Saira</span></p>
+            <div class="product__actions"><a href="demos/auto-detailing/index.html" class="btn btn--primary">View Live Demo<span class="sr-only">: Gloss Theory</span></a><a href="contact.html?service=template&amp;package=Auto%20Detailing%20Template" class="link-arrow">I want one like this<span class="sr-only">: Gloss Theory</span></a></div>
           </article>
-          <article class="case case--flip reveal" id="case-roofing" data-category="home">
-            <a class="case__media" href="demos/roofing/index.html" tabindex="-1" aria-hidden="true">
-              <span class="case__desktop"><img src="assets/templates/roofing.webp" alt="Ridgeline Roofing demo website on a computer" width="960" height="640" loading="lazy" /></span>
-              <span class="case__phone"><img src="assets/templates/roofing-phone.webp" alt="Ridgeline Roofing demo website on a phone" width="390" height="800" loading="lazy" /></span>
-            </a>
-            <div class="case__body">
-              <p class="case__kind">Roofing</p>
-              <h3>Ridgeline Roofing</h3>
-              <p class="case__goal">Turn worry about a leak or an old roof into an inspection request.</p>
-              <p class="case__look">Slate, storm-sky blue and copper, with edges cut like rooflines and overlapping shingles.</p>
-              <ul class="product__features"><li>Numbered markers on a house photo show warning signs you can spot from the ground</li><li>Five roofing materials are compared in a table that also reads well on a phone</li><li>The request form asks for address, type of help and preferred day</li></ul>
-              <p class="spec"><span class="spec__colors" aria-hidden="true"><i style="background:#fafcfd"></i><i style="background:#1f2c39"></i><i style="background:#d3e3ee"></i><i style="background:#26364a"></i><i style="background:#3d5268"></i></span><span>Set in Hepta Slab and Hanken Grotesk</span></p>
-              <div class="product__actions"><a href="demos/roofing/index.html" class="btn btn--primary">Open the Live Site<span class="sr-only">: Ridgeline Roofing</span></a><a href="contact.html?service=template&amp;package=Roofing%20Template" class="link-arrow">I want one like this<span class="sr-only">: Ridgeline Roofing</span></a></div>
+          <article class="build work reveal" id="work-roofing" data-category="home">
+            <div class="case__media">
+              <span class="case__desktop"><img src="assets/templates/roofing.webp" alt="Ridgeline Roofing on a computer: a roof-shaped headline panel beside a photo of a roofer in a safety harness." width="960" height="640" loading="lazy" /></span>
+              <span class="case__phone"><img src="assets/templates/roofing-phone.webp" alt="Ridgeline Roofing on a phone: the phone number and hours sit above a roof-shaped headline panel." width="390" height="800" loading="lazy" /></span>
+              <a class="work__open" href="demos/roofing/index.html" tabindex="-1" aria-hidden="true"></a>
             </div>
+            <p class="case__kind">Roofing <span>&middot; Fictional sample</span></p>
+            <h3>Ridgeline Roofing</h3>
+            <p class="case__goal">Turn worry about a leak or an old roof into an inspection request.</p>
+            <p class="case__look">Slate, storm-sky blue and copper, with edges cut like rooflines and overlapping shingles.</p>
+            <ul class="product__features"><li>Numbered markers on a house photo show warning signs you can spot from the ground</li><li>Five roofing materials are compared in a table that also reads well on a phone</li><li>The request form asks for address, type of help and preferred day</li></ul>
+            <p class="spec"><span class="spec__colors" aria-hidden="true"><i style="background:#fafcfd"></i><i style="background:#1f2c39"></i><i style="background:#d3e3ee"></i><i style="background:#26364a"></i><i style="background:#3d5268"></i></span><span>Set in Hepta Slab and Hanken Grotesk</span></p>
+            <div class="product__actions"><a href="demos/roofing/index.html" class="btn btn--primary">View Live Demo<span class="sr-only">: Ridgeline Roofing</span></a><a href="contact.html?service=template&amp;package=Roofing%20Template" class="link-arrow">I want one like this<span class="sr-only">: Ridgeline Roofing</span></a></div>
           </article>
-          </div>
-          <div class="builds">
-          <article class="build reveal" id="case-restaurant" data-category="food">
-            <a class="build__media" href="demos/restaurant/index.html" tabindex="-1" aria-hidden="true"><img src="assets/templates/restaurant.webp" alt="Ember &amp; Oak demo website on a computer" width="960" height="640" loading="lazy" /></a>
-            <p class="case__kind">Restaurant</p>
+          <article class="build work reveal" id="work-restaurant" data-category="food">
+            <div class="case__media">
+              <span class="case__desktop"><img src="assets/templates/restaurant.webp" alt="Ember &amp; Oak on a computer: a dark dining room photo behind the headline, with a Request a table button." width="960" height="640" loading="lazy" /></span>
+              <span class="case__phone"><img src="assets/templates/restaurant-phone.webp" alt="Ember &amp; Oak on a phone: the headline and table request button sit over the dining room photo." width="390" height="800" loading="lazy" /></span>
+              <a class="work__open" href="demos/restaurant/index.html" tabindex="-1" aria-hidden="true"></a>
+            </div>
+            <p class="case__kind">Restaurant <span>&middot; Fictional sample</span></p>
             <h3>Ember &amp; Oak</h3>
             <p class="case__goal">Get a hungry visitor from the first photo to the menu and a table request.</p>
-            <p class="case__look">The full menu is real text with prices, not a PDF to pinch and zoom.</p>
+            <p class="case__look">Deep forest green, cream and amber with an elegant serif, like a dining room after dark.</p>
+            <ul class="product__features"><li>The full menu is real text with prices, not a PDF to pinch and zoom</li><li>The table request asks for a date, time and number of guests</li><li>Gallery photos open full screen</li></ul>
             <p class="spec"><span class="spec__colors" aria-hidden="true"><i style="background:#12211c"></i><i style="background:#eef2e4"></i><i style="background:#eda63a"></i><i style="background:#e7ecdb"></i><i style="background:#17261f"></i></span><span>Set in Gloock and Figtree</span></p>
-            <div class="product__actions"><a href="demos/restaurant/index.html" class="btn btn--ghost">Open the Live Site<span class="sr-only">: Ember &amp; Oak</span></a><a href="contact.html?service=template&amp;package=Restaurant%20Template" class="link-arrow">I want one like this<span class="sr-only">: Ember &amp; Oak</span></a></div>
+            <div class="product__actions"><a href="demos/restaurant/index.html" class="btn btn--primary">View Live Demo<span class="sr-only">: Ember &amp; Oak</span></a><a href="contact.html?service=template&amp;package=Restaurant%20Template" class="link-arrow">I want one like this<span class="sr-only">: Ember &amp; Oak</span></a></div>
           </article>
-          <article class="build reveal" id="case-construction" data-category="home">
-            <a class="build__media" href="demos/construction/index.html" tabindex="-1" aria-hidden="true"><img src="assets/templates/construction.webp" alt="Keystone Build Co. demo website on a computer" width="960" height="640" loading="lazy" /></a>
-            <p class="case__kind">Construction</p>
+          <article class="build work reveal" id="work-construction" data-category="home">
+            <div class="case__media">
+              <span class="case__desktop"><img src="assets/templates/construction.webp" alt="Keystone Build Co. on a computer: a large headline beside a photo of workers in orange vests on a building site." width="960" height="640" loading="lazy" /></span>
+              <span class="case__phone"><img src="assets/templates/construction-phone.webp" alt="Keystone Build Co. on a phone: the headline and quote button come first, with the building site photo below." width="390" height="800" loading="lazy" /></span>
+              <a class="work__open" href="demos/construction/index.html" tabindex="-1" aria-hidden="true"></a>
+            </div>
+            <p class="case__kind">Construction <span>&middot; Fictional sample</span></p>
             <h3>Keystone Build Co.</h3>
             <p class="case__goal">Help a careful buyer decide whether this builder is worth calling.</p>
-            <p class="case__look">A project gallery sits high on the page, because past work sells the next job.</p>
+            <p class="case__look">Pale concrete gray and safety orange with tall, square-edged lettering.</p>
+            <ul class="product__features"><li>A project gallery sits high on the page, because past work sells the next job</li><li>Written commitments, such as itemized quotes and weekly updates, get their own section</li><li>The quote form asks for the type of project and when it should start</li></ul>
             <p class="spec"><span class="spec__colors" aria-hidden="true"><i style="background:#f1f1ee"></i><i style="background:#1b1d1f"></i><i style="background:#c23f08"></i></span><span>Set in Barlow Condensed and Barlow</span></p>
-            <div class="product__actions"><a href="demos/construction/index.html" class="btn btn--ghost">Open the Live Site<span class="sr-only">: Keystone Build Co.</span></a><a href="contact.html?service=template&amp;package=Construction%20Template" class="link-arrow">I want one like this<span class="sr-only">: Keystone Build Co.</span></a></div>
+            <div class="product__actions"><a href="demos/construction/index.html" class="btn btn--primary">View Live Demo<span class="sr-only">: Keystone Build Co.</span></a><a href="contact.html?service=template&amp;package=Construction%20Template" class="link-arrow">I want one like this<span class="sr-only">: Keystone Build Co.</span></a></div>
           </article>
-          <article class="build reveal" id="case-coffee-shop" data-category="food">
-            <a class="build__media" href="demos/coffee-shop/index.html" tabindex="-1" aria-hidden="true"><img src="assets/templates/coffee-shop.webp" alt="Second Street Coffee demo website on a computer" width="960" height="640" loading="lazy" /></a>
-            <p class="case__kind">Coffee shop</p>
+          <article class="build work reveal" id="work-coffee-shop" data-category="food">
+            <div class="case__media">
+              <span class="case__desktop"><img src="assets/templates/coffee-shop.webp" alt="Second Street Coffee on a computer: a red striped awning, today's opening hours and a coffee cup seen from above." width="960" height="640" loading="lazy" /></span>
+              <span class="case__phone"><img src="assets/templates/coffee-shop-phone.webp" alt="Second Street Coffee on a phone: today's opening hours and address sit right under the headline." width="390" height="800" loading="lazy" /></span>
+              <a class="work__open" href="demos/coffee-shop/index.html" tabindex="-1" aria-hidden="true"></a>
+            </div>
+            <p class="case__kind">Coffee shop <span>&middot; Fictional sample</span></p>
             <h3>Second Street Coffee</h3>
             <p class="case__goal">Get people through the door, and collect catering and large orders.</p>
-            <p class="case__look">Today's opening hours are the first thing you see, and they change with the day.</p>
+            <p class="case__look">Tomato red and soft pink with round, chunky lettering under a striped shop awning.</p>
+            <ul class="product__features"><li>Today's opening hours are the first thing you see, and they change with the day</li><li>The menu and its prices are on the page, grouped into hot, cold and food</li><li>The large order form asks for the date, group size, and pickup or delivery</li></ul>
             <p class="spec"><span class="spec__colors" aria-hidden="true"><i style="background:#ffffff"></i><i style="background:#3a100b"></i><i style="background:#ffdcdc"></i><i style="background:#d1301f"></i></span><span>Set in Bagel Fat One and Figtree</span></p>
-            <div class="product__actions"><a href="demos/coffee-shop/index.html" class="btn btn--ghost">Open the Live Site<span class="sr-only">: Second Street Coffee</span></a><a href="contact.html?service=template&amp;package=Coffee%20Shop%20Template" class="link-arrow">I want one like this<span class="sr-only">: Second Street Coffee</span></a></div>
+            <div class="product__actions"><a href="demos/coffee-shop/index.html" class="btn btn--primary">View Live Demo<span class="sr-only">: Second Street Coffee</span></a><a href="contact.html?service=template&amp;package=Coffee%20Shop%20Template" class="link-arrow">I want one like this<span class="sr-only">: Second Street Coffee</span></a></div>
           </article>
-          <article class="build reveal" id="case-landscaping" data-category="home">
-            <a class="build__media" href="demos/landscaping/index.html" tabindex="-1" aria-hidden="true"><img src="assets/templates/landscaping.webp" alt="Fern &amp; Field demo website on a computer" width="960" height="640" loading="lazy" /></a>
-            <p class="case__kind">Landscaping</p>
+          <article class="build work reveal" id="work-landscaping" data-category="home">
+            <div class="case__media">
+              <span class="case__desktop"><img src="assets/templates/landscaping.webp" alt="Fern &amp; Field on a computer: a green serif headline above a wide photo of a rose-lined garden path." width="960" height="640" loading="lazy" /></span>
+              <span class="case__phone"><img src="assets/templates/landscaping-phone.webp" alt="Fern &amp; Field on a phone: the headline and quote button above a rounded photo of the garden path." width="390" height="800" loading="lazy" /></span>
+              <a class="work__open" href="demos/landscaping/index.html" tabindex="-1" aria-hidden="true"></a>
+            </div>
+            <p class="case__kind">Landscaping <span>&middot; Fictional sample</span></p>
             <h3>Fern &amp; Field</h3>
             <p class="case__goal">Let the gardens do the selling, then make asking for a quote easy.</p>
-            <p class="case__look">A service area list answers "do you come to me?" before anyone has to ask.</p>
+            <p class="case__look">Leafy greens and a rose accent, with a soft serif and rounded garden photos.</p>
+            <ul class="product__features"><li>A service area list answers "do you come to me?" before anyone has to ask</li><li>Garden photos open full screen</li><li>The quote form asks for a ZIP code and the type of work</li></ul>
             <p class="spec"><span class="spec__colors" aria-hidden="true"><i style="background:#fbfdf6"></i><i style="background:#1c3323"></i><i style="background:#b52f58"></i><i style="background:#1f4d2b"></i><i style="background:#e2efcf"></i></span><span>Set in Young Serif and Nunito Sans</span></p>
-            <div class="product__actions"><a href="demos/landscaping/index.html" class="btn btn--ghost">Open the Live Site<span class="sr-only">: Fern &amp; Field</span></a><a href="contact.html?service=template&amp;package=Landscaping%20Template" class="link-arrow">I want one like this<span class="sr-only">: Fern &amp; Field</span></a></div>
+            <div class="product__actions"><a href="demos/landscaping/index.html" class="btn btn--primary">View Live Demo<span class="sr-only">: Fern &amp; Field</span></a><a href="contact.html?service=template&amp;package=Landscaping%20Template" class="link-arrow">I want one like this<span class="sr-only">: Fern &amp; Field</span></a></div>
           </article>
-          <article class="build reveal" id="case-fitness" data-category="care">
-            <a class="build__media" href="demos/fitness/index.html" tabindex="-1" aria-hidden="true"><img src="assets/templates/fitness.webp" alt="Ironwood Strength demo website on a computer" width="960" height="640" loading="lazy" /></a>
-            <p class="case__kind">Fitness</p>
+          <article class="build work reveal" id="work-fitness" data-category="care">
+            <div class="case__media">
+              <span class="case__desktop"><img src="assets/templates/fitness.webp" alt="Ironwood Strength on a computer: a lilac page with a heavy black headline beside a tinted photo of a man training." width="960" height="640" loading="lazy" /></span>
+              <span class="case__phone"><img src="assets/templates/fitness-phone.webp" alt="Ironwood Strength on a phone: the headline and free visit button above the training photo." width="390" height="800" loading="lazy" /></span>
+              <a class="work__open" href="demos/fitness/index.html" tabindex="-1" aria-hidden="true"></a>
+            </div>
+            <p class="case__kind">Fitness <span>&middot; Fictional sample</span></p>
             <h3>Ironwood Strength</h3>
             <p class="case__goal">Get someone who has never trained before to request a free visit.</p>
-            <p class="case__look">The weekly class timetable fits a phone without scrolling sideways.</p>
+            <p class="case__look">Lilac and near-black with extra-wide, heavy lettering.</p>
+            <ul class="product__features"><li>The weekly class timetable fits a phone without scrolling sideways</li><li>A one-hour session is explained step by step, so beginners know what to expect</li><li>Choosing a membership fills it in on the free visit form</li></ul>
             <p class="spec"><span class="spec__colors" aria-hidden="true"><i style="background:#dcd2f6"></i><i style="background:#0e0b14"></i><i style="background:#f4f0fd"></i></span><span>Set in Archivo</span></p>
-            <div class="product__actions"><a href="demos/fitness/index.html" class="btn btn--ghost">Open the Live Site<span class="sr-only">: Ironwood Strength</span></a><a href="contact.html?service=template&amp;package=Fitness%20Template" class="link-arrow">I want one like this<span class="sr-only">: Ironwood Strength</span></a></div>
+            <div class="product__actions"><a href="demos/fitness/index.html" class="btn btn--primary">View Live Demo<span class="sr-only">: Ironwood Strength</span></a><a href="contact.html?service=template&amp;package=Fitness%20Template" class="link-arrow">I want one like this<span class="sr-only">: Ironwood Strength</span></a></div>
           </article>
-          <article class="build reveal" id="case-cleaning" data-category="home">
-            <a class="build__media" href="demos/cleaning/index.html" tabindex="-1" aria-hidden="true"><img src="assets/templates/cleaning.webp" alt="Brightnest demo website on a computer" width="960" height="640" loading="lazy" /></a>
-            <p class="case__kind">Cleaning</p>
+          <article class="build work reveal" id="work-cleaning" data-category="home">
+            <div class="case__media">
+              <span class="case__desktop"><img src="assets/templates/cleaning.webp" alt="Brightnest on a computer: a mint green page with a hand in a pink glove holding a yellow spray bottle." width="960" height="640" loading="lazy" /></span>
+              <span class="case__phone"><img src="assets/templates/cleaning-phone.webp" alt="Brightnest on a phone: a short headline and two buttons above the yellow spray bottle." width="390" height="800" loading="lazy" /></span>
+              <a class="work__open" href="demos/cleaning/index.html" tabindex="-1" aria-hidden="true"></a>
+            </div>
+            <p class="case__kind">Cleaning <span>&middot; Fictional sample</span></p>
             <h3>Brightnest</h3>
             <p class="case__goal">Speak to homeowners and office managers without confusing either one.</p>
-            <p class="case__look">Homes and workplaces each get their own list of services.</p>
+            <p class="case__look">Fresh mint, magenta and yellow with big, friendly headlines.</p>
+            <ul class="product__features"><li>Homes and workplaces each get their own list of services</li><li>Example prices are on the page, and choosing one fills in the quote form</li><li>The form asks what kind of cleaning and how often</li></ul>
             <p class="spec"><span class="spec__colors" aria-hidden="true"><i style="background:#ffffff"></i><i style="background:#2a1b3d"></i><i style="background:#a8127a"></i><i style="background:#a9e5d6"></i><i style="background:#ffd84d"></i></span><span>Set in Bricolage Grotesque and Instrument Sans</span></p>
-            <div class="product__actions"><a href="demos/cleaning/index.html" class="btn btn--ghost">Open the Live Site<span class="sr-only">: Brightnest</span></a><a href="contact.html?service=template&amp;package=Cleaning%20Company%20Template" class="link-arrow">I want one like this<span class="sr-only">: Brightnest</span></a></div>
+            <div class="product__actions"><a href="demos/cleaning/index.html" class="btn btn--primary">View Live Demo<span class="sr-only">: Brightnest</span></a><a href="contact.html?service=template&amp;package=Cleaning%20Company%20Template" class="link-arrow">I want one like this<span class="sr-only">: Brightnest</span></a></div>
           </article>
-          </div>
         </div>
-        <p class="notice">Every business shown is fictional, and the forms in the demos don't send anything. Photos are stock images.</p>
+        <p class="notice">Every business shown is fictional, and the forms in the demos don't send anything. Photos are stock images. Found one you like? <a href="templates.html">See what each template includes</a>.</p>
       </div>
     </section>
 

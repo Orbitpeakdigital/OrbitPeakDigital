@@ -983,3 +983,13 @@ li > .pending-note, p > .pending-note { display: inline-block; margin: 0 0 0 .5r
   .order__steps li::before { position: absolute; left: 0; top: 0; margin: 0; }
   .product__peek { padding: 12px; }
 }
+
+/* Portfolio gallery: every sample website uses the same entry */
+.builds--all { margin-top: 0; }
+.work { display: flex; flex-direction: column; min-width: 0; }
+.work .case__media { margin-bottom: 26px; }
+.work__open { position: absolute; inset: 0; z-index: 1; }
+.work .case__kind span { color: var(--text-muted); font-weight: 400; }
+.work .product__features { margin: 18px 0 0; }
+.work .product__actions { margin-top: auto; padding-top: 24px; }
+@media (max-width: 640px) { .work .case__phone { border-width: 3px; border-radius: 14px; } }

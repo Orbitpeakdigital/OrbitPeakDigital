@@ -231,8 +231,9 @@
           fields.forEach((field) => field.removeAttribute("aria-invalid"));
           setStatus(`Thanks! Your project details have been sent. We'll reply to ${sentTo}.`, "success");
         } else {
-          const data = await res.json().catch(() => ({}));
-          const detail = Array.isArray(data.errors) ? data.errors.map((err) => err.message).join(" ") : "";
+          const data = await res.json().catch(() => null);
+          const reasons = data && Array.isArray(data.errors) ? data.errors.map((err) => err.message).filter(Boolean) : [];
+          const detail = reasons.map((text) => (/[.!?]$/.test(text) ? text : `${text}.`)).join(" ");
           setStatus(`Sorry, your message could not be sent. ${detail} Please try again in a moment, or email lindberg@orbitpeakdigital.com.`.replace(/\s+/g, " "), "error");
         }
       } catch {
