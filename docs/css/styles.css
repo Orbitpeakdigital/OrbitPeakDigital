@@ -657,6 +657,7 @@ li > .pending-note, p > .pending-note { display: inline-block; margin: 0 0 0 .5r
 .btn[aria-disabled="true"] { opacity: .6; cursor: progress; transform: none; }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .contact-info__item a { overflow-wrap: anywhere; }
+.contact-info__item a[href^="mailto:"], .contact-info__item a[href^="tel:"] { display: inline-block; padding-block: 11px; margin-block: -11px; }
 .contact-info__item .pending-note { color: #fbbf24; font-size: .72rem; }
 .contact-info__item span:not(.pending-note):not(.service-card__icon) { display: block; }
 .contact-info__item .service-card__icon { flex: none; margin: 0; color: var(--blue-bright); }
@@ -896,7 +897,11 @@ li > .pending-note, p > .pending-note { display: inline-block; margin: 0 0 0 .5r
   .timeline__icon { position: absolute; left: 0; top: 0; margin: 0; }
   .timeline__step:not(:last-child)::before, .timeline__step:nth-child(2)::before { display: block; top: 64px; bottom: 8px; left: 28px; right: auto; width: 1px; height: auto; background: linear-gradient(var(--blue), var(--line-strong)); }
   .delivery { margin-top: 52px; padding-top: 44px; }
-  .ba .product__actions .btn, .cta__actions .btn, .delivery .btn { flex: 1 1 100%; }
+  .ba .product__actions .btn, .cta__actions .btn, .delivery .btn, .contact-info__actions .btn { flex: 1 1 100%; }
+  .footer ul { gap: 0; }
+  .footer ul a { display: inline-block; padding-block: 11px; }
+  .footer__bottom a, .footer .brand { display: inline-flex; align-items: center; min-height: 44px; }
+  .footer ul li:not(:has(a)) { padding-block: 11px; }
 }
 
 /* 16. How we work, contact form details ---------------------------------- */

@@ -181,7 +181,7 @@
 
     const fields = [...form.querySelectorAll("[required]")];
     const showError = (field) => {
-      const error = document.getElementById(field.getAttribute("aria-describedby"));
+      const error = document.getElementById(field.getAttribute("aria-describedby").split(" ").pop()); // the error id comes last
       const value = field.value.trim();
       const valid = field.checkValidity() && value.length >= Math.max(1, field.minLength || 0) &&
         (field.type !== "email" || /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(value));

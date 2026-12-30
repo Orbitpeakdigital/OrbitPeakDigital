@@ -288,7 +288,8 @@
             </div>
             <div class="field">
               <label for="message">Project description <span class="req" aria-hidden="true">*</span></label>
-              <textarea id="message" name="message" required minlength="10" maxlength="5000" placeholder="What does your business do, and what should your website help with? If you already have a website, include its address." aria-describedby="message-error" data-error="Please tell us a little about your project (at least 10 characters)."></textarea>
+              <textarea id="message" name="message" required minlength="10" maxlength="5000" aria-describedby="message-hint message-error" data-error="Please tell us a little about your project (at least 10 characters)."></textarea>
+              <p class="field__hint" id="message-hint">What does your business do, and what should your website help with? If you already have a website, include its address.</p>
               <p class="field__error" id="message-error"></p>
             </div>
             <fieldset class="details" id="template-details" hidden disabled>
