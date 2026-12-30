@@ -50,6 +50,7 @@ h3 { font-size: 1.35rem; font-weight: 800; font-stretch: 112%; line-height: 1.2;
 .timetable td p { display: flex; flex-wrap: wrap; gap: 0 12px; line-height: 1.5; }
 .timetable td p + p { margin-top: 8px; }
 .timetable b { font-weight: 700; color: #fff; min-width: 7.2em; }
+.timetable td { overflow-wrap: anywhere; hyphens: auto; }
 .none { color: #9d92b5; }
 
 #prices { background: var(--paper); }
@@ -90,6 +91,7 @@ h3 { font-size: 1.35rem; font-weight: 800; font-stretch: 112%; line-height: 1.2;
 .hours h3 { margin-bottom: 14px; }
 .foot { background: var(--ink); color: var(--bg); --focus: #fff; border-top: 1px solid #5c5370; }
 .foot .wrap { display: flex; justify-content: space-between; gap: 20px; padding-block: 24px; }
+.foot__info { --foot-line: #5c5370; } .foot__name { font-weight: 900; font-stretch: 125%; letter-spacing: -.035em; font-size: 1.35rem; } .foot__info a { font-weight: 700; }
 
 @media (max-width: 900px) {
   .classes h2 { position: static; }

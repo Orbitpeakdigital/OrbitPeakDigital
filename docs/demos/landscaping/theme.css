@@ -4,6 +4,7 @@ h2 { font-size: clamp(2.1rem, 4.4vw, 3.5rem); }
 h3 { font-size: 1.5rem; }
 .logo { color: var(--leaf); font-size: 1.6rem; }
 .site-header__in { min-height: 88px; }
+html { scroll-padding-top: 104px; } /* this header is taller than the others */
 
 .hero { display: grid; grid-template-columns: 1.5fr 1fr; gap: 32px 64px; align-items: end; padding-top: clamp(36px, 5vw, 72px); }
 .hero h1 { font-size: clamp(2.8rem, 6.8vw, 5.8rem); line-height: 1; }
@@ -20,10 +21,34 @@ h3 { font-size: 1.5rem; }
 
 .gardens { background: var(--leaf); color: #f2f8e8; --focus: #ffb3c8; }
 .gardens h2 { color: #f2f8e8; } .gardens .lead p { color: #cfe0c4; }
-.gardens__grid { display: grid; grid-template-columns: 1fr 1.25fr 1fr; grid-auto-rows: 420px; gap: 18px; }
+.gardens__grid { display: grid; grid-template: 400px 300px / repeat(24, minmax(0, 1fr)); gap: 18px; }
+.gardens .shot { grid-column: span 7; }
+.gardens .shot:nth-child(2) { grid-column: span 9; } .gardens .shot:nth-child(3) { grid-column: span 8; } .gardens .shot:nth-child(3) img { object-position: 22% 50%; }
+.gardens .shot:nth-child(5) { grid-column: span 11; } .gardens .shot:nth-child(6) { grid-column: span 6; }
 .gardens .shot { display: flex; flex-direction: column; border-radius: 22px; background: #143820; }
 .gardens .shot img { flex: 1; min-height: 0; border-radius: 22px 22px 0 0; }
-.gardens .shot span { display: block; position: relative; padding: 12px 20px 14px; background: #143820; }
+.gardens .shot span { display: block; position: relative; padding: 12px 16px 14px; background: #143820; text-wrap: balance; }
+
+/* Season by season: one branch that buds, leafs out, turns and rests. The woody line is a repeating picture, so it runs past both edges of the screen. */
+.seasons { position: relative; z-index: 0; overflow: hidden; background: var(--pale); padding-bottom: clamp(64px, 8vw, 112px); }
+.seasons .lead { margin-bottom: 8px; }
+.seasons__art { position: absolute; }
+.seasons__list { display: grid; grid-template-columns: repeat(4, 1fr); }
+.season { --seg: 100%; position: relative; }
+.season::before { content: ""; position: absolute; z-index: -1; top: 0; left: calc(var(--seg) * -4); width: calc(var(--seg) * 12); aspect-ratio: 24; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 150'%3E%3Cpath d='M-10 98.4L0 96C50 84 100 66 150 80S250 108 300 96L310 93.6' fill='none' stroke='%236d4f35' stroke-width='5'/%3E%3C/svg%3E") 0 0 / calc(100% / 12) 100%; }
+.branch { display: block; width: var(--seg); aspect-ratio: 2; overflow: visible; }
+.branch__twig { fill: none; stroke: #6d4f35; stroke-width: 2.6; stroke-linecap: round; }
+.branch__snow { fill: none; stroke: #fff; stroke-width: 5; stroke-linecap: round; }
+.branch__berries { fill: var(--brand); }
+.season--spring { --leaf-a: #8cbf4a; --leaf-b: #6aa53a; }
+.season--summer { --leaf-a: #2f7440; --leaf-b: #4f9445; }
+.season--fall { --leaf-a: #d2801a; --leaf-b: #b2481c; --leaf-c: #c79c1e; }
+.season--winter { --leaf-a: #8fa39b; }
+.season h3 { margin-top: 10px; font-size: clamp(1.8rem, 2.7vw, 2.4rem); }
+.season > p, .season > ul { padding-right: 32px; }
+.season > p { margin: 10px 0 16px; }
+.season > ul li { position: relative; padding: 7px 0 7px 28px; line-height: 1.45; font-weight: 700; }
+.season > ul li::before { content: ""; position: absolute; left: 2px; top: .85em; width: 14px; height: 14px; border-radius: 0 100%; background: var(--leaf-a); }
 
 .about { display: grid; grid-template-columns: 1fr 1.1fr; gap: 40px clamp(40px, 7vw, 96px); align-items: center; }
 .about p { margin-top: 20px; font-size: 1.12rem; }
@@ -42,12 +67,23 @@ h3 { font-size: 1.5rem; }
 .quote .form { padding: clamp(24px, 3.4vw, 44px); border-radius: 28px; background: #eff6e4; }
 .foot { background: var(--leaf); color: #f2f8e8; --focus: #ffb3c8; }
 .foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; padding-block: 26px; }
+.foot__info { --foot-line: #4d7a58; color: #cfe0c4; } .foot__name, .foot__info a { color: #f2f8e8; } .foot__name { font-size: 1.6rem; }
 
 @media (max-width: 860px) {
   .hero, .about, .areas__in, .quote { grid-template-columns: 1fr; }
   .services { grid-template-columns: 1fr; }
   .more { grid-template-columns: 1fr; }
-  .gardens__grid { grid-template-columns: 1fr 1fr; grid-auto-rows: 260px; }
-  .gardens .shot:nth-child(2) { grid-area: 1 / 1 / 2 / 3; }
+  .gardens__grid { grid-template: none / 1fr 1fr; grid-auto-rows: 280px; grid-auto-flow: dense; }
+  .gardens .shot, .gardens .shot:nth-child(n + 3) { grid-column: auto; }
+  .gardens .shot:nth-child(2), .gardens .shot:nth-child(5) { grid-column: 1 / -1; }
+  .seasons__list { grid-template-columns: 1fr 1fr; row-gap: 44px; }
 }
-@media (max-width: 560px) { .gardens__grid { grid-template-columns: 1fr; } .gardens .shot:nth-child(2) { grid-area: auto; } .areas ul { font-size: 1.15rem; gap: 0 20px; } }
+@media (max-width: 560px) {
+  .gardens__grid { grid-auto-rows: auto; gap: 12px; }
+  .gardens .shot img { flex: none; height: 150px; } .gardens .shot:nth-child(2) img { height: 220px; }
+  .gardens .shot span { flex: 1; padding: 10px 14px 12px; font-size: .95rem; line-height: 1.4; }
+  .seasons__list { grid-template-columns: 1fr; row-gap: 28px; }
+  .season { --seg: 250px; }
+  .season > p, .season > ul { padding-right: 0; }
+  .areas ul { font-size: 1.15rem; gap: 0 20px; }
+}

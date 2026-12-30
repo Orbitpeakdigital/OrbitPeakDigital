@@ -13,7 +13,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&amp;family=Gloock&amp;display=swap" />
   <link rel="stylesheet" href="../shared/base.css" />
   <link rel="stylesheet" href="theme.css" />
-  <style>:root { --font-display: "Gloock"; --font-body: "Figtree"; --bg: #12211c; --ink: #eef2e4; --muted: #b9c5b6; --line: #33463e; --brand: #eda63a; --brand-dark: #ffc163; --on-brand: #1b1406; --paper: #e7ecdb; --paper-ink: #17261f; --field-bg: #1b2e27; --field-line: #6d8377; --error: #ffb09c; --button-radius: 2px; --field-radius: 2px; }</style>
+  <style>:root { --font-display: "Gloock", "Display Fallback"; --font-body: "Figtree"; --bg: #12211c; --ink: #eef2e4; --muted: #b9c5b6; --line: #33463e; --brand: #eda63a; --brand-dark: #ffc163; --on-brand: #1b1406; --paper: #e7ecdb; --paper-ink: #17261f; --field-bg: #1b2e27; --field-line: #6d8377; --error: #ffb09c; --button-radius: 2px; --field-radius: 2px; }</style>
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body id="top">
@@ -41,7 +41,7 @@
   </header>
   <main id="main" tabindex="-1">
     <section class="hero">
-      <img class="cover" src="images/hero.webp" alt="Dining room with wooden chairs, warm wall panels and tall windows" fetchpriority="high" width="1600" height="1067" />
+      <img class="cover" src="images/hero.webp" alt="Dining room with wooden chairs, warm wall panels and tall windows" fetchpriority="high" sizes="100vw" width="1600" height="1067" srcset="images/hero-800.webp 800w, images/hero.webp 1600w" />
       <div class="wrap hero__text">
         <h1>Dinner, cooked over the fire</h1>
         <p>Seasonal plates, a short wine list and a room made for long evenings.</p>
@@ -52,9 +52,9 @@
       <div class="wrap">
         <div class="menu-intro"><h2>The menu</h2><p>Our menu follows the season. Tell us about allergies when you book and we'll guide you through it.</p></div>
         <div class="dishes">
-          <a class="shot rise" href="images/shared-plates.webp" data-photo="Plates for the table"><img src="images/shared-plates.webp" alt="Three plates of roast meat, salad and toast on a wooden table" loading="lazy" width="1100" height="734" /></a>
-          <a class="shot rise" href="images/pasta.webp" data-photo="Garden pasta"><img src="images/pasta.webp" alt="Bow-tie pasta with tomatoes and salad leaves" loading="lazy" width="1100" height="734" /></a>
-          <a class="shot rise" href="images/dessert.webp" data-photo="Burnt caramel brownie"><img src="images/dessert.webp" alt="Caramel being poured over ice cream and a brownie" loading="lazy" width="1100" height="1375" /></a>
+          <a class="shot rise" href="images/shared-plates.webp" data-photo="Plates for the table"><img src="images/shared-plates.webp" alt="Three plates of roast meat, salad and toast on a wooden table" loading="lazy" width="1100" height="734" srcset="images/shared-plates-800.webp 800w, images/shared-plates.webp 1100w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" /></a>
+          <a class="shot rise" href="images/pasta.webp" data-photo="Garden pasta"><img src="images/pasta.webp" alt="Bow-tie pasta with tomatoes and salad leaves" loading="lazy" width="1100" height="734" srcset="images/pasta-800.webp 800w, images/pasta.webp 1100w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" /></a>
+          <a class="shot rise" href="images/dessert.webp" data-photo="Burnt caramel brownie"><img src="images/dessert.webp" alt="Caramel being poured over ice cream and a brownie" loading="lazy" width="1100" height="1375" srcset="images/dessert-800.webp 800w, images/dessert.webp 1100w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" /></a>
         </div>
         <div class="courses">
           <section class="course">
@@ -94,7 +94,7 @@
     </section>
     <section class="band" id="about">
       <div class="wrap kitchen">
-        <img class="rise" src="images/chef.webp" alt="Chef finishing a dish under copper heat lamps" loading="lazy" width="1100" height="1693" />
+        <img class="rise" src="images/chef.webp" alt="Chef finishing a dish under copper heat lamps" loading="lazy" width="1100" height="1693" srcset="images/chef-800.webp 800w, images/chef.webp 1100w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" />
         <div>
           <h2>One fire, one small kitchen</h2>
           <p>Everything on our menu passes through the wood oven or over the grill at some point in the day. It is slower than a gas burner, and it is the reason the food tastes the way it does.</p>
@@ -105,9 +105,9 @@
     <section id="gallery" aria-labelledby="gallery-title">
       <div class="wrap"><h2 id="gallery-title">In the room</h2></div>
       <div class="room">
-        <a class="shot" href="images/dining-room.webp" data-photo="The main room"><img src="images/dining-room.webp" alt="Bright double-height dining room with an open bar" loading="lazy" width="1100" height="825" /><span>The main room</span></a>
-        <a class="shot" href="images/dinner-service.webp" data-photo="Evening service"><img src="images/dinner-service.webp" alt="Plated starter and wine glasses on a dark table" loading="lazy" width="1100" height="734" /><span>Evening service</span></a>
-        <a class="shot" href="images/terrace.webp" data-photo="The terrace"><img src="images/terrace.webp" alt="Covered terrace with tables overlooking the water" loading="lazy" width="1100" height="825" /><span>The terrace</span></a>
+        <a class="shot" href="images/dining-room.webp" data-photo="The main room"><img src="images/dining-room.webp" alt="Bright double-height dining room with an open bar" loading="lazy" width="1100" height="825" srcset="images/dining-room-800.webp 800w, images/dining-room.webp 1100w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" /><span>The main room</span></a>
+        <a class="shot" href="images/dinner-service.webp" data-photo="Evening service"><img src="images/dinner-service.webp" alt="Plated starter and wine glasses on a dark table" loading="lazy" width="1100" height="734" srcset="images/dinner-service-800.webp 800w, images/dinner-service.webp 1100w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" /><span>Evening service</span></a>
+        <a class="shot" href="images/terrace.webp" data-photo="The terrace"><img src="images/terrace.webp" alt="Covered terrace with tables overlooking the water" loading="lazy" width="1100" height="825" srcset="images/terrace-800.webp 800w, images/terrace.webp 1100w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" /><span>The terrace</span></a>
       </div>
     </section>
     <section class="band paper" id="services">
@@ -132,8 +132,8 @@
     <section class="band reserve" id="reserve">
       <div class="wrap reserve__in">
         <div><h2>Request a table</h2><p>Send us your details and we'll reply to confirm. Your table is not booked until you hear from us. For groups of nine or more, please call.</p><p><a href="tel:+15555550142">Call (555) 555-0142</a></p></div>
-        <form class="form" data-form action="" method="POST">
-          <p class="form__demo">Demo form: you can try it, but nothing is sent.</p>
+        <form class="form" data-form method="POST">
+          <p class="form__demo">Demo form: <span class="js-only">you can try it, but </span>nothing is sent.</p>
           <p class="form__hint">Fields marked * are required.</p>
           <div class="form__grid">
             <div class="field">
@@ -192,18 +192,26 @@
             </div>
           </div>
           <div class="trap" aria-hidden="true"><label for="f-gotcha">Leave this empty</label><input id="f-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off" /></div>
-          <button type="submit" class="button">Send request</button>
+          <button type="submit" class="button" disabled>Send request</button>
           <p class="form__status" role="status" tabindex="-1" data-success="Thank you. We have your request and will reply to confirm your table."></p>
-          <noscript><p class="form__hint">This form needs JavaScript. Please call or email us instead.</p></noscript>
+          <noscript><p class="form__hint">To try this form, turn on JavaScript.</p></noscript>
         </form>
       </div>
     </section>
   </main>
-  <footer class="wrap foot"><p>&copy; <span data-year>2026</span> Ember &amp; Oak</p><p>123 Example Street, Your City, ST 00000</p><p><a href="#top">Back to top</a></p></footer>
+  <footer class="wrap foot">
+    <div class="foot__info">
+      <p class="foot__name">Ember &amp; Oak</p>
+      <address>123 Example Street<br />Your City, ST 00000</address>
+      <p><a href="tel:+15555550142">(555) 555-0142</a><br /><a href="mailto:hello@example.com">hello@example.com</a></p>
+      <div><p>Monday: Closed</p><p>Tuesday to Thursday: 5pm – 10pm</p><p>Friday &amp; Saturday: 5pm – 11pm</p><p>Sunday: 12pm – 8pm</p></div>
+    </div>
+    <p>&copy; <span data-year>2026</span> Ember &amp; Oak</p><p><a href="#top">Back to top</a></p></footer>
   <aside class="demo-end" aria-label="Order this template">
     <p class="demo-end__title">Like this design?</p>
     <p>We can set up the Restaurant template with your logo, colors and content, <strong>from $39</strong> one-time. A working contact form is included from the Professional package ($69).</p>
     <p class="demo-end__links"><a class="demo-btn demo-btn--go" href="../../contact.html?service=template&amp;package=Restaurant%20Template">Get this template</a><a class="demo-btn" href="../../templates.html#template-restaurant"><span aria-hidden="true">&larr;</span> Back to all templates</a></p>
+    <a class="demo-btn demo-btn--go demo-float" href="../../contact.html?service=template&amp;package=Restaurant%20Template">Get this template</a>
   </aside>
   <dialog class="lightbox" aria-label="Photo viewer">
     <button type="button" class="lightbox__btn lightbox__close" data-close>Close</button>

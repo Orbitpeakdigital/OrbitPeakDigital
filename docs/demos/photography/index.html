@@ -41,7 +41,7 @@
   </header>
   <main id="main" tabindex="-1">
     <section class="opening">
-      <a class="shot opening__wide" href="images/sunset-family.webp" data-photo="Family, at sunset (sample photo)"><img src="images/sunset-family.webp" alt="Large family holding hands in a line on a beach, seen from behind at sunset" fetchpriority="high" width="1600" height="1066" /></a>
+      <a class="shot opening__wide" href="images/sunset-family.webp" data-photo="Family, at sunset (sample photo)"><img src="images/sunset-family.webp" alt="Large family holding hands in a line on a beach, seen from behind at sunset" fetchpriority="high" width="1600" height="1066" srcset="images/sunset-family-800.webp 800w, images/sunset-family.webp 1600w" sizes="(max-width: 480px) 50vw, 100vw" /></a>
       <div class="opening__text">
         <h1>Photographs of the people you want to remember.</h1>
         <div><p>Portraits, families and events, photographed in natural light with very little posing.</p><div class="actions"><a class="button" href="#inquiry">Ask about a date</a><a class="textlink" href="#work">See selected work</a></div></div>
@@ -51,11 +51,11 @@
     <section class="work page" id="work">
       <div class="work__head"><h2>Selected work</h2><p>Choose any photo to see it full screen. This is a demo, so these are sample photos and not work by this business.</p></div>
       <ul class="sheet">
-        <li style="--w:900;--h:1080"><a class="shot" href="images/red-sweater.webp" data-photo="Portrait, downtown (sample photo)"><img src="images/red-sweater.webp" alt="Woman in a red top laughing outdoors in the city" loading="lazy" width="900" height="1080" /></a><p>Portrait, downtown</p></li>
-        <li style="--w:1200;--h:800"><a class="shot" href="images/holding-hands.webp" data-photo="Wedding, in the garden (sample photo)"><img src="images/holding-hands.webp" alt="Bride and groom holding hands, their shadows on the grass behind them" loading="lazy" width="1200" height="800" /></a><p>Wedding, in the garden</p></li>
-        <li style="--w:900;--h:1350"><a class="shot" href="images/white-tee.webp" data-photo="Portrait, in the studio (sample photo)"><img src="images/white-tee.webp" alt="Smiling man in a white T-shirt against a gray wall" loading="lazy" width="900" height="1350" /></a><p>Portrait, in the studio</p></li>
-        <li style="--w:900;--h:1350"><a class="shot" href="images/woodland-family.webp" data-photo="Family, in the woods (sample photo)"><img src="images/woodland-family.webp" alt="Parents and two children in denim jackets sitting in the woods, seen from behind" loading="lazy" width="900" height="1350" /></a><p>Family, in the woods</p></li>
-        <li style="--w:1100;--h:935"><a class="shot" href="images/long-table.webp" data-photo="Event, before the guests arrive (sample photo)"><img src="images/long-table.webp" alt="Long table set for a party with small jars of flowers" loading="lazy" width="1100" height="935" /></a><p>Event, before the guests arrive</p></li>
+        <li style="--w:900;--h:1080"><a class="shot" href="images/red-sweater.webp" data-photo="Portrait, downtown (sample photo)"><img src="images/red-sweater.webp" alt="Woman in a red top laughing outdoors in the city" loading="lazy" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 60vw" width="900" height="1080" /></a><p>Portrait, downtown</p></li>
+        <li style="--w:1200;--h:800"><a class="shot" href="images/holding-hands.webp" data-photo="Wedding, in the garden (sample photo)"><img src="images/holding-hands.webp" alt="Bride and groom holding hands, their shadows on the grass behind them" loading="lazy" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 60vw" width="1200" height="800" srcset="images/holding-hands-800.webp 800w, images/holding-hands.webp 1200w" /></a><p>Wedding, in the garden</p></li>
+        <li style="--w:900;--h:1350"><a class="shot" href="images/white-tee.webp" data-photo="Portrait, in the studio (sample photo)"><img src="images/white-tee.webp" alt="Smiling man in a white T-shirt against a gray wall" loading="lazy" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 60vw" width="900" height="1350" /></a><p>Portrait, in the studio</p></li>
+        <li style="--w:900;--h:1350"><a class="shot" href="images/woodland-family.webp" data-photo="Family, in the woods (sample photo)"><img src="images/woodland-family.webp" alt="Parents and two children in denim jackets sitting in the woods, seen from behind" loading="lazy" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 60vw" width="900" height="1350" /></a><p>Family, in the woods</p></li>
+        <li style="--w:1100;--h:935"><a class="shot" href="images/long-table.webp" data-photo="Event, before the guests arrive (sample photo)"><img src="images/long-table.webp" alt="Long table set for a party with small jars of flowers" loading="lazy" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 60vw" width="1100" height="935" srcset="images/long-table-800.webp 800w, images/long-table.webp 1100w" /></a><p>Event, before the guests arrive</p></li>
       </ul>
     </section>
     <section class="page sessions" id="sessions">
@@ -99,8 +99,8 @@
           <p>Sessions by appointment, Wednesday to Sunday</p>
         </address>
       </div>
-        <form class="form" data-form action="" method="POST">
-          <p class="form__demo">Demo form: you can try it, but nothing is sent.</p>
+        <form class="form" data-form method="POST">
+          <p class="form__demo">Demo form: <span class="js-only">you can try it, but </span>nothing is sent.</p>
           <p class="form__hint">Fields marked * are required.</p>
           <div class="form__grid">
             <div class="field">
@@ -141,17 +141,25 @@
             </div>
           </div>
           <div class="trap" aria-hidden="true"><label for="f-gotcha">Leave this empty</label><input id="f-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off" /></div>
-          <button type="submit" class="button">Send inquiry</button>
+          <button type="submit" class="button" disabled>Send inquiry</button>
           <p class="form__status" role="status" tabindex="-1" data-success="Thank you. We have your inquiry and will reply with our availability."></p>
-          <noscript><p class="form__hint">This form needs JavaScript. Please call or email us instead.</p></noscript>
+          <noscript><p class="form__hint">To try this form, turn on JavaScript.</p></noscript>
         </form>
     </section>
   </main>
-  <footer class="page foot"><p>&copy; <span data-year>2026</span> Juniper Lane Photography</p><p><a href="#top">Back to top</a></p></footer>
+  <footer class="page foot">
+    <div class="foot__info">
+      <p class="foot__name">Juniper Lane Photography</p>
+      <address>123 Example Street, Studio 2<br />Your City, ST 00000</address>
+      <p><a href="tel:+15555550109">(555) 555-0109</a><br /><a href="mailto:hello@example.com">hello@example.com</a></p>
+      <div><p>Sessions by appointment, Wednesday to Sunday</p></div>
+    </div>
+    <p>&copy; <span data-year>2026</span> Juniper Lane Photography</p><p><a href="#top">Back to top</a></p></footer>
   <aside class="demo-end" aria-label="Order this template">
     <p class="demo-end__title">Like this design?</p>
     <p>We can set up the Photography template with your logo, colors and content, <strong>from $39</strong> one-time. A working contact form is included from the Professional package ($69).</p>
     <p class="demo-end__links"><a class="demo-btn demo-btn--go" href="../../contact.html?service=template&amp;package=Photography%20Template">Get this template</a><a class="demo-btn" href="../../templates.html#template-photography"><span aria-hidden="true">&larr;</span> Back to all templates</a></p>
+    <a class="demo-btn demo-btn--go demo-float" href="../../contact.html?service=template&amp;package=Photography%20Template">Get this template</a>
   </aside>
   <dialog class="lightbox" aria-label="Photo viewer">
     <button type="button" class="lightbox__btn lightbox__close" data-close>Close</button>

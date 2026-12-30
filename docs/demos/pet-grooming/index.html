@@ -44,7 +44,7 @@
       <div class="wrap hero__in">
         <h1>All ears for your best friend</h1>
         <p class="hero__text">Baths, haircuts and nail trims for dogs and cats, at a pace they're happy with.</p>
-        <img src="images/hero.webp" alt="Corgi puppy with very large ears sitting against an orange backdrop" fetchpriority="high" width="1200" height="1664" />
+        <img src="images/hero.webp" alt="Corgi puppy with very large ears sitting against an orange backdrop" fetchpriority="high" width="1200" height="1664" srcset="images/hero-800.webp 800w, images/hero.webp 1200w" sizes="(max-width: 480px) 50vw, 100vw" />
         <div class="hero__go">
           <a class="button" href="#book">Request an appointment</a>
           <a class="hero__more" href="#prices">See example prices</a>
@@ -106,9 +106,9 @@
     <section class="wrap pals" id="gallery">
       <div class="pals__head"><h2>Clean, dry and off again</h2><p>Demo photos</p></div>
       <div class="pals__grid">
-        <a class="shot" href="images/running.webp" data-photo="Straight back to the park (sample photo)"><img src="images/running.webp" alt="Small curly white dog running across grass with its ears up" loading="lazy" width="1300" height="867" /></a>
+        <a class="shot" href="images/running.webp" data-photo="Straight back to the park (sample photo)"><img src="images/running.webp" alt="Small curly white dog running across grass with its ears up" loading="lazy" width="1300" height="867" srcset="images/running-800.webp 800w, images/running.webp 1300w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" /></a>
         <a class="shot" href="images/kitten.webp" data-photo="High five (sample photo)"><img src="images/kitten.webp" alt="Fluffy kitten reaching one paw up in the air" loading="lazy" width="1000" height="1263" /></a>
-        <a class="shot" href="images/bath.webp" data-photo="Bath time (sample photo)"><img src="images/bath.webp" alt="Golden retriever looking happy while being washed in a bathtub" loading="lazy" width="1400" height="933" /></a>
+        <a class="shot" href="images/bath.webp" data-photo="Bath time (sample photo)"><img src="images/bath.webp" alt="Golden retriever looking happy while being washed in a bathtub" loading="lazy" width="1400" height="933" srcset="images/bath-800.webp 800w, images/bath.webp 1400w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" /></a>
       </div>
     </section>
     <section class="book" id="book">
@@ -125,8 +125,8 @@
           <h3>Opening hours</h3>
           <dl class="hours"><div><dt>Tuesday to Friday</dt><dd>8 am – 5 pm</dd></div><div><dt>Saturday</dt><dd>9 am – 3 pm</dd></div><div><dt>Sunday and Monday</dt><dd>Closed</dd></div></dl>
         </div>
-        <div class="book__form">        <form class="form" data-form action="" method="POST">
-          <p class="form__demo">Demo form: you can try it, but nothing is sent.</p>
+        <div class="book__form">        <form class="form" data-form method="POST">
+          <p class="form__demo">Demo form: <span class="js-only">you can try it, but </span>nothing is sent.</p>
           <p class="form__hint">Fields marked * are required.</p>
           <div class="form__grid">
             <div class="field field--wide">
@@ -181,18 +181,26 @@
             </div>
           </div>
           <div class="trap" aria-hidden="true"><label for="f-gotcha">Leave this empty</label><input id="f-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off" /></div>
-          <button type="submit" class="button">Send request</button>
+          <button type="submit" class="button" disabled>Send request</button>
           <p class="form__status" role="status" tabindex="-1" data-success="Thank you. We have your request and will reply to confirm a time."></p>
-          <noscript><p class="form__hint">This form needs JavaScript. Please call or email us instead.</p></noscript>
+          <noscript><p class="form__hint">To try this form, turn on JavaScript.</p></noscript>
         </form></div>
       </div>
     </section>
   </main>
-  <footer class="foot"><div class="wrap"><p>&copy; <span data-year>2026</span> Wag &amp; Wander</p><p><a href="#top">Back to top</a></p></div></footer>
+  <footer class="foot"><div class="wrap">
+    <div class="foot__info">
+      <p class="foot__name">Wag &amp; Wander</p>
+      <address>123 Example Street<br />Your City, ST 00000</address>
+      <p><a href="tel:+15555550127">(555) 555-0127</a><br /><a href="mailto:hello@example.com">hello@example.com</a></p>
+      <div><p>Tuesday to Friday: 8 am – 5 pm</p><p>Saturday: 9 am – 3 pm</p><p>Sunday and Monday: Closed</p></div>
+    </div>
+    <p>&copy; <span data-year>2026</span> Wag &amp; Wander</p><p><a href="#top">Back to top</a></p></div></footer>
   <aside class="demo-end" aria-label="Order this template">
     <p class="demo-end__title">Like this design?</p>
     <p>We can set up the Pet Grooming template with your logo, colors and content, <strong>from $39</strong> one-time. A working contact form is included from the Professional package ($69).</p>
     <p class="demo-end__links"><a class="demo-btn demo-btn--go" href="../../contact.html?service=template&amp;package=Pet%20Grooming%20Template">Get this template</a><a class="demo-btn" href="../../templates.html#template-pet-grooming"><span aria-hidden="true">&larr;</span> Back to all templates</a></p>
+    <a class="demo-btn demo-btn--go demo-float" href="../../contact.html?service=template&amp;package=Pet%20Grooming%20Template">Get this template</a>
   </aside>
   <dialog class="lightbox" aria-label="Photo viewer">
     <button type="button" class="lightbox__btn lightbox__close" data-close>Close</button>

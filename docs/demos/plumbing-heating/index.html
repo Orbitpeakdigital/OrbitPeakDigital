@@ -51,8 +51,8 @@
         <div class="van__sub"><p>Call and tell us what's going on.</p><a class="button button--line" href="#visit">Or request a visit online</a></div>
       </div>
       <div class="van__doors">
-        <a href="#plumbing"><img src="images/under-sink.webp" alt="Plumber reaching under a sink to work on the drain pipes" fetchpriority="high" width="1400" height="1050" /><span>Plumbing</span></a>
-        <a href="#heating"><img src="images/thermostat.webp" alt="Round digital thermostat on a white wall" fetchpriority="high" width="1200" height="877" /><span>Heating &amp; cooling</span></a>
+        <a href="#plumbing"><img src="images/under-sink.webp" alt="Plumber reaching under a sink to work on the drain pipes" fetchpriority="high" width="1400" height="1050" srcset="images/under-sink-800.webp 800w, images/under-sink.webp 1400w" sizes="(max-width: 480px) 50vw, 100vw" /><span>Plumbing</span></a>
+        <a href="#heating"><img src="images/thermostat.webp" alt="Round digital thermostat on a white wall" fetchpriority="high" width="1200" height="877" srcset="images/thermostat-800.webp 800w, images/thermostat.webp 1200w" sizes="(max-width: 480px) 50vw, 100vw" /><span>Heating &amp; cooling</span></a>
       </div>
     </section>
     <section class="trades" id="services">
@@ -99,11 +99,11 @@
       </div>
       <div class="about__photos">
         <a class="shot" href="images/outdoor-units.webp" data-photo="Outdoor cooling units (sample photo)"><img src="images/outdoor-units.webp" alt="Large outdoor cooling units with round fans, seen from above" loading="lazy" width="900" height="1080" /></a>
-        <a class="shot" href="images/bath-faucet.webp" data-photo="Bath faucet (sample photo)"><img src="images/bath-faucet.webp" alt="Chrome bath faucet with cross handles over a white tub" loading="lazy" width="1200" height="858" /></a>
+        <a class="shot" href="images/bath-faucet.webp" data-photo="Bath faucet (sample photo)"><img src="images/bath-faucet.webp" alt="Chrome bath faucet with cross handles over a white tub" loading="lazy" width="1200" height="858" srcset="images/bath-faucet-800.webp 800w, images/bath-faucet.webp 1200w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" /></a>
       </div>
       <div class="papers" id="credentials">
         <div><h3>Our credentials</h3><p>Placeholders. Replace each one with details you can prove, or remove it.</p></div>
-        <dl><div><dt>Plumbing license</dt><dd>Your license number</dd></div><div><dt>Heating and cooling license</dt><dd>Your license number</dd></div><div><dt>Insurance</dt><dd>Your insurer and coverage</dd></div></dl>
+        <dl><div><dt>Plumbing license</dt><dd>License 000000 (sample)</dd></div><div><dt>Heating and cooling license</dt><dd>License 000000 (sample)</dd></div><div><dt>Insurance</dt><dd>Insurer name (sample)</dd></div></dl>
       </div>
     </section>
     <section class="areas" id="areas">
@@ -124,8 +124,8 @@
             <p>Monday to Friday, 7:30am – 5pm</p>
           </address>
         </div>
-        <form class="form" data-form action="" method="POST">
-          <p class="form__demo">Demo form: you can try it, but nothing is sent.</p>
+        <form class="form" data-form method="POST">
+          <p class="form__demo">Demo form: <span class="js-only">you can try it, but </span>nothing is sent.</p>
           <p class="form__hint">Fields marked * are required.</p>
           <div class="form__grid">
             <div class="field">
@@ -175,19 +175,27 @@
             </div>
           </div>
           <div class="trap" aria-hidden="true"><label for="f-gotcha">Leave this empty</label><input id="f-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off" /></div>
-          <button type="submit" class="button">Send request</button>
+          <button type="submit" class="button" disabled>Send request</button>
           <p class="form__status" role="status" tabindex="-1" data-success="Thank you. We have your request and will reply to arrange a time."></p>
-          <noscript><p class="form__hint">This form needs JavaScript. Please call or email us instead.</p></noscript>
+          <noscript><p class="form__hint">To try this form, turn on JavaScript.</p></noscript>
         </form>
       </div>
     </section>
   </main>
-  <footer class="foot"><div class="wrap"><p>&copy; <span data-year>2026</span> Clearway Plumbing &amp; Heating</p><p><a href="#top">Back to top</a></p></div></footer>
-  <a class="callbar" href="tel:+15555550147">Call (555) 555-0147</a>
+  <footer class="foot"><div class="wrap">
+    <div class="foot__info">
+      <p class="foot__name">Clearway Plumbing &amp; Heating</p>
+      <address>123 Example Street, Unit 7<br />Your City, ST 00000</address>
+      <p><a href="tel:+15555550147">(555) 555-0147</a><br /><a href="mailto:office@example.com">office@example.com</a></p>
+      <div><p>Monday to Friday, 7:30am – 5pm</p></div>
+    </div>
+    <p>&copy; <span data-year>2026</span> Clearway Plumbing &amp; Heating</p><p><a href="#top">Back to top</a></p></div></footer>
+  <aside class="calls" aria-label="Call us"><a class="callbar" href="tel:+15555550147">Call (555) 555-0147</a></aside>
   <aside class="demo-end" aria-label="Order this template">
     <p class="demo-end__title">Like this design?</p>
     <p>We can set up the Plumbing &amp; Heating template with your logo, colors and content, <strong>from $39</strong> one-time. A working contact form is included from the Professional package ($69).</p>
     <p class="demo-end__links"><a class="demo-btn demo-btn--go" href="../../contact.html?service=template&amp;package=Plumbing%20%26%20Heating%20Template">Get this template</a><a class="demo-btn" href="../../templates.html#template-plumbing-heating"><span aria-hidden="true">&larr;</span> Back to all templates</a></p>
+    <a class="demo-btn demo-btn--go demo-float" href="../../contact.html?service=template&amp;package=Plumbing%20%26%20Heating%20Template">Get this template</a>
   </aside>
   <dialog class="lightbox" aria-label="Photo viewer">
     <button type="button" class="lightbox__btn lightbox__close" data-close>Close</button>

@@ -47,7 +47,7 @@
         <p>Ironwood is a small gym with a coach in every session. Come as you are, start light, and learn each lift properly.</p>
         <div class="actions"><a class="button" href="#visit">Book a free visit</a><a class="button button--line" href="#timetable">See the timetable</a></div>
       </div>
-      <div class="ink hero__photo"><img src="images/hero.webp" alt="Man in a gray long-sleeve shirt pressing the handles of a chest machine" fetchpriority="high" width="1100" height="1461" /></div>
+      <div class="ink hero__photo"><img src="images/hero.webp" alt="Man in a gray long-sleeve shirt pressing the handles of a chest machine" fetchpriority="high" width="1100" height="1461" srcset="images/hero-800.webp 800w, images/hero.webp 1100w" sizes="(max-width: 480px) 50vw, 100vw" /></div>
     </section>
     <section class="band training" id="training">
       <div class="wrap">
@@ -62,7 +62,7 @@
       </div>
     </section>
     <section class="classes" id="classes">
-      <div class="ink classes__photo"><img src="images/rope.webp" alt="Man making waves with two heavy battle ropes under a concrete bridge" loading="lazy" width="1600" height="898" /></div>
+      <div class="ink classes__photo"><img src="images/rope.webp" alt="Man making waves with two heavy battle ropes under a concrete bridge" loading="lazy" sizes="(max-width: 480px) 50vw, 100vw" width="1600" height="898" srcset="images/rope-800.webp 800w, images/rope.webp 1600w" /></div>
       <div class="wrap classes__in">
         <h2>Four kinds of class</h2>
         <ul>
@@ -146,7 +146,7 @@
       </div>
     </section>
     <section class="about" id="about">
-      <div class="ink"><img src="images/gym-floor.webp" alt="Quiet gym floor with treadmills in front of tall windows" loading="lazy" width="1300" height="764" /></div>
+      <div class="ink"><img src="images/gym-floor.webp" alt="Quiet gym floor with treadmills in front of tall windows" loading="lazy" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 60vw" width="1300" height="764" srcset="images/gym-floor-800.webp 800w, images/gym-floor.webp 1300w" /></div>
       <div class="about__text">
         <h2>Small on purpose</h2>
         <p>We keep groups small so a coach can learn your name, remember your last session and see every set.</p>
@@ -157,7 +157,7 @@
       <div class="prices__lead"><h2>Around the gym</h2><p>Select a photo to see it larger and in color.</p></div>
       <div class="gallery">
         <a class="shot ink" href="images/warm-up.jpg" data-photo="Warming up outside (sample photo)"><img src="images/warm-up.jpg" alt="Group doing high-knee warm-ups outdoors, seen from behind" loading="lazy" width="900" height="1133" /></a>
-        <a class="shot ink" href="images/mobility.webp" data-photo="Mobility class (sample photo)"><img src="images/mobility.webp" alt="Person stretching in downward dog on a mat in a wooden-floored studio" loading="lazy" width="1300" height="867" /></a>
+        <a class="shot ink" href="images/mobility.webp" data-photo="Mobility class (sample photo)"><img src="images/mobility.webp" alt="Person stretching in downward dog on a mat in a wooden-floored studio" loading="lazy" width="1300" height="867" srcset="images/mobility-800.webp 800w, images/mobility.webp 1300w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" /></a>
         <a class="shot ink" href="images/dumbbells.webp" data-photo="The dumbbell rack (sample photo)"><img src="images/dumbbells.webp" alt="Long rack of black dumbbells" loading="lazy" width="900" height="1148" /></a>
       </div>
     </section>
@@ -169,8 +169,8 @@
           <h3>What to bring</h3>
           <ul><li>Clothes you can move in</li><li>Flat, comfortable shoes</li><li>A bottle of water</li></ul>
         </div>
-        <form class="form" data-form action="" method="POST">
-          <p class="form__demo">Demo form: you can try it, but nothing is sent.</p>
+        <form class="form" data-form method="POST">
+          <p class="form__demo">Demo form: <span class="js-only">you can try it, but </span>nothing is sent.</p>
           <p class="form__hint">Fields marked * are required.</p>
           <div class="form__grid">
             <div class="field">
@@ -211,9 +211,9 @@
             </div>
           </div>
           <div class="trap" aria-hidden="true"><label for="f-gotcha">Leave this empty</label><input id="f-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off" /></div>
-          <button type="submit" class="button">Request a free visit</button>
+          <button type="submit" class="button" disabled>Request a free visit</button>
           <p class="form__status" role="status" tabindex="-1" data-success="Thank you. We have your request and will reply to agree a time."></p>
-          <noscript><p class="form__hint">This form needs JavaScript. Please call or email us instead.</p></noscript>
+          <noscript><p class="form__hint">To try this form, turn on JavaScript.</p></noscript>
         </form>
       </div>
     </section>
@@ -231,11 +231,19 @@
       </div>
     </section>
   </main>
-  <footer class="foot"><div class="wrap"><p>&copy; <span data-year>2026</span> Ironwood Strength</p><p><a href="#top">Back to top</a></p></div></footer>
+  <footer class="foot"><div class="wrap">
+    <div class="foot__info">
+      <p class="foot__name">Ironwood Strength</p>
+      <address>123 Example Street, Suite 2<br />Your City, ST 00000</address>
+      <p><a href="tel:+15555550134">(555) 555-0134</a><br /><a href="mailto:hello@example.com">hello@example.com</a></p>
+      <div><p>Monday to Friday: 6 am – 8 pm</p><p>Saturday: 8 am – 1 pm</p><p>Sunday: Closed</p></div>
+    </div>
+    <p>&copy; <span data-year>2026</span> Ironwood Strength</p><p><a href="#top">Back to top</a></p></div></footer>
   <aside class="demo-end" aria-label="Order this template">
     <p class="demo-end__title">Like this design?</p>
     <p>We can set up the Fitness template with your logo, colors and content, <strong>from $39</strong> one-time. A working contact form is included from the Professional package ($69).</p>
     <p class="demo-end__links"><a class="demo-btn demo-btn--go" href="../../contact.html?service=template&amp;package=Fitness%20Template">Get this template</a><a class="demo-btn" href="../../templates.html#template-fitness"><span aria-hidden="true">&larr;</span> Back to all templates</a></p>
+    <a class="demo-btn demo-btn--go demo-float" href="../../contact.html?service=template&amp;package=Fitness%20Template">Get this template</a>
   </aside>
   <dialog class="lightbox" aria-label="Photo viewer">
     <button type="button" class="lightbox__btn lightbox__close" data-close>Close</button>
