@@ -92,3 +92,4 @@ h3 { font-size: 1.7rem; }
   .look .shot { height: 210px; }
   .look .shot:first-child { grid-column: 1 / -1; }
 }
+@media (max-width: 360px) { .logo { font-size: 1.2rem; white-space: normal; } }
