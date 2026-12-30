@@ -258,6 +258,16 @@
             </div>
             <div class="form__row">
               <div class="field">
+                <label for="phone">Phone <span class="field__optional">(optional)</span></label>
+                <input id="phone" name="phone" type="tel" maxlength="40" autocomplete="tel" placeholder="(555) 555-0123" />
+              </div>
+              <div class="field">
+                <label for="website">Current website <span class="field__optional">(optional)</span></label>
+                <input id="website" name="current_website" type="text" inputmode="url" maxlength="200" autocomplete="url" placeholder="example.com" />
+              </div>
+            </div>
+            <div class="form__row">
+              <div class="field">
                 <label for="company">Business name <span class="field__optional">(optional)</span></label>
                 <input id="company" name="company" type="text" maxlength="150" autocomplete="organization" placeholder="Smith Landscaping" />
               </div>
@@ -293,7 +303,7 @@
             <div class="field">
               <label for="message">Project description <span class="req" aria-hidden="true">*</span></label>
               <textarea id="message" name="message" required minlength="10" maxlength="5000" aria-describedby="message-hint message-error" data-error="Please tell us a little about your project (at least 10 characters)."></textarea>
-              <p class="field__hint" id="message-hint">What does your business do, and what should your website help with? If you already have a website, include its address.</p>
+              <p class="field__hint" id="message-hint">What does your business do, and what should your website help with?</p>
               <p class="field__error" id="message-error"></p>
             </div>
             <fieldset class="details" id="template-details" hidden disabled>
@@ -345,6 +355,7 @@
             <li><a href="index.html">Home</a></li>
             <li><a href="templates.html">Website Templates</a></li>
             <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="case-studies.html">Case Studies</a></li>
             <li><a href="pricing.html">Pricing</a></li>
             <li><a href="faq.html">FAQ</a></li>
             <li><a href="index.html#about">About</a></li>

@@ -229,7 +229,7 @@
           if (wanted) select.value = wanted;
           syncDetails();
           fields.forEach((field) => field.removeAttribute("aria-invalid"));
-          setStatus(`Thanks! Your project details have been sent. We'll reply to ${sentTo}.`, "success");
+          setStatus(`Thanks! Your project details have been sent. Charles will reply to ${sentTo} with questions or a recommendation. If you don't see a reply, check your spam folder or call (763) 276-6008.`, "success");
         } else {
           const data = await res.json().catch(() => null);
           const reasons = data && Array.isArray(data.errors) ? data.errors.map((err) => err.message).filter(Boolean) : [];
