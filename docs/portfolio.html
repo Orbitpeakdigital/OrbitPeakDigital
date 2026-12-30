@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portfolio: Live Demo Websites | OrbitPeak Digital</title>
-  <meta name="description" content="Open twelve working demo websites for restaurants, barbers, builders, gyms, pet groomers, photographers and more. Sample projects, not client work." />
+  <title>Website Examples and Redesign Concepts | OrbitPeak Digital</title>
+  <meta name="description" content="Open twelve working demo websites and compare six before-and-after redesign concepts. All are sample projects for fictional businesses." />
   <link rel="canonical" href="https://orbitpeakdigital.com/portfolio.html" />
   <meta property="og:url" content="https://orbitpeakdigital.com/portfolio.html" />
-  <meta property="og:title" content="Portfolio: Live Demo Websites | OrbitPeak Digital" />
-  <meta property="og:description" content="Open twelve working demo websites for restaurants, barbers, builders, gyms, pet groomers, photographers and more. Sample projects, not client work." />
+  <meta property="og:title" content="Website Examples and Redesign Concepts | OrbitPeak Digital" />
+  <meta property="og:description" content="Open twelve working demo websites and compare six before-and-after redesign concepts. All are sample projects for fictional businesses." />
   <meta name="theme-color" content="#050608" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="OrbitPeak Digital" />
@@ -19,8 +19,21 @@
   <meta property="og:image:alt" content="OrbitPeak Digital logo with the tagline Websites That Move Businesses Forward on a dark background with electric blue accents" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232f7bff'/%3E%3Cpath d='M5 19c4 0 4-7 8-7s4 7 8 7 4-7 6-7' fill='none' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="css/styles.css" />
-  <noscript><style>@media (max-width:1080px){.nav{position:static;height:auto}.nav__inner{height:auto;flex-wrap:wrap;padding-block:16px}.nav__links{display:flex;flex-wrap:wrap}.nav__toggle{display:none}}</style></noscript>
+  <noscript><style>@media (max-width:1160px){.nav{position:static;height:auto}.nav__inner{height:auto;flex-wrap:wrap;padding-block:16px}.nav__links{display:flex;flex-wrap:wrap}.nav__toggle{display:none}}</style></noscript>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+    { "@type": "BreadcrumbList", "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://orbitpeakdigital.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Portfolio", "item": "https://orbitpeakdigital.com/portfolio.html" }
+    ] }
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -39,6 +52,7 @@
           <li><a href="pricing.html">Pricing</a></li>
           <li><a href="portfolio.html">Portfolio</a></li>
           <li><a href="index.html#about">About</a></li>
+          <li><a href="faq.html">FAQ</a></li>
           <li><a href="contact.html">Contact</a></li>
           <li class="nav__mobile-cta"><a href="contact.html">Get a Free Quote</a></li>
         </ul>
@@ -69,8 +83,8 @@
           <div class="cases">
           <article class="case reveal" id="case-plumbing-heating" data-category="home">
             <a class="case__media" href="demos/plumbing-heating/index.html" tabindex="-1" aria-hidden="true">
-              <span class="case__desktop"><img src="assets/templates/plumbing-heating.jpg" alt="" width="960" height="640" /></span>
-              <span class="case__phone"><img src="assets/templates/plumbing-heating-phone.jpg" alt="" width="390" height="800" loading="lazy" /></span>
+              <span class="case__desktop"><img src="assets/templates/plumbing-heating.webp" alt="Clearway Plumbing &amp; Heating demo website on a computer" width="960" height="640" /></span>
+              <span class="case__phone"><img src="assets/templates/plumbing-heating-phone.webp" alt="Clearway Plumbing &amp; Heating demo website on a phone" width="390" height="800" loading="lazy" /></span>
             </a>
             <div class="case__body">
               <p class="case__kind">Plumbing and heating</p>
@@ -84,8 +98,8 @@
           </article>
           <article class="case case--flip reveal" id="case-barbershop" data-category="care">
             <a class="case__media" href="demos/barbershop/index.html" tabindex="-1" aria-hidden="true">
-              <span class="case__desktop"><img src="assets/templates/barbershop.jpg" alt="" width="960" height="640" loading="lazy" /></span>
-              <span class="case__phone"><img src="assets/templates/barbershop-phone.jpg" alt="" width="390" height="800" loading="lazy" /></span>
+              <span class="case__desktop"><img src="assets/templates/barbershop.webp" alt="Northline Barbers demo website on a computer" width="960" height="640" loading="lazy" /></span>
+              <span class="case__phone"><img src="assets/templates/barbershop-phone.webp" alt="Northline Barbers demo website on a phone" width="390" height="800" loading="lazy" /></span>
             </a>
             <div class="case__body">
               <p class="case__kind">Barbershop</p>
@@ -99,8 +113,8 @@
           </article>
           <article class="case reveal" id="case-photography" data-category="other">
             <a class="case__media" href="demos/photography/index.html" tabindex="-1" aria-hidden="true">
-              <span class="case__desktop"><img src="assets/templates/photography.jpg" alt="" width="960" height="640" loading="lazy" /></span>
-              <span class="case__phone"><img src="assets/templates/photography-phone.jpg" alt="" width="390" height="800" loading="lazy" /></span>
+              <span class="case__desktop"><img src="assets/templates/photography.webp" alt="Juniper Lane Photography demo website on a computer" width="960" height="640" loading="lazy" /></span>
+              <span class="case__phone"><img src="assets/templates/photography-phone.webp" alt="Juniper Lane Photography demo website on a phone" width="390" height="800" loading="lazy" /></span>
             </a>
             <div class="case__body">
               <p class="case__kind">Photography</p>
@@ -114,8 +128,8 @@
           </article>
           <article class="case case--flip reveal" id="case-pet-grooming" data-category="care">
             <a class="case__media" href="demos/pet-grooming/index.html" tabindex="-1" aria-hidden="true">
-              <span class="case__desktop"><img src="assets/templates/pet-grooming.jpg" alt="" width="960" height="640" loading="lazy" /></span>
-              <span class="case__phone"><img src="assets/templates/pet-grooming-phone.jpg" alt="" width="390" height="800" loading="lazy" /></span>
+              <span class="case__desktop"><img src="assets/templates/pet-grooming.webp" alt="Wag &amp; Wander demo website on a computer" width="960" height="640" loading="lazy" /></span>
+              <span class="case__phone"><img src="assets/templates/pet-grooming-phone.webp" alt="Wag &amp; Wander demo website on a phone" width="390" height="800" loading="lazy" /></span>
             </a>
             <div class="case__body">
               <p class="case__kind">Pet grooming</p>
@@ -129,8 +143,8 @@
           </article>
           <article class="case reveal" id="case-auto-detailing" data-category="other">
             <a class="case__media" href="demos/auto-detailing/index.html" tabindex="-1" aria-hidden="true">
-              <span class="case__desktop"><img src="assets/templates/auto-detailing.jpg" alt="" width="960" height="640" loading="lazy" /></span>
-              <span class="case__phone"><img src="assets/templates/auto-detailing-phone.jpg" alt="" width="390" height="800" loading="lazy" /></span>
+              <span class="case__desktop"><img src="assets/templates/auto-detailing.webp" alt="Gloss Theory demo website on a computer" width="960" height="640" loading="lazy" /></span>
+              <span class="case__phone"><img src="assets/templates/auto-detailing-phone.webp" alt="Gloss Theory demo website on a phone" width="390" height="800" loading="lazy" /></span>
             </a>
             <div class="case__body">
               <p class="case__kind">Auto detailing</p>
@@ -144,8 +158,8 @@
           </article>
           <article class="case case--flip reveal" id="case-roofing" data-category="home">
             <a class="case__media" href="demos/roofing/index.html" tabindex="-1" aria-hidden="true">
-              <span class="case__desktop"><img src="assets/templates/roofing.jpg" alt="" width="960" height="640" loading="lazy" /></span>
-              <span class="case__phone"><img src="assets/templates/roofing-phone.jpg" alt="" width="390" height="800" loading="lazy" /></span>
+              <span class="case__desktop"><img src="assets/templates/roofing.webp" alt="Ridgeline Roofing demo website on a computer" width="960" height="640" loading="lazy" /></span>
+              <span class="case__phone"><img src="assets/templates/roofing-phone.webp" alt="Ridgeline Roofing demo website on a phone" width="390" height="800" loading="lazy" /></span>
             </a>
             <div class="case__body">
               <p class="case__kind">Roofing</p>
@@ -160,7 +174,7 @@
           </div>
           <div class="builds">
           <article class="build reveal" id="case-restaurant" data-category="food">
-            <a class="build__media" href="demos/restaurant/index.html" tabindex="-1" aria-hidden="true"><img src="assets/templates/restaurant.jpg" alt="" width="960" height="640" loading="lazy" /></a>
+            <a class="build__media" href="demos/restaurant/index.html" tabindex="-1" aria-hidden="true"><img src="assets/templates/restaurant.webp" alt="Ember &amp; Oak demo website on a computer" width="960" height="640" loading="lazy" /></a>
             <p class="case__kind">Restaurant</p>
             <h3>Ember &amp; Oak</h3>
             <p class="case__goal">Get a hungry visitor from the first photo to the menu and a table request.</p>
@@ -169,7 +183,7 @@
             <div class="product__actions"><a href="demos/restaurant/index.html" class="btn btn--ghost">Open the Live Site<span class="sr-only">: Ember &amp; Oak</span></a><a href="contact.html?service=template&amp;package=Restaurant%20Template" class="link-arrow">I want one like this<span class="sr-only">: Ember &amp; Oak</span></a></div>
           </article>
           <article class="build reveal" id="case-construction" data-category="home">
-            <a class="build__media" href="demos/construction/index.html" tabindex="-1" aria-hidden="true"><img src="assets/templates/construction.jpg" alt="" width="960" height="640" loading="lazy" /></a>
+            <a class="build__media" href="demos/construction/index.html" tabindex="-1" aria-hidden="true"><img src="assets/templates/construction.webp" alt="Keystone Build Co. demo website on a computer" width="960" height="640" loading="lazy" /></a>
             <p class="case__kind">Construction</p>
             <h3>Keystone Build Co.</h3>
             <p class="case__goal">Help a careful buyer decide whether this builder is worth calling.</p>
@@ -178,7 +192,7 @@
             <div class="product__actions"><a href="demos/construction/index.html" class="btn btn--ghost">Open the Live Site<span class="sr-only">: Keystone Build Co.</span></a><a href="contact.html?service=template&amp;package=Construction%20Template" class="link-arrow">I want one like this<span class="sr-only">: Keystone Build Co.</span></a></div>
           </article>
           <article class="build reveal" id="case-coffee-shop" data-category="food">
-            <a class="build__media" href="demos/coffee-shop/index.html" tabindex="-1" aria-hidden="true"><img src="assets/templates/coffee-shop.jpg" alt="" width="960" height="640" loading="lazy" /></a>
+            <a class="build__media" href="demos/coffee-shop/index.html" tabindex="-1" aria-hidden="true"><img src="assets/templates/coffee-shop.webp" alt="Second Street Coffee demo website on a computer" width="960" height="640" loading="lazy" /></a>
             <p class="case__kind">Coffee shop</p>
             <h3>Second Street Coffee</h3>
             <p class="case__goal">Get people through the door, and collect catering and large orders.</p>
@@ -187,7 +201,7 @@
             <div class="product__actions"><a href="demos/coffee-shop/index.html" class="btn btn--ghost">Open the Live Site<span class="sr-only">: Second Street Coffee</span></a><a href="contact.html?service=template&amp;package=Coffee%20Shop%20Template" class="link-arrow">I want one like this<span class="sr-only">: Second Street Coffee</span></a></div>
           </article>
           <article class="build reveal" id="case-landscaping" data-category="home">
-            <a class="build__media" href="demos/landscaping/index.html" tabindex="-1" aria-hidden="true"><img src="assets/templates/landscaping.jpg" alt="" width="960" height="640" loading="lazy" /></a>
+            <a class="build__media" href="demos/landscaping/index.html" tabindex="-1" aria-hidden="true"><img src="assets/templates/landscaping.webp" alt="Fern &amp; Field demo website on a computer" width="960" height="640" loading="lazy" /></a>
             <p class="case__kind">Landscaping</p>
             <h3>Fern &amp; Field</h3>
             <p class="case__goal">Let the gardens do the selling, then make asking for a quote easy.</p>
@@ -196,7 +210,7 @@
             <div class="product__actions"><a href="demos/landscaping/index.html" class="btn btn--ghost">Open the Live Site<span class="sr-only">: Fern &amp; Field</span></a><a href="contact.html?service=template&amp;package=Landscaping%20Template" class="link-arrow">I want one like this<span class="sr-only">: Fern &amp; Field</span></a></div>
           </article>
           <article class="build reveal" id="case-fitness" data-category="care">
-            <a class="build__media" href="demos/fitness/index.html" tabindex="-1" aria-hidden="true"><img src="assets/templates/fitness.jpg" alt="" width="960" height="640" loading="lazy" /></a>
+            <a class="build__media" href="demos/fitness/index.html" tabindex="-1" aria-hidden="true"><img src="assets/templates/fitness.webp" alt="Ironwood Strength demo website on a computer" width="960" height="640" loading="lazy" /></a>
             <p class="case__kind">Fitness</p>
             <h3>Ironwood Strength</h3>
             <p class="case__goal">Get someone who has never trained before to request a free visit.</p>
@@ -205,7 +219,7 @@
             <div class="product__actions"><a href="demos/fitness/index.html" class="btn btn--ghost">Open the Live Site<span class="sr-only">: Ironwood Strength</span></a><a href="contact.html?service=template&amp;package=Fitness%20Template" class="link-arrow">I want one like this<span class="sr-only">: Ironwood Strength</span></a></div>
           </article>
           <article class="build reveal" id="case-cleaning" data-category="home">
-            <a class="build__media" href="demos/cleaning/index.html" tabindex="-1" aria-hidden="true"><img src="assets/templates/cleaning.jpg" alt="" width="960" height="640" loading="lazy" /></a>
+            <a class="build__media" href="demos/cleaning/index.html" tabindex="-1" aria-hidden="true"><img src="assets/templates/cleaning.webp" alt="Brightnest demo website on a computer" width="960" height="640" loading="lazy" /></a>
             <p class="case__kind">Cleaning</p>
             <h3>Brightnest</h3>
             <p class="case__goal">Speak to homeowners and office managers without confusing either one.</p>
@@ -240,8 +254,8 @@
         <div class="ba-grid">
           <article class="ba reveal">
             <div class="ba__frame" data-ba>
-              <img src="assets/templates/restaurant.jpg" alt="After: a full-width dining room photo with buttons to request a table and see the menu." width="960" height="640" loading="lazy" />
-              <img class="ba__before" src="assets/showcase/restaurant-before.jpg" alt="Before: a dated, centered page with a menu that has to be downloaded as a PDF." width="960" height="640" loading="lazy" />
+              <img src="assets/templates/restaurant.webp" alt="After: a full-width dining room photo with buttons to request a table and see the menu." width="960" height="640" loading="lazy" />
+              <img class="ba__before" src="assets/showcase/restaurant-before.webp" alt="Before: a dated, centered page with a menu that has to be downloaded as a PDF." width="960" height="640" loading="lazy" />
               <span class="ba__label ba__label--before" aria-hidden="true">Before</span><span class="ba__label ba__label--after" aria-hidden="true">After</span>
               <span class="ba__line" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></span>
               <input class="ba__range" type="range" min="0" max="100" value="50" aria-label="Ember &amp; Oak: how much of the before design to show" />
@@ -254,8 +268,8 @@
           </article>
           <article class="ba reveal">
             <div class="ba__frame" data-ba>
-              <img src="assets/showcase/auto-repair-after.jpg" alt="After: a calm, light page with a large car photo, a repair booking button and four clear services." width="960" height="640" loading="lazy" />
-              <img class="ba__before" src="assets/showcase/auto-repair-before.jpg" alt="Before: a black page with red and yellow capital letters, small photos and a visitor counter." width="960" height="640" loading="lazy" />
+              <img src="assets/showcase/auto-repair-after.webp" alt="After: a calm, light page with a large car photo, a repair booking button and four clear services." width="960" height="640" loading="lazy" />
+              <img class="ba__before" src="assets/showcase/auto-repair-before.webp" alt="Before: a black page with red and yellow capital letters, small photos and a visitor counter." width="960" height="640" loading="lazy" />
               <span class="ba__label ba__label--before" aria-hidden="true">Before</span><span class="ba__label ba__label--after" aria-hidden="true">After</span>
               <span class="ba__line" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></span>
               <input class="ba__range" type="range" min="0" max="100" value="50" aria-label="Harbor Street Auto: how much of the before design to show" />
@@ -268,8 +282,8 @@
           </article>
           <article class="ba reveal">
             <div class="ba__frame" data-ba>
-              <img src="assets/templates/landscaping.jpg" alt="After: a light page with a large garden photo and a button to get a quote." width="960" height="640" loading="lazy" />
-              <img class="ba__before" src="assets/showcase/landscaping-before.jpg" alt="Before: a bright green patterned page with small photos and an estimate form to print and mail." width="960" height="640" loading="lazy" />
+              <img src="assets/templates/landscaping.webp" alt="After: a light page with a large garden photo and a button to get a quote." width="960" height="640" loading="lazy" />
+              <img class="ba__before" src="assets/showcase/landscaping-before.webp" alt="Before: a bright green patterned page with small photos and an estimate form to print and mail." width="960" height="640" loading="lazy" />
               <span class="ba__label ba__label--before" aria-hidden="true">Before</span><span class="ba__label ba__label--after" aria-hidden="true">After</span>
               <span class="ba__line" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></span>
               <input class="ba__range" type="range" min="0" max="100" value="50" aria-label="Fern &amp; Field: how much of the before design to show" />
@@ -282,8 +296,8 @@
           </article>
           <article class="ba reveal">
             <div class="ba__frame" data-ba>
-              <img src="assets/templates/cleaning.jpg" alt="After: a mint page with a short headline, a bold photo and buttons for quotes and prices." width="960" height="640" loading="lazy" />
-              <img class="ba__before" src="assets/showcase/cleaning-before.jpg" alt="Before: a blue corporate layout with a sidebar and long paragraphs of small text." width="960" height="640" loading="lazy" />
+              <img src="assets/templates/cleaning.webp" alt="After: a mint page with a short headline, a bold photo and buttons for quotes and prices." width="960" height="640" loading="lazy" />
+              <img class="ba__before" src="assets/showcase/cleaning-before.webp" alt="Before: a blue corporate layout with a sidebar and long paragraphs of small text." width="960" height="640" loading="lazy" />
               <span class="ba__label ba__label--before" aria-hidden="true">Before</span><span class="ba__label ba__label--after" aria-hidden="true">After</span>
               <span class="ba__line" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></span>
               <input class="ba__range" type="range" min="0" max="100" value="50" aria-label="Brightnest: how much of the before design to show" />
@@ -296,8 +310,8 @@
           </article>
           <article class="ba reveal">
             <div class="ba__frame" data-ba>
-              <img src="assets/templates/construction.jpg" alt="After: a bold headline beside a large building site photo, with buttons to request a quote and see projects." width="960" height="640" loading="lazy" />
-              <img class="ba__before" src="assets/showcase/construction-before.jpg" alt="Before: a gray and orange page with a stretched photo, six small text boxes and an empty projects page." width="960" height="640" loading="lazy" />
+              <img src="assets/templates/construction.webp" alt="After: a bold headline beside a large building site photo, with buttons to request a quote and see projects." width="960" height="640" loading="lazy" />
+              <img class="ba__before" src="assets/showcase/construction-before.webp" alt="Before: a gray and orange page with a stretched photo, six small text boxes and an empty projects page." width="960" height="640" loading="lazy" />
               <span class="ba__label ba__label--before" aria-hidden="true">Before</span><span class="ba__label ba__label--after" aria-hidden="true">After</span>
               <span class="ba__line" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></span>
               <input class="ba__range" type="range" min="0" max="100" value="50" aria-label="Keystone Build Co.: how much of the before design to show" />
@@ -310,8 +324,8 @@
           </article>
           <article class="ba reveal">
             <div class="ba__frame" data-ba>
-              <img src="assets/templates/plumbing-heating.jpg" alt="After: a bright yellow page with a very large phone number and photos of plumbing and heating work." width="960" height="640" loading="lazy" />
-              <img class="ba__before" src="assets/showcase/local-service-before.jpg" alt="Before: a plain white page of text that asks customers to email and wait for a reply." width="960" height="640" loading="lazy" />
+              <img src="assets/templates/plumbing-heating.webp" alt="After: a bright yellow page with a very large phone number and photos of plumbing and heating work." width="960" height="640" loading="lazy" />
+              <img class="ba__before" src="assets/showcase/local-service-before.webp" alt="Before: a plain white page of text that asks customers to email and wait for a reply." width="960" height="640" loading="lazy" />
               <span class="ba__label ba__label--before" aria-hidden="true">Before</span><span class="ba__label ba__label--after" aria-hidden="true">After</span>
               <span class="ba__line" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></span>
               <input class="ba__range" type="range" min="0" max="100" value="50" aria-label="Clearway Plumbing &amp; Heating: how much of the before design to show" />
@@ -345,7 +359,7 @@
             <span class="brand__mark"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M3 15c3 0 3-6 6-6s3 6 6 6 3-6 6-6"/></svg></span>
             <span>OrbitPeak<span class="brand__accent"> Digital</span></span>
           </a>
-          <p>Web design and development for small businesses ready to grow. Modern websites that look sharp and work on every device.</p>
+          <p>Professional website design and website templates for small businesses. Modern websites that look sharp and work on every device.</p>
         </div>
         <div>
           <h2 class="footer__heading">Explore</h2>
@@ -354,6 +368,7 @@
             <li><a href="templates.html">Website Templates</a></li>
             <li><a href="portfolio.html">Portfolio</a></li>
             <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="faq.html">FAQ</a></li>
             <li><a href="index.html#about">About</a></li>
             <li><a href="web-design-northwest-minneapolis.html">NW Minneapolis Web Design</a></li>
           </ul>
@@ -373,7 +388,9 @@
           <h2 class="footer__heading">Contact</h2>
           <ul>
             <li><a href="mailto:lindberg@orbitpeakdigital.com">lindberg@orbitpeakdigital.com</a></li>
-            <li><a href="contact.html">Send a message &rarr;</a></li>
+            <li><a href="tel:+17632766008">(763) 276-6008</a></li>
+            <li>Mon&ndash;Fri, 4pm&ndash;11pm</li>
+            <li><a href="contact.html">Get a free quote &rarr;</a></li>
           </ul>
         </div>
       </div>

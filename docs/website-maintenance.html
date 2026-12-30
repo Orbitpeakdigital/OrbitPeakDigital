@@ -19,8 +19,23 @@
   <meta property="og:image:alt" content="OrbitPeak Digital logo with the tagline Websites That Move Businesses Forward on a dark background with electric blue accents" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232f7bff'/%3E%3Cpath d='M5 19c4 0 4-7 8-7s4 7 8 7 4-7 6-7' fill='none' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="css/styles.css" />
-  <noscript><style>@media (max-width:1080px){.nav{position:static;height:auto}.nav__inner{height:auto;flex-wrap:wrap;padding-block:16px}.nav__links{display:flex;flex-wrap:wrap}.nav__toggle{display:none}}</style></noscript>
+  <noscript><style>@media (max-width:1160px){.nav{position:static;height:auto}.nav__inner{height:auto;flex-wrap:wrap;padding-block:16px}.nav__links{display:flex;flex-wrap:wrap}.nav__toggle{display:none}}</style></noscript>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+    { "@type": "BreadcrumbList", "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://orbitpeakdigital.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://orbitpeakdigital.com/services.html" },
+      { "@type": "ListItem", "position": 3, "name": "Website Maintenance", "item": "https://orbitpeakdigital.com/website-maintenance.html" }
+    ] },
+    { "@type": "Service", "name": "Website maintenance", "description": "Monthly website maintenance from $49: small content updates, page and link checks, file backups and email support. Compare Basic, Standard and Premium.", "url": "https://orbitpeakdigital.com/website-maintenance.html", "provider": { "@type": "Organization", "name": "OrbitPeak Digital", "url": "https://orbitpeakdigital.com/" } }
+    ]
+  }
+  </script>
 </head>
 <body data-service="care">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -39,6 +54,7 @@
           <li><a href="pricing.html">Pricing</a></li>
           <li><a href="portfolio.html">Portfolio</a></li>
           <li><a href="index.html#about">About</a></li>
+          <li><a href="faq.html">FAQ</a></li>
           <li><a href="contact.html">Contact</a></li>
           <li class="nav__mobile-cta"><a href="contact.html">Get a Free Quote</a></li>
         </ul>
@@ -67,7 +83,7 @@
         <div class="section-head section-head--center">
           <span class="eyebrow reveal">Billed monthly</span>
           <h2 class="reveal">Choose by how often your site changes.</h2>
-          <p class="reveal">Every plan includes a monthly check, a backup copy of your website files and email support.</p>
+          <p class="reveal">Every plan includes a monthly check, a backup copy of your website files and email support. Cancel any time with 30 days' written notice.</p>
         </div>
         <div class="grid grid--3">
           <article class="card price-card reveal">
@@ -194,33 +210,34 @@
           </div>
 
           <form class="card form reveal" id="contact-form" action="https://formspree.io/f/mwlbynna" method="POST" style="--delay:.1s" aria-describedby="form-note">
-            <h3>Business inquiry form</h3>
-            <p class="form__note" id="form-note">Fields marked <span class="req" aria-hidden="true">*</span><span class="sr-only">with an asterisk</span> are required.</p>
+            <h3>Tell us about your project</h3>
+            <p class="form__note" id="form-note">Fields marked <span class="req" aria-hidden="true">*</span><span class="sr-only">with an asterisk</span> are required. This isn't an order, and there's nothing to pay.</p>
             <div class="form__row">
               <div class="field">
                 <label for="name">Full name <span class="req" aria-hidden="true">*</span></label>
-                <input id="name" name="name" type="text" required maxlength="100" autocomplete="name" aria-describedby="name-error" data-error="Please enter your name." />
+                <input id="name" name="name" type="text" required maxlength="100" autocomplete="name" placeholder="Jane Smith" aria-describedby="name-error" data-error="Please enter your name." />
                 <p class="field__error" id="name-error"></p>
               </div>
               <div class="field">
                 <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
-                <input id="email" name="email" type="email" required maxlength="200" autocomplete="email" aria-describedby="email-error" data-error="Please enter a valid email address, like name@example.com." />
+                <input id="email" name="email" type="email" required maxlength="200" autocomplete="email" placeholder="jane@example.com" aria-describedby="email-error" data-error="Please enter a valid email address, like name@example.com." />
                 <p class="field__error" id="email-error"></p>
               </div>
             </div>
             <div class="form__row">
               <div class="field">
-                <label for="company">Company <span class="field__optional">(optional)</span></label>
-                <input id="company" name="company" type="text" maxlength="150" autocomplete="organization" />
+                <label for="company">Business name <span class="field__optional">(optional)</span></label>
+                <input id="company" name="company" type="text" maxlength="150" autocomplete="organization" placeholder="Smith Landscaping" />
               </div>
               <div class="field">
-                <label for="service">Service interested in <span class="req" aria-hidden="true">*</span></label>
-                <select id="service" name="service" required aria-describedby="service-error" data-error="Please choose the service you're interested in.">
-                  <option value="">Choose a service…</option>
-                  <option value="template">Website template</option>
+                <label for="service">Type of website needed <span class="req" aria-hidden="true">*</span></label>
+                <select id="service" name="service" required aria-describedby="service-error" data-error="Please choose what you need. &quot;Not sure yet&quot; is fine.">
+                  <option value="">Choose one…</option>
+                  <option value="template">Website from a template</option>
                   <option value="custom-design">Custom website</option>
+                  <option value="redesign">Redesign of my current website</option>
+                  <option value="ecommerce">Online store pages</option>
                   <option value="web-development">Web development</option>
-                  <option value="ecommerce">E-commerce pages</option>
                   <option value="seo">SEO foundations</option>
                   <option value="care">Monthly maintenance</option>
                   <option value="not-sure">Not sure yet</option>
@@ -229,8 +246,21 @@
               </div>
             </div>
             <div class="field">
-              <label for="message">Message <span class="req" aria-hidden="true">*</span></label>
-              <textarea id="message" name="message" required minlength="10" maxlength="5000" aria-describedby="message-error" data-error="Please tell us a little about your project (at least 10 characters)."></textarea>
+              <label for="budget">Budget range <span class="field__optional">(optional)</span></label>
+              <select id="budget" name="budget">
+                <option value="">Prefer not to say</option>
+                <option>Under $100</option>
+                <option>$100 to $499</option>
+                <option>$500 to $800</option>
+                <option>$801 to $1,200</option>
+                <option>More than $1,200</option>
+                <option>Monthly maintenance only</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message">Project description <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" required minlength="10" maxlength="5000" placeholder="What does your business do, and what should your website help with? If you already have a website, include its address." aria-describedby="message-error" data-error="Please tell us a little about your project (at least 10 characters)."></textarea>
               <p class="field__error" id="message-error"></p>
             </div>
             <fieldset class="details" id="template-details" hidden disabled>
@@ -256,7 +286,8 @@
             <input type="hidden" name="_subject" value="New inquiry from the OrbitPeak Digital website" />
             <input type="hidden" name="page" value="" />
             <div class="hp" aria-hidden="true"><label for="gotcha">Leave this field empty</label><input id="gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></div>
-            <button type="submit" class="btn btn--primary">Send Message</button>
+            <button type="submit" class="btn btn--primary btn--lg">Send Project Details</button>
+            <p class="form__next"><strong>What happens next:</strong> Charles reads your message and replies by email with questions or a recommendation. You get the price in writing before you decide.</p>
             <p class="form__privacy">Our <a href="privacy.html" class="text-link">Privacy Policy</a> explains how we use the details you send.</p>
             <p class="form__status" role="status" aria-live="polite"></p>
           </form>
@@ -273,7 +304,7 @@
             <span class="brand__mark"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M3 15c3 0 3-6 6-6s3 6 6 6 3-6 6-6"/></svg></span>
             <span>OrbitPeak<span class="brand__accent"> Digital</span></span>
           </a>
-          <p>Web design and development for small businesses ready to grow. Modern websites that look sharp and work on every device.</p>
+          <p>Professional website design and website templates for small businesses. Modern websites that look sharp and work on every device.</p>
         </div>
         <div>
           <h2 class="footer__heading">Explore</h2>
@@ -282,6 +313,7 @@
             <li><a href="templates.html">Website Templates</a></li>
             <li><a href="portfolio.html">Portfolio</a></li>
             <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="faq.html">FAQ</a></li>
             <li><a href="index.html#about">About</a></li>
             <li><a href="web-design-northwest-minneapolis.html">NW Minneapolis Web Design</a></li>
           </ul>
@@ -301,7 +333,9 @@
           <h2 class="footer__heading">Contact</h2>
           <ul>
             <li><a href="mailto:lindberg@orbitpeakdigital.com">lindberg@orbitpeakdigital.com</a></li>
-            <li><a href="contact.html">Send a message &rarr;</a></li>
+            <li><a href="tel:+17632766008">(763) 276-6008</a></li>
+            <li>Mon&ndash;Fri, 4pm&ndash;11pm</li>
+            <li><a href="contact.html">Get a free quote &rarr;</a></li>
           </ul>
         </div>
       </div>

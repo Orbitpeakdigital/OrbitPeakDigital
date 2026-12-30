@@ -36,7 +36,7 @@
         else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
       }
     });
-    window.addEventListener("resize", () => window.innerWidth > 1080 && isOpen() && setOpen(false));
+    window.addEventListener("resize", () => window.innerWidth > 1160 && isOpen() && setOpen(false));
   }
 
   /* ---- Navigation: highlight current page ----------------------------- */
@@ -101,7 +101,7 @@
     const buttons = [...show.querySelectorAll("[data-site]")];
     const desktop = show.querySelector("[data-show-desktop]");
     const phone = show.querySelector("[data-show-phone]");
-    const shots = (site) => [`assets/templates/${site}.jpg`, `assets/templates/${site}-phone.jpg`];
+    const shots = (site) => [`assets/templates/${site}.webp`, `assets/templates/${site}-phone.webp`];
     const load = (src) => new Promise((done) => { const i = new Image(); i.onload = i.onerror = done; i.src = src; });
     let latest = "";
     buttons.forEach((button) => {
@@ -121,6 +121,8 @@
         if (latest !== site) return; // another business was picked meanwhile
         desktop.src = big;
         phone.src = small;
+        desktop.alt = `${name} demo website on a computer`;
+        phone.alt = `${name} demo website on a phone`;
         show.classList.remove("is-swapping");
       });
     });
@@ -214,6 +216,7 @@
         return;
       }
 
+      const sentTo = form.querySelector("#email").value.trim();
       sending = true;
       submitBtn.setAttribute("aria-disabled", "true");
       const label = submitBtn.textContent;
@@ -226,14 +229,14 @@
           if (wanted) select.value = wanted;
           syncDetails();
           fields.forEach((field) => field.removeAttribute("aria-invalid"));
-          setStatus("Thanks! Your message has been sent. We'll reply by email.", "success");
+          setStatus(`Thanks! Your project details have been sent. We'll reply to ${sentTo}.`, "success");
         } else {
           const data = await res.json().catch(() => ({}));
           const detail = Array.isArray(data.errors) ? data.errors.map((err) => err.message).join(" ") : "";
-          setStatus(`Sorry, your message could not be sent. ${detail} Please try again in a moment.`.replace(/\s+/g, " "), "error");
+          setStatus(`Sorry, your message could not be sent. ${detail} Please try again in a moment, or email lindberg@orbitpeakdigital.com.`.replace(/\s+/g, " "), "error");
         }
       } catch {
-        setStatus("Sorry, your message could not be sent. Please check your internet connection and try again.", "error");
+        setStatus("Sorry, your message could not be sent. Please check your internet connection and try again, or email lindberg@orbitpeakdigital.com.", "error");
       } finally {
         sending = false;
         submitBtn.removeAttribute("aria-disabled");

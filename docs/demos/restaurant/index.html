@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ember &amp; Oak | Wood-Fired Restaurant</title>
-  <meta name="description" content="Seasonal plates cooked over a wood fire. See the menu, opening hours and location, or request a table." />
+  <title>Restaurant Website Template Demo: Ember &amp; Oak</title>
+  <meta name="description" content="Restaurant website template demo. Seasonal plates cooked over a wood fire. See the menu, opening hours and location, or request a table." />
   <meta name="robots" content="noindex, follow" />
   <meta name="theme-color" content="#12211c" />
   <link rel="icon" href="images/icon.svg" type="image/svg+xml" />
@@ -19,8 +19,9 @@
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
   <aside class="demo-bar" aria-label="About this demo">
-    <p><strong>Demo template.</strong> Ember &amp; Oak is a fictional business.</p>
-    <p><a href="../../templates.html#our-templates">All templates</a><a href="../../contact.html?service=template&amp;package=Restaurant%20Template">Get this template</a></p>
+    <a class="demo-btn" href="../../templates.html#template-restaurant"><span aria-hidden="true">&larr;</span> Back to all templates</a>
+    <p>Demo template, <strong>from $39</strong>. Ember &amp; Oak is a fictional business.</p>
+    <a class="demo-btn demo-btn--go" href="../../contact.html?service=template&amp;package=Restaurant%20Template">Get this template</a>
   </aside>
   <header class="site-header">
     <div class="wrap site-header__in">
@@ -40,7 +41,7 @@
   </header>
   <main id="main" tabindex="-1">
     <section class="hero">
-      <img class="cover" src="images/hero.jpg" alt="Dining room with wooden chairs, warm wall panels and tall windows" width="1600" height="1067" fetchpriority="high" />
+      <img class="cover" src="images/hero.webp" alt="Dining room with wooden chairs, warm wall panels and tall windows" fetchpriority="high" width="1600" height="1067" />
       <div class="wrap hero__text">
         <h1>Dinner, cooked over the fire</h1>
         <p>Seasonal plates, a short wine list and a room made for long evenings.</p>
@@ -51,9 +52,9 @@
       <div class="wrap">
         <div class="menu-intro"><h2>The menu</h2><p>Our menu follows the season. Tell us about allergies when you book and we'll guide you through it.</p></div>
         <div class="dishes">
-          <a class="shot rise" href="images/shared-plates.jpg" data-photo="Plates for the table"><img src="images/shared-plates.jpg" alt="Three plates of roast meat, salad and toast on a wooden table" loading="lazy" /></a>
-          <a class="shot rise" href="images/pasta.jpg" data-photo="Garden pasta"><img src="images/pasta.jpg" alt="Bow-tie pasta with tomatoes and salad leaves" loading="lazy" /></a>
-          <a class="shot rise" href="images/dessert.jpg" data-photo="Burnt caramel brownie"><img src="images/dessert.jpg" alt="Caramel being poured over ice cream and a brownie" loading="lazy" /></a>
+          <a class="shot rise" href="images/shared-plates.webp" data-photo="Plates for the table"><img src="images/shared-plates.webp" alt="Three plates of roast meat, salad and toast on a wooden table" loading="lazy" width="1100" height="734" /></a>
+          <a class="shot rise" href="images/pasta.webp" data-photo="Garden pasta"><img src="images/pasta.webp" alt="Bow-tie pasta with tomatoes and salad leaves" loading="lazy" width="1100" height="734" /></a>
+          <a class="shot rise" href="images/dessert.webp" data-photo="Burnt caramel brownie"><img src="images/dessert.webp" alt="Caramel being poured over ice cream and a brownie" loading="lazy" width="1100" height="1375" /></a>
         </div>
         <div class="courses">
           <section class="course">
@@ -93,7 +94,7 @@
     </section>
     <section class="band" id="about">
       <div class="wrap kitchen">
-        <img class="rise" src="images/chef.jpg" alt="Chef finishing a dish under copper heat lamps" loading="lazy" width="1100" height="1693" />
+        <img class="rise" src="images/chef.webp" alt="Chef finishing a dish under copper heat lamps" loading="lazy" width="1100" height="1693" />
         <div>
           <h2>One fire, one small kitchen</h2>
           <p>Everything on our menu passes through the wood oven or over the grill at some point in the day. It is slower than a gas burner, and it is the reason the food tastes the way it does.</p>
@@ -104,9 +105,9 @@
     <section id="gallery" aria-labelledby="gallery-title">
       <div class="wrap"><h2 id="gallery-title">In the room</h2></div>
       <div class="room">
-        <a class="shot" href="images/dining-room.jpg" data-photo="The main room"><img src="images/dining-room.jpg" alt="Bright double-height dining room with an open bar" loading="lazy" /><span>The main room</span></a>
-        <a class="shot" href="images/dinner-service.jpg" data-photo="Evening service"><img src="images/dinner-service.jpg" alt="Plated starter and wine glasses on a dark table" loading="lazy" /><span>Evening service</span></a>
-        <a class="shot" href="images/terrace.jpg" data-photo="The terrace"><img src="images/terrace.jpg" alt="Covered terrace with tables overlooking the water" loading="lazy" /><span>The terrace</span></a>
+        <a class="shot" href="images/dining-room.webp" data-photo="The main room"><img src="images/dining-room.webp" alt="Bright double-height dining room with an open bar" loading="lazy" width="1100" height="825" /><span>The main room</span></a>
+        <a class="shot" href="images/dinner-service.webp" data-photo="Evening service"><img src="images/dinner-service.webp" alt="Plated starter and wine glasses on a dark table" loading="lazy" width="1100" height="734" /><span>Evening service</span></a>
+        <a class="shot" href="images/terrace.webp" data-photo="The terrace"><img src="images/terrace.webp" alt="Covered terrace with tables overlooking the water" loading="lazy" width="1100" height="825" /><span>The terrace</span></a>
       </div>
     </section>
     <section class="band paper" id="services">
@@ -199,6 +200,11 @@
     </section>
   </main>
   <footer class="wrap foot"><p>&copy; <span data-year>2026</span> Ember &amp; Oak</p><p>123 Example Street, Your City, ST 00000</p><p><a href="#top">Back to top</a></p></footer>
+  <aside class="demo-end" aria-label="Order this template">
+    <p class="demo-end__title">Like this design?</p>
+    <p>We can set up the Restaurant template with your logo, colors and content, <strong>from $39</strong> one-time. A working contact form is included from the Professional package ($69).</p>
+    <p class="demo-end__links"><a class="demo-btn demo-btn--go" href="../../contact.html?service=template&amp;package=Restaurant%20Template">Get this template</a><a class="demo-btn" href="../../templates.html#template-restaurant"><span aria-hidden="true">&larr;</span> Back to all templates</a></p>
+  </aside>
   <dialog class="lightbox" aria-label="Photo viewer">
     <button type="button" class="lightbox__btn lightbox__close" data-close>Close</button>
     <figure><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" /><figcaption></figcaption></figure>
