@@ -21,7 +21,7 @@ h3 { font-size: 1.45rem; font-weight: 700; }
 .place dt { font-weight: 600; font-size: 1.15rem; }
 
 .rooms h2 { margin-bottom: 32px; }
-.rooms__row { display: grid; grid-template-columns: 1.4fr 1.4fr 1.4fr 1fr; gap: 16px; }
+.rooms__row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .rooms .shot { border-radius: 20px; height: 320px; }
 .rooms .shot span { position: absolute; left: 12px; bottom: 12px; padding: 5px 14px; border-radius: 10px; background: #fff; font-weight: 600; }
 
@@ -56,6 +56,7 @@ h3 { font-size: 1.45rem; font-weight: 700; }
   .places, .prices, .about, .quote { grid-template-columns: 1fr; }
   .rooms__row { grid-template-columns: 1fr 1fr; }
   .rooms .shot { height: 220px; }
+  .rooms .shot:first-child { grid-column: 1 / -1; }
   .about img { min-height: 0; height: clamp(260px, 50vw, 400px); }
   .reviews ul { grid-template-columns: 1fr; }
   .hero img { position: static; height: 300px; object-position: 85% 45%; }
