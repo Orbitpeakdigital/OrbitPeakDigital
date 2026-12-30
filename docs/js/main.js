@@ -189,9 +189,12 @@
       if (error) error.textContent = valid ? "" : field.dataset.error || field.validationMessage;
       return valid;
     };
+    // Pressing Send must not show an error first: that would move the button away mid-tap and lose the tap
+    let pressingSend = false;
+    document.addEventListener("pointerdown", (e) => { pressingSend = submitBtn.contains(e.target); });
     fields.forEach((field) => {
       // Validate after the visitor leaves a field, then live while they fix it
-      field.addEventListener("blur", () => { if (field.value) showError(field); });
+      field.addEventListener("blur", () => { if (field.value && !pressingSend) showError(field); });
       field.addEventListener("input", () => { if (field.getAttribute("aria-invalid") === "true") showError(field); });
       field.addEventListener("change", () => { if (field.getAttribute("aria-invalid") === "true") showError(field); });
     });
@@ -199,6 +202,7 @@
     let sending = false; // not the button's "disabled", which would drop keyboard focus
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
+      pressingSend = false;
       if (sending) return;
       const invalid = fields.filter((field) => !showError(field));
       if (invalid.length) {
