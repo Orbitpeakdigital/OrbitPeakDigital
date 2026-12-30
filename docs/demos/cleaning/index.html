@@ -13,7 +13,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Instrument+Sans:wght@400;600&amp;display=swap" />
   <link rel="stylesheet" href="../shared/base.css" />
   <link rel="stylesheet" href="theme.css" />
-  <style>:root { --font-display: "Bricolage Grotesque"; --font-body: "Instrument Sans"; --bg: #ffffff; --ink: #2a1b3d; --muted: #5d5070; --line: #ded8e6; --brand: #a8127a; --brand-dark: #2a1b3d; --on-brand: #ffffff; --mint: #a9e5d6; --sun: #ffd84d; --field-bg: #ffffff; --field-line: #85779a; --error: #a51616; --button-radius: 14px; --field-radius: 12px; }</style>
+  <style>:root { --font-display: "Bricolage Grotesque", "Display Fallback"; --font-body: "Instrument Sans"; --bg: #ffffff; --ink: #2a1b3d; --muted: #5d5070; --line: #ded8e6; --brand: #a8127a; --brand-dark: #2a1b3d; --on-brand: #ffffff; --mint: #a9e5d6; --sun: #ffd84d; --field-bg: #ffffff; --field-line: #85779a; --error: #a51616; --button-radius: 14px; --field-radius: 12px; }</style>
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body id="top">
@@ -32,7 +32,7 @@
           <li><a href="#services">Services</a></li>
           <li><a href="#prices">Prices</a></li>
           <li><a href="#about">About</a></li>
-          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#checklist">Checklist</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
         <a class="button" href="#quote">Get a quote</a>
@@ -41,7 +41,7 @@
   </header>
   <main id="main" tabindex="-1">
     <section class="hero">
-      <img src="images/hero.webp" alt="Hand in a pink rubber glove holding a yellow spray bottle against a mint wall" fetchpriority="high" width="1600" height="1067" />
+      <img src="images/hero.webp" alt="Hand in a pink rubber glove holding a yellow spray bottle against a mint wall" fetchpriority="high" width="1600" height="1067" srcset="images/hero-800.webp 800w, images/hero.webp 1600w" sizes="(max-width: 480px) 50vw, 100vw" />
       <div class="wrap hero__text">
         <h1>Come home to clean</h1>
         <p>Friendly, thorough cleaning for homes and workplaces, on a schedule that fits around you.</p>
@@ -50,12 +50,12 @@
     </section>
     <div class="band wrap places" id="services">
       <section class="place" id="homes">
-        <img src="images/living-room.webp" alt="Tidy living room with a yellow armchair and wooden floor" loading="lazy" width="1100" height="971" />
+        <img src="images/living-room.webp" alt="Tidy living room with a yellow armchair and wooden floor" loading="lazy" width="1100" height="971" srcset="images/living-room-800.webp 800w, images/living-room.webp 1100w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" />
         <h2>For your home</h2><p>The same checklist every visit, plus the extras you ask for.</p>
         <dl><div><dt>Regular cleaning</dt><dd>Weekly or every two weeks: kitchen, bathrooms, dusting and floors.</dd></div><div><dt>Deep clean</dt><dd>Inside the oven, behind furniture, baseboards and grout.</dd></div><div><dt>Moving in or out</dt><dd>An empty-home clean, ready for keys to change hands.</dd></div></dl>
       </section>
       <section class="place place--work" id="workplaces">
-        <img src="images/office.webp" alt="Spotless open-plan office corridor with polished floors" loading="lazy" width="1100" height="734" />
+        <img src="images/office.webp" alt="Spotless open-plan office corridor with polished floors" loading="lazy" width="1100" height="734" srcset="images/office-800.webp 800w, images/office.webp 1100w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" />
         <h2>For your workplace</h2><p>Before opening, after closing or during quiet hours.</p>
         <dl><div><dt>Offices</dt><dd>Desks, meeting rooms, kitchens and washrooms.</dd></div><div><dt>Shops &amp; studios</dt><dd>Floors, glass and customer areas ready for opening time.</dd></div><div><dt>Shared buildings</dt><dd>Entrances, stairs, elevators and corridors.</dd></div></dl>
       </section>
@@ -63,9 +63,9 @@
     <section class="wrap rooms" aria-labelledby="rooms-title">
       <h2 id="rooms-title">Every room, properly done</h2>
       <div class="rooms__row">
-        <a class="shot" href="images/kitchen.webp" data-photo="Kitchens"><img src="images/kitchen.webp" alt="Bright white kitchen with clear countertops" loading="lazy" width="1100" height="659" /><span>Kitchens</span></a>
-        <a class="shot" href="images/lounge.webp" data-photo="Living spaces"><img src="images/lounge.webp" alt="Light-filled lounge with cream sofas" loading="lazy" width="1100" height="734" /><span>Living spaces</span></a>
-        <a class="shot" href="images/bathroom.webp" data-photo="Bathrooms"><img src="images/bathroom.webp" alt="White bathroom with plants and a checkered floor" loading="lazy" width="1100" height="1649" /><span>Bathrooms</span></a>
+        <a class="shot" href="images/kitchen.webp" data-photo="Kitchens"><img src="images/kitchen.webp" alt="Bright white kitchen with clear countertops" loading="lazy" width="1100" height="659" srcset="images/kitchen-800.webp 800w, images/kitchen.webp 1100w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" /><span>Kitchens</span></a>
+        <a class="shot" href="images/lounge.webp" data-photo="Living spaces"><img src="images/lounge.webp" alt="Light-filled lounge with cream sofas" loading="lazy" width="1100" height="734" srcset="images/lounge-800.webp 800w, images/lounge.webp 1100w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" /><span>Living spaces</span></a>
+        <a class="shot" href="images/bathroom.webp" data-photo="Bathrooms"><img src="images/bathroom.webp" alt="White bathroom with plants and a checkered floor" loading="lazy" width="1100" height="1649" srcset="images/bathroom-800.webp 800w, images/bathroom.webp 1100w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" /><span>Bathrooms</span></a>
       </div>
     </section>
     <section class="band" id="prices">
@@ -80,18 +80,35 @@
       </div>
     </section>
     <section class="wrap about" id="about">
-      <img src="images/window-cleaning.webp" alt="Cleaner in safety goggles and yellow gloves wiping a tall window" loading="lazy" width="1100" height="734" />
+      <img src="images/window-cleaning.webp" alt="Cleaner in safety goggles and yellow gloves wiping a tall window" loading="lazy" width="1100" height="734" srcset="images/window-cleaning-800.webp 800w, images/window-cleaning.webp 1100w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" />
       <div class="about__text">
         <h2>Your space, your checklist</h2>
         <p>We start with a short walk-through, so we know which rooms matter most to you and what to leave alone. Those notes become the checklist for every visit.</p>
         <p>The tasks and the price are agreed before the first clean. If you need something extra, just ask and we'll tell you what it adds.</p>
       </div>
     </section>
-    <section class="band reviews" id="reviews">
+    <section class="band checklist" id="checklist">
       <div class="wrap">
-        <h2>Customer reviews</h2>
-        <p class="reviews__note">Sample reviews. This business is fictional and these are not real customers. The text only shows the layout.</p>
-        <ul><li><strong class="flag">Sample review</strong><blockquote>This is where a customer might say how the clean went and what they noticed first.</blockquote><p>Fictional customer A<br />Regular cleaning</p></li><li><strong class="flag">Sample review</strong><blockquote>A short review about reliability works well here, such as arriving on time or good communication.</blockquote><p>Fictional customer B<br />Office cleaning</p></li><li><strong class="flag">Sample review</strong><blockquote>Use this space for a review about a one-off job, like a deep clean or a move.</blockquote><p>Fictional customer C<br />Deep clean</p></li></ul>
+        <h2>What we clean, room by room</h2>
+        <p class="checklist__text">Here's what we do in each room. Tasks marked &quot;Deep clean only&quot; are part of that one-time visit.</p>
+        <div class="checklist__sheet">
+          <div>
+            <h3>Kitchen</h3>
+            <ul><li>Counters and sink cleaned</li><li>Stovetop and appliance fronts wiped down</li><li>Floor swept and mopped</li><li class="is-deep"><strong class="flag">Deep clean only<span class="vh">:</span></strong> Inside the oven</li></ul>
+          </div>
+          <div>
+            <h3>Bathrooms</h3>
+            <ul><li>Toilet, tub and shower cleaned</li><li>Sink and mirror wiped down</li><li>Floor mopped</li><li class="is-deep"><strong class="flag">Deep clean only<span class="vh">:</span></strong> Grout scrubbed</li></ul>
+          </div>
+          <div>
+            <h3>Living areas</h3>
+            <ul><li>Shelves and tables dusted</li><li>Lamps and picture frames dusted</li><li>Floors vacuumed or mopped</li><li class="is-deep"><strong class="flag">Deep clean only<span class="vh">:</span></strong> Behind the furniture</li></ul>
+          </div>
+          <div>
+            <h3>Bedrooms</h3>
+            <ul><li>Surfaces dusted</li><li>Floors vacuumed or mopped</li><li>Beds made (Family home package)</li><li class="is-deep"><strong class="flag">Deep clean only<span class="vh">:</span></strong> Baseboards wiped down</li></ul>
+          </div>
+        </div>
       </div>
     </section>
     <section class="band wrap quote" id="quote">
@@ -103,8 +120,8 @@
           <p>Monday to Saturday, 8am – 6pm</p>
         </address>
       </div>
-        <form class="form" data-form action="" method="POST">
-          <p class="form__demo">Demo form: you can try it, but nothing is sent.</p>
+        <form class="form" data-form method="POST">
+          <p class="form__demo">Demo form: <span class="js-only">you can try it, but </span>nothing is sent.</p>
           <p class="form__hint">Fields marked * are required.</p>
           <div class="form__grid">
             <div class="field">
@@ -152,17 +169,25 @@
             </div>
           </div>
           <div class="trap" aria-hidden="true"><label for="f-gotcha">Leave this empty</label><input id="f-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off" /></div>
-          <button type="submit" class="button">Request a quote</button>
+          <button type="submit" class="button" disabled>Request a quote</button>
           <p class="form__status" role="status" tabindex="-1" data-success="Thank you. We have your details and will reply with a quote."></p>
-          <noscript><p class="form__hint">This form needs JavaScript. Please call or email us instead.</p></noscript>
+          <noscript><p class="form__hint">To try this form, turn on JavaScript.</p></noscript>
         </form>
     </section>
   </main>
-  <footer class="foot"><div class="wrap"><p>&copy; <span data-year>2026</span> Brightnest Cleaning</p><p><a href="#top">Back to top</a></p></div></footer>
+  <footer class="foot"><div class="wrap">
+    <div class="foot__info">
+      <p class="foot__name">Brightnest Cleaning</p>
+      <address>123 Example Street<br />Your City, ST 00000</address>
+      <p><a href="tel:+15555550125">(555) 555-0125</a><br /><a href="mailto:hello@example.com">hello@example.com</a></p>
+      <div><p>Monday to Saturday, 8am – 6pm</p></div>
+    </div>
+    <p>&copy; <span data-year>2026</span> Brightnest Cleaning</p><p><a href="#top">Back to top</a></p></div></footer>
   <aside class="demo-end" aria-label="Order this template">
     <p class="demo-end__title">Like this design?</p>
     <p>We can set up the Cleaning Company template with your logo, colors and content, <strong>from $39</strong> one-time. A working contact form is included from the Professional package ($69).</p>
     <p class="demo-end__links"><a class="demo-btn demo-btn--go" href="../../contact.html?service=template&amp;package=Cleaning%20Company%20Template">Get this template</a><a class="demo-btn" href="../../templates.html#template-cleaning"><span aria-hidden="true">&larr;</span> Back to all templates</a></p>
+    <a class="demo-btn demo-btn--go demo-float" href="../../contact.html?service=template&amp;package=Cleaning%20Company%20Template">Get this template</a>
   </aside>
   <dialog class="lightbox" aria-label="Photo viewer">
     <button type="button" class="lightbox__btn lightbox__close" data-close>Close</button>

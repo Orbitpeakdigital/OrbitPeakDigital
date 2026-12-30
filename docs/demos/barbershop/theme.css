@@ -69,6 +69,8 @@ h3 { font-size: 1.45rem; }
 .book__text p { margin-top: 20px; font-size: 1.12rem; max-width: 40ch; }
 .book .form { padding: clamp(22px, 3.4vw, 44px); border: 5px solid var(--cobalt); border-radius: 6px; }
 .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; padding-block: 26px; border-top: 2px solid var(--line); }
+.foot__name { color: var(--cobalt); font-size: 1.35rem; }
+.foot__info { color: var(--muted); } .foot__info a { color: var(--ink); font-weight: 600; }
 
 @media (max-width: 900px) {
   .front { grid-template-columns: 1fr; min-height: 0; }
@@ -85,5 +87,5 @@ h3 { font-size: 1.45rem; }
   .cuts .shot:nth-of-type(1) { grid-area: auto / 1 / auto / 3; aspect-ratio: 1; }
   }
 @media (max-width: 720px) { .board { grid-template-columns: 1fr; } .board li { padding: 22px 0; } }
-@media (max-width: 560px) { .chairs li { grid-template-columns: 60px 1fr; align-items: start; } .chairs__no { font-size: 4rem; } .chairs li div { grid-template-columns: 1fr; } .front .actions .button { flex: 1 1 auto; } }
+@media (max-width: 560px) { .logo { white-space: normal; } .chairs li { grid-template-columns: 60px 1fr; align-items: start; } .chairs__no { font-size: 4rem; } .chairs li div { grid-template-columns: 1fr; } .front .actions .button { flex: 1 1 auto; } }
 @media (max-width: 360px) { .logo { font-size: 1.15rem; padding-block: 6px; } .site-header__in { gap: 12px; } h2 { font-size: 1.95rem; } .cuts { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }

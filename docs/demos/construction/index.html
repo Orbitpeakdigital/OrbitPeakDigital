@@ -13,7 +13,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Barlow:wght@400;600&amp;display=swap" />
   <link rel="stylesheet" href="../shared/base.css" />
   <link rel="stylesheet" href="theme.css" />
-  <style>:root { --font-display: "Barlow Condensed"; --font-body: "Barlow"; --bg: #f1f1ee; --ink: #1b1d1f; --muted: #54585c; --line: #c9cac5; --brand: #c23f08; --brand-dark: #1b1d1f; --on-brand: #ffffff; --dark: #1b1d1f; --field-bg: #ffffff; --field-ink: #1b1d1f; --field-line: #85898c; --error: #ffb199; --button-radius: 0px; --field-radius: 0px; }</style>
+  <style>:root { --font-display: "Barlow Condensed", "Display Fallback"; --font-body: "Barlow"; --bg: #f1f1ee; --ink: #1b1d1f; --muted: #54585c; --line: #c9cac5; --brand: #c23f08; --brand-dark: #1b1d1f; --on-brand: #ffffff; --dark: #1b1d1f; --field-bg: #ffffff; --field-ink: #1b1d1f; --field-line: #85898c; --error: #ffb199; --button-radius: 0px; --field-radius: 0px; }</style>
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body id="top">
@@ -46,7 +46,7 @@
         <p>We manage new homes, extensions and commercial projects from first drawings to final inspection.</p>
         <div class="actions"><a class="button" href="#quote">Request a quote</a><a class="button button--line" href="#projects">See projects</a></div>
       </div>
-      <img class="cover" src="images/hero.webp" alt="Two builders in orange safety gear working among steel reinforcement" fetchpriority="high" width="1600" height="1060" />
+      <img class="cover" src="images/hero.webp" alt="Two builders in orange safety gear working among steel reinforcement" fetchpriority="high" width="1600" height="1060" srcset="images/hero-800.webp 800w, images/hero.webp 1600w" sizes="(max-width: 480px) 50vw, 100vw" />
     </section>
     <section class="band" id="services">
       <div class="wrap services">
@@ -58,15 +58,16 @@
       <div class="wrap">
         <div class="projects__head"><h2>Previous projects</h2><p>Sample photos for this demo.</p></div>
         <div class="projects__grid">
-          <a class="shot" href="images/hillside-house.webp" data-photo="Hillside house: New home (sample project)"><img src="images/hillside-house.webp" alt="Modern two-story house with glass walls lit at dusk" loading="lazy" width="1100" height="734" /><span><strong>Hillside house</strong>New home</span></a>
-          <a class="shot" href="images/courtyard-home.webp" data-photo="Courtyard home: Renovation (sample project)"><img src="images/courtyard-home.webp" alt="White single-story home with a paved courtyard and pool" loading="lazy" width="1100" height="734" /><span><strong>Courtyard home</strong>Renovation</span></a>
-          <a class="shot" href="images/white-villa.webp" data-photo="Terrace villa: New home (sample project)"><img src="images/white-villa.webp" alt="White villa with a roof terrace beside a pool" loading="lazy" width="1100" height="729" /><span><strong>Terrace villa</strong>New home</span></a>
-          <a class="shot" href="images/foundation.webp" data-photo="Foundation works: Groundwork (sample project)"><img src="images/foundation.webp" alt="Crew standing on a large concrete foundation with reinforcement" loading="lazy" width="1100" height="734" /><span><strong>Foundation works</strong>Groundwork</span></a>
+          <a class="shot" href="images/hillside-house.webp" data-photo="Hillside house: New home (sample project)"><img src="images/hillside-house.webp" alt="Modern two-story house with glass walls lit at dusk" loading="lazy" width="1100" height="734" srcset="images/hillside-house-800.webp 800w, images/hillside-house.webp 1100w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" /><span><strong>Hillside house</strong>New home</span></a>
+          <a class="shot" href="images/courtyard-home.webp" data-photo="Courtyard home: New home (sample project)"><img src="images/courtyard-home.webp" alt="White single-story home with a paved courtyard and pool" loading="lazy" width="1100" height="734" srcset="images/courtyard-home-800.webp 800w, images/courtyard-home.webp 1100w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" /><span><strong>Courtyard home</strong>New home</span></a>
+          <a class="shot" href="images/island-kitchen.webp" data-photo="Island kitchen: Renovation (sample project)"><img src="images/island-kitchen.webp" alt="Finished kitchen with a white island and dark wood cabinets" loading="lazy" width="1024" height="683" srcset="images/island-kitchen-800.webp 800w, images/island-kitchen.webp 1024w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" /><span><strong>Island kitchen</strong>Renovation</span></a>
+          <a class="shot" href="images/foundation.webp" data-photo="Foundation works: Groundwork (sample project)"><img src="images/foundation.webp" alt="Crew standing on a large concrete foundation with reinforcement" loading="lazy" width="1100" height="734" srcset="images/foundation-800.webp 800w, images/foundation.webp 1100w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" /><span><strong>Foundation works</strong>Groundwork</span></a>
+          <a class="shot" href="images/site-visit.webp" data-photo="Final walkthrough: New home (sample project)"><img src="images/site-visit.webp" alt="Site manager in a white hard hat holding rolled plans and looking at a newly built house" loading="lazy" width="960" height="639" srcset="images/site-visit-800.webp 800w, images/site-visit.webp 960w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" /><span><strong>Final walkthrough</strong>New home</span></a>
         </div>
       </div>
     </section>
     <section class="company" id="about">
-      <img class="cover" src="images/plans.webp" alt="Person drawing on building plans at a desk" loading="lazy" width="1100" height="619" />
+      <img class="cover" src="images/plans.webp" alt="Person drawing on building plans at a desk" loading="lazy" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 60vw" width="1100" height="619" srcset="images/plans-800.webp 800w, images/plans.webp 1100w" />
       <div class="company__text">
         <h2>Careful on paper, careful on site</h2>
         <p>Most building problems start before anyone picks up a tool. We spend time on drawings, budgets and schedules first, so the work on site runs in the right order.</p>
@@ -79,7 +80,7 @@
         <ul class="promises"><li><h3>Itemized quotes</h3><p>Labor, materials and allowances listed line by line.</p></li><li><h3>Agreed changes only</h3><p>Extra work is priced and signed off before it starts.</p></li><li><h3>Weekly updates</h3><p>A short written summary with photos every week.</p></li><li><h3>Final walkthrough</h3><p>We check the finished work with you and list anything left to fix.</p></li></ul>
         <div class="credentials">
           <h3>Credentials</h3>
-          <dl><div><dt>License number</dt><dd>Your license number</dd></div><div><dt>Insurance</dt><dd>Your insurer and coverage</dd></div><div><dt>Workmanship warranty</dt><dd>Your warranty terms</dd></div></dl>
+          <dl><div><dt>License number</dt><dd>License 000000 (sample)</dd></div><div><dt>Insurance</dt><dd>Insurer name (sample)</dd></div><div><dt>Workmanship warranty</dt><dd>Warranty terms (sample)</dd></div></dl>
           <p>Demo placeholders. Add your real details here, and only what you can prove.</p>
         </div>
       </div>
@@ -94,8 +95,8 @@
             <p>Monday to Friday, 7am – 5pm</p>
           </address>
         </div>
-        <form class="form" data-form action="" method="POST">
-          <p class="form__demo">Demo form: you can try it, but nothing is sent.</p>
+        <form class="form" data-form method="POST">
+          <p class="form__demo">Demo form: <span class="js-only">you can try it, but </span>nothing is sent.</p>
           <p class="form__hint">Fields marked * are required.</p>
           <div class="form__grid">
             <div class="field">
@@ -149,18 +150,26 @@
             </div>
           </div>
           <div class="trap" aria-hidden="true"><label for="f-gotcha">Leave this empty</label><input id="f-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off" /></div>
-          <button type="submit" class="button">Request my quote</button>
+          <button type="submit" class="button" disabled>Request my quote</button>
           <p class="form__status" role="status" tabindex="-1" data-success="Thank you. We have your request and will be in touch to arrange a site visit."></p>
-          <noscript><p class="form__hint">This form needs JavaScript. Please call or email us instead.</p></noscript>
+          <noscript><p class="form__hint">To try this form, turn on JavaScript.</p></noscript>
         </form>
       </div>
     </section>
   </main>
-  <footer class="wrap foot"><p>&copy; <span data-year>2026</span> Keystone Build Co.</p><p><a href="#top">Back to top</a></p></footer>
+  <footer class="wrap foot">
+    <div class="foot__info">
+      <p class="foot__name">Keystone Build Co.</p>
+      <address>123 Example Street<br />Your City, ST 00000</address>
+      <p><a href="tel:+15555550117">(555) 555-0117</a><br /><a href="mailto:quotes@example.com">quotes@example.com</a></p>
+      <div><p>Monday to Friday, 7am – 5pm</p></div>
+    </div>
+    <p>&copy; <span data-year>2026</span> Keystone Build Co.</p><p><a href="#top">Back to top</a></p></footer>
   <aside class="demo-end" aria-label="Order this template">
     <p class="demo-end__title">Like this design?</p>
     <p>We can set up the Construction template with your logo, colors and content, <strong>from $39</strong> one-time. A working contact form is included from the Professional package ($69).</p>
     <p class="demo-end__links"><a class="demo-btn demo-btn--go" href="../../contact.html?service=template&amp;package=Construction%20Template">Get this template</a><a class="demo-btn" href="../../templates.html#template-construction"><span aria-hidden="true">&larr;</span> Back to all templates</a></p>
+    <a class="demo-btn demo-btn--go demo-float" href="../../contact.html?service=template&amp;package=Construction%20Template">Get this template</a>
   </aside>
   <dialog class="lightbox" aria-label="Photo viewer">
     <button type="button" class="lightbox__btn lightbox__close" data-close>Close</button>

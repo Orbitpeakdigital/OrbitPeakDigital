@@ -13,7 +13,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;800&amp;family=Saira:wght@400;600&amp;display=swap" />
   <link rel="stylesheet" href="../shared/base.css" />
   <link rel="stylesheet" href="theme.css" />
-  <style>:root { --font-display: "Saira Condensed"; --font-body: "Saira"; --bg: #0c0c0e; --ink: #f3f3f5; --muted: #b3b3bb; --line: #34343a; --brand: #d3201b; --brand-dark: #f3f3f5; --on-brand: #ffffff; --on-brand-dark: #0c0c0e; --focus: #ff8a80; --panel: #18181c; --silver: #dcdde1; --field-bg: #222228; --field-line: #80808a; --error: #ff9d96; --button-radius: 0px; --field-radius: 0px; }</style>
+  <style>:root { --font-display: "Saira Condensed", "Display Fallback"; --font-body: "Saira"; --bg: #0c0c0e; --ink: #f3f3f5; --muted: #b3b3bb; --line: #34343a; --brand: #d3201b; --brand-dark: #f3f3f5; --on-brand: #ffffff; --on-brand-dark: #0c0c0e; --focus: #ff8a80; --panel: #18181c; --silver: #dcdde1; --field-bg: #222228; --field-line: #80808a; --error: #ff9d96; --button-radius: 0px; --field-radius: 0px; }</style>
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body id="top">
@@ -41,7 +41,7 @@
   </header>
   <main id="main" tabindex="-1">
     <section class="hero">
-      <img src="images/hero.webp" alt="Silver sports car with its lights on in a dark garage" fetchpriority="high" width="1600" height="945" />
+      <img src="images/hero.webp" alt="Silver sports car with its lights on in a dark garage" fetchpriority="high" sizes="100vw" width="1600" height="945" srcset="images/hero-800.webp 800w, images/hero.webp 1600w" />
       <div class="wrap hero__text">
         <h1>Better than the day you bought it</h1>
         <div><p>Hand detailing, paint correction and protection, done one car at a time.</p><div class="actions"><a class="button" href="#book">Book a detail</a><a class="button button--line" href="#packages">Compare packages</a></div></div>
@@ -77,7 +77,7 @@
       </div>
     </section>
     <section class="steps" id="services">
-      <img class="cover" src="images/foam-wash.webp" alt="Water and foam being rinsed off the back of a dark sports car" loading="lazy" width="1100" height="619" />
+      <img class="cover" src="images/foam-wash.webp" alt="Water and foam being rinsed off the back of a dark sports car" loading="lazy" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 60vw" width="1100" height="619" srcset="images/foam-wash-800.webp 800w, images/foam-wash.webp 1100w" />
       <div class="steps__text">
         <h2>What each step does</h2>
         <dl><div><dt>Hand wash</dt><dd>Separate wash and rinse buckets keep grit away from your paint.</dd></div><div><dt>Interior deep clean</dt><dd>Vacuum, steam and fabric or leather care for every surface you touch.</dd></div><div><dt>Paint correction</dt><dd>Machine polishing that reduces swirl marks, haze and light scratches.</dd></div><div><dt>Paint coating</dt><dd>A protective layer that helps water and dirt slide off between washes.</dd></div><div><dt>Headlight restoration</dt><dd>Clears yellowed lenses and brings back a clean, bright look.</dd></div></dl>
@@ -86,21 +86,12 @@
     <section class="band" id="results">
       <div class="wrap">
         <h2>Before and after</h2>
-        <p class="note">Drag across a photo to compare. Sample photos for this demo. The &quot;before&quot; side is the same photo with a dull effect added, not a real result.</p>
+        <p class="note"><span class="js-only">Drag across the photo to compare. </span>Sample photo for this demo. The &quot;before&quot; side is the same photo with a dull effect added, not a real result.</p>
         <div class="results">
           <figure>
             <div class="compare">
-              <img src="images/mustang.webp" alt="Front of a dark gray Mustang, after detailing" loading="lazy" width="1100" height="734" />
-              <img class="compare__before compare__before--simulated" src="images/mustang.webp" alt="Front of a dark gray Mustang, before detailing" loading="lazy" width="1100" height="734" />
-              <span class="compare__tag compare__tag--b">Before (simulated)</span><span class="compare__tag compare__tag--a">After</span>
-              <input type="range" min="0" max="100" value="50" aria-label="Mustang exterior: show more or less of the before photo" />
-            </div>
-            <figcaption>Mustang exterior</figcaption>
-          </figure>
-          <figure>
-            <div class="compare">
-              <img src="images/blue-sedan.webp" alt="Front corner of a dark blue sedan, after detailing" loading="lazy" width="1100" height="734" />
-              <img class="compare__before compare__before--simulated" src="images/blue-sedan.webp" alt="Front corner of a dark blue sedan, before detailing" loading="lazy" width="1100" height="734" />
+              <img src="images/blue-sedan.webp" alt="Front corner of a dark blue sedan, after detailing" loading="lazy" sizes="(max-width: 480px) 50vw, 100vw" width="1100" height="734" srcset="images/blue-sedan-800.webp 800w, images/blue-sedan.webp 1100w" />
+              <img class="compare__before compare__before--simulated" src="images/blue-sedan.webp" alt="Front corner of a dark blue sedan, before detailing" loading="lazy" sizes="(max-width: 480px) 50vw, 100vw" width="1100" height="734" srcset="images/blue-sedan-800.webp 800w, images/blue-sedan.webp 1100w" />
               <span class="compare__tag compare__tag--b">Before (simulated)</span><span class="compare__tag compare__tag--a">After</span>
               <input type="range" min="0" max="100" value="50" aria-label="Sedan paintwork: show more or less of the before photo" />
             </div>
@@ -109,10 +100,10 @@
         </div>
         <div class="bay__head"><h3>Recently in the bay</h3><p>Demo photos</p></div>
         <div class="bay">
-          <a class="shot" href="images/red-supercar.webp" data-photo="Red supercar"><img src="images/red-supercar.webp" alt="Red supercar in a white showroom" loading="lazy" width="1100" height="734" /></a>
-          <a class="shot" href="images/white-coupe.webp" data-photo="White coupe"><img src="images/white-coupe.webp" alt="White sports coupe parked near timber houses" loading="lazy" width="1100" height="734" /></a>
-          <a class="shot" href="images/blue-coupe.webp" data-photo="Blue coupe"><img src="images/blue-coupe.webp" alt="Blue muscle car on a desert road" loading="lazy" width="1100" height="734" /></a>
-          <a class="shot" href="images/black-sedan.webp" data-photo="Black sedan"><img src="images/black-sedan.webp" alt="Black sedan driving on a highway" loading="lazy" width="1100" height="734" /></a>
+          <a class="shot" href="images/foam-light.webp" data-photo="Foam wash in progress"><img src="images/foam-light.webp" alt="Soap foam running down over a red tail light" loading="lazy" width="1024" height="683" srcset="images/foam-light-800.webp 800w, images/foam-light.webp 1024w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" /></a>
+          <a class="shot" href="images/white-coupe.webp" data-photo="White coupe"><img src="images/white-coupe.webp" alt="White sports coupe parked near timber houses" loading="lazy" width="1100" height="734" srcset="images/white-coupe-800.webp 800w, images/white-coupe.webp 1100w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" /></a>
+          <a class="shot" href="images/blue-coupe.webp" data-photo="Blue coupe"><img src="images/blue-coupe.webp" alt="Blue muscle car on a desert road" loading="lazy" width="1100" height="734" srcset="images/blue-coupe-800.webp 800w, images/blue-coupe.webp 1100w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" /></a>
+          <a class="shot" href="images/black-sedan.webp" data-photo="Black sedan"><img src="images/black-sedan.webp" alt="Black sedan driving on a highway" loading="lazy" width="1100" height="734" srcset="images/black-sedan-800.webp 800w, images/black-sedan.webp 1100w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" /></a>
         </div>
       </div>
     </section>
@@ -122,13 +113,21 @@
           <p>We book one vehicle at a time, so nobody is rushing to finish yours. You get a clear start time, an honest estimate and a walk around the car when it is done.</p>
           <p>If something won't come out, or a cheaper package will do the job, we'll tell you before you spend the money.</p>
         </div>
-        <img src="images/hand-wash.webp" alt="Person hand-washing a black car with two wash buckets nearby" loading="lazy" width="1100" height="734" />
+        <img src="images/hand-wash.webp" alt="Person hand-washing a black car with two wash buckets nearby" loading="lazy" width="1100" height="734" srcset="images/hand-wash-800.webp 800w, images/hand-wash.webp 1100w" sizes="(max-width: 480px) 50vw, (max-width: 940px) 100vw, 40vw" />
       </div>
     </section>
     <section class="band" id="book">
       <div class="wrap book">
-        <form class="form" data-form action="" method="POST">
-          <p class="form__demo">Demo form: you can try it, but nothing is sent.</p>
+        <div><h2>Book a detail</h2><p>Pick a package and a preferred day. We'll reply to confirm a time, so your booking isn't final until you hear from us.</p>
+          <address id="contact">
+            <p><a class="big" href="tel:+15555550188">(555) 555-0188</a></p>
+            <p><a href="mailto:bookings@example.com">bookings@example.com</a></p>
+            <p>123 Example Street, Unit 4<br />Your City, ST 00000</p>
+            <p>Tuesday to Saturday, 8am – 6pm</p>
+          </address>
+        </div>
+        <form class="form" data-form method="POST">
+          <p class="form__demo">Demo form: <span class="js-only">you can try it, but </span>nothing is sent.</p>
           <p class="form__hint">Fields marked * are required.</p>
           <div class="form__grid">
             <div class="field">
@@ -174,26 +173,26 @@
             </div>
           </div>
           <div class="trap" aria-hidden="true"><label for="f-gotcha">Leave this empty</label><input id="f-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off" /></div>
-          <button type="submit" class="button">Send booking request</button>
+          <button type="submit" class="button" disabled>Send booking request</button>
           <p class="form__status" role="status" tabindex="-1" data-success="Thank you. We have your request and will reply to confirm a time."></p>
-          <noscript><p class="form__hint">This form needs JavaScript. Please call or email us instead.</p></noscript>
+          <noscript><p class="form__hint">To try this form, turn on JavaScript.</p></noscript>
         </form>
-        <div><h2>Book a detail</h2><p>Pick a package and a preferred day. We'll reply to confirm a time, so your booking isn't final until you hear from us.</p>
-          <address id="contact">
-            <p><a class="big" href="tel:+15555550188">(555) 555-0188</a></p>
-            <p><a href="mailto:bookings@example.com">bookings@example.com</a></p>
-            <p>123 Example Street, Unit 4<br />Your City, ST 00000</p>
-            <p>Tuesday to Saturday, 8am – 6pm</p>
-          </address>
-        </div>
       </div>
     </section>
   </main>
-  <footer class="wrap foot"><p>&copy; <span data-year>2026</span> Gloss Theory</p><p><a href="#top">Back to top</a></p></footer>
+  <footer class="wrap foot">
+    <div class="foot__info">
+      <p class="foot__name">Gloss Theory</p>
+      <address>123 Example Street, Unit 4<br />Your City, ST 00000</address>
+      <p><a href="tel:+15555550188">(555) 555-0188</a><br /><a href="mailto:bookings@example.com">bookings@example.com</a></p>
+      <div><p>Tuesday to Saturday, 8am – 6pm</p></div>
+    </div>
+    <p>&copy; <span data-year>2026</span> Gloss Theory</p><p><a href="#top">Back to top</a></p></footer>
   <aside class="demo-end" aria-label="Order this template">
     <p class="demo-end__title">Like this design?</p>
     <p>We can set up the Auto Detailing template with your logo, colors and content, <strong>from $39</strong> one-time. A working contact form is included from the Professional package ($69).</p>
     <p class="demo-end__links"><a class="demo-btn demo-btn--go" href="../../contact.html?service=template&amp;package=Auto%20Detailing%20Template">Get this template</a><a class="demo-btn" href="../../templates.html#template-auto-detailing"><span aria-hidden="true">&larr;</span> Back to all templates</a></p>
+    <a class="demo-btn demo-btn--go demo-float" href="../../contact.html?service=template&amp;package=Auto%20Detailing%20Template">Get this template</a>
   </aside>
   <dialog class="lightbox" aria-label="Photo viewer">
     <button type="button" class="lightbox__btn lightbox__close" data-close>Close</button>
